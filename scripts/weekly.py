@@ -12,6 +12,7 @@ fetch.py 가 매일 부르고, 마지막 요약이 6일 반보다 오래됐을 �
 import json
 import re
 import os
+import time
 import sys
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
@@ -196,7 +197,11 @@ def maybe_run(now, log, old, articles=None, force=False):
     except ImportError:
         log.append("주간 요약 건너뜀(anthropic 미설치)")
         return old
-    client = anthropic.Anthropic()
+    d = os.environ.get("LNS_DEADLINE")
+    if d and float(d) - time.time() < 5 * 60:   # 주간 요약은 웹 검색이라 몇 분 걸린다. 모자라면 다음 날로
+        log.append("주간 요약 미룸(회차 시간 상한)")
+        return old
+    client = anthropic.Anthropic(timeout=300, max_retries=1)
     start, end = now - timedelta(days=7), now
     targets = CHAPTERS[-WEEKLY_RECENT:]
     with ThreadPoolExecutor(max_workers=WORKERS) as pool:

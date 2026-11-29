@@ -47,7 +47,8 @@ KST = timezone(timedelta(hours=9))
 EVENT_MODEL = "claude-haiku-5-5"   # 100만 토큰당 입력 0.1달러·출력 0.5달러(지시문 10만 토큰 이하일 때)
 EVENT_DAYS = 7           # 이 기간 기사만 묶는다
 EVENT_KEEP = 14          # 마지막 기사가 이보다 오래된 사건은 뺀다
-EVENT_CHUNK = 250        # 한 번 묶기 요청에 넣는 기사 수
+EVENT_CHUNK = 120        # 한 번 묶기 요청에 넣는 기사 수(250 은 11/26 에 max_tokens 로 세 번 잘려 11/29 120으로)
+EVENT_TODO_MAX = 480     # 한 회차에 묶는 기사 수 상한(최신부터). 못 묶은 기사가 쌓여 회차가 20분을 넘긴 일(11/27~29) 때문
 EVENT_SUM_MAX = 120      # 한 번 돌 때 요약하는 사건 수 상한(기사가 많은 사건부터)
 EVENT_SUM_BATCH = 5      # 한 번 요약 요청에 넣는 사건 수(표·개념까지 받으면서 8개 묶음이 max_tokens 에 걸려 11/8 5로)
 SUM_VERSION = 2          # 2: 노사 입장·숫자 표와 강의 개념을 함께 받는다(2026-11-08)
@@ -155,6 +156,12 @@ KW_SYSTEM = """너는 대학 「고용관계론」 수업을 듣는 학생에게
 _robots, _robots_lock = {}, threading.Lock()
 _google = {"lock": threading.Lock(), "last": 0.0, "used": 0, "off": False}
 _blocked = set()   # 이번 회차에 robots.txt 로 막힌 것을 본 언론사 이름
+
+
+def time_left():
+    """fetch.py 가 정한 회차 시간 상한까지 남은 초. 따로 돌리면 상한이 없다."""
+    d = os.environ.get("LNS_DEADLINE")
+    return float(d) - time.time() if d else 1e9
 
 
 def _get(url, data=None, headers=None, timeout=12, limit=1_500_000, ua=TOOL_UA):
@@ -349,9 +356,14 @@ def cluster(client, anthropic, arts, events, now, used, log):
     taken = {i for e in events for i in e["ids"]}
     cutoff = (now - timedelta(days=EVENT_DAYS)).isoformat()
     todo = [a for a in arts if a["id"] not in taken and a["date"] >= cutoff]
+    total = len(todo)
+    todo = sorted(todo, key=lambda a: a["date"], reverse=True)[:EVENT_TODO_MAX]
     todo.sort(key=lambda a: (a["tags"][0]["ch"] if a.get("tags") else 99, a["date"]))
     joined = made = 0
     for i in range(0, len(todo), EVENT_CHUNK):
+        if time_left() < 7 * 60:
+            log.append(f"사건 묶기 시간 상한으로 멈춤({i}건째)")
+            break
         chunk = todo[i:i + EVENT_CHUNK]
         recent = {e["id"]: e for e in events if e.get("last", "") >= cutoff}
         payload = {
@@ -379,7 +391,7 @@ def cluster(client, anthropic, arts, events, now, used, log):
                          "name": name[:40], "ids": ids, "summary": "", "sumN": 0}, by_id)
             events.append(e)
             made += 1
-    log.append(f"사건 묶기: 대상 {len(todo)}건 → 기존 사건에 {joined}건, 새 사건 {made}개")
+    log.append(f"사건 묶기: 대상 {len(todo)}/{total}건 → 기존 사건에 {joined}건, 새 사건 {made}개")
 
 
 NUM = re.compile(r"\d+(?:[.,]\d+)*")
@@ -440,6 +452,9 @@ def summarize(client, anthropic, events, by_id, descs, used, log):
     got = sum(1 for e in todo if texts[e["id"]])
     done = tables = bad_rows = 0
     for i in range(0, len(todo), EVENT_SUM_BATCH):
+        if time_left() < 5 * 60:
+            log.append(f"사건 요약 시간 상한으로 멈춤({i}개째)")
+            break
         batch = todo[i:i + EVENT_SUM_BATCH]
         payload = [{
             "id": e["id"], "name": e["name"],
@@ -496,7 +511,7 @@ def keywords(client, anthropic, arts, events, now, old, used, log):
                 "events": [{"name": e["name"], "summary": e.get("summary", ""), "articles": len(e["ids"])} for e in evs[:8]],
                 "other_titles": [a["title"] for a in mem if a["id"] not in in_evs][:20],
             })
-        data = ask(client, anthropic, KW_SYSTEM, payload, KW_SCHEMA, "low", used, log, "키워드 요약")
+        data = None if time_left() < 4 * 60 else ask(client, anthropic, KW_SYSTEM, payload, KW_SCHEMA, "low", used, log, "키워드 요약")
         if data:
             got = {r.get("kw"): (r.get("summary") or "").strip() for r in data.get("items", [])}
             for it in items:
@@ -513,13 +528,14 @@ def resolve(arts, now, log):
     """최근 기사의 원문 주소(orig)와 대표 사진(img)을 찾아 둔다. 기사마다 한 번만 시도하고 chk 로 표시한다.
     1) 구글 뉴스 주소는 하나씩 푼다(구글이 몰아서 부르면 막는다). 2) 대표 사진은 여러 언론사를 동시에 본다."""
     t0 = time.time()
+    limit = max(0, min(RESOLVE_SECONDS + 90, time_left() - 90))   # 저장할 시간을 남긴다
     cutoff = (now - timedelta(days=RESOLVE_DAYS)).isoformat()
     todo = sorted((a for a in arts if a["date"] >= cutoff and not a.get("chk")), key=lambda a: a["date"], reverse=True)
     links = 0
     for a in todo:
         if a["via"] == "rss" or a.get("orig"):
             continue
-        if time.time() - t0 > RESOLVE_SECONDS or _google["off"] or _google["used"] >= GOOGLE_MAX:
+        if time.time() - t0 > min(RESOLVE_SECONDS, limit) or _google["off"] or _google["used"] >= GOOGLE_MAX:
             break                   # 못 푼 기사는 chk 없이 남겨 다음 회차에 다시
         url = decode_google(a["url"])
         if url:
@@ -529,7 +545,7 @@ def resolve(arts, now, log):
             a["chk"] = 1            # 이 기사만 안 풀리는 것이면 다시 시도하지 않는다
 
     def photo(a):
-        if time.time() - t0 > RESOLVE_SECONDS + 90:
+        if time.time() - t0 > limit:
             return 0                # 시간이 다 되면 chk 없이 남겨 다음 회차에
         url = a["url"] if a["via"] == "rss" else a["orig"]
         a["chk"] = 1
@@ -578,7 +594,7 @@ def run(now, arts, descs, old_events, old_keywords, log):
     else:
         try:
             import anthropic
-            client = anthropic.Anthropic()
+            client = anthropic.Anthropic(timeout=180, max_retries=1)
         except ImportError:
             log.append("사건·키워드 요약 건너뜀(anthropic 미설치)")
     used = {"in": 0, "out": 0}

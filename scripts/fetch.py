@@ -34,6 +34,17 @@ CHAPTERS = json.loads((ROOT / "chapters.json").read_text(encoding="utf-8"))["cha
 KST = timezone(timedelta(hours=9))
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/130.0 Safari/537.36")
+# 회차 전체 시간 상한(2026-11-29). Actions 단계 제한이 20분이라 넘기면 취소돼 아무것도 저장되지 않는다.
+# 11/27~29 세 번 그렇게 취소됐고, 못 묶은 기사가 다음 날로 쌓여 회차가 더 길어졌다. 상한을 넘기면 AI 단계를 건너뛰고 저장한다.
+BUDGET = 14 * 60
+START = time.time()
+os.environ.setdefault("LNS_DEADLINE", str(START + BUDGET))   # events.py·weekly.py 가 같은 상한을 본다
+def left():
+    """회차 시간 상한까지 남은 초."""
+    return float(os.environ["LNS_DEADLINE"]) - time.time()
+def stamp(what):
+    print(f"[{time.time() - START:5.0f}초] {what}", flush=True)   # 취소돼도 어디까지 갔는지 Actions 기록에 남게
+
 KEEP_DAYS = 45           # 이보다 오래된 기사는 목록에서 뺀다. 하루 120건 안팎이 쌓여 늘리면 화면이 무거워진다
 
 AI_MODEL = "claude-haiku-5-5"   # 질문 후보용 작은 모델(사용자가 받아들인 안, 2026-11-07)
@@ -291,10 +302,13 @@ def annotate(arts, descs, now, log):
         return 0
     cutoff = (now - timedelta(days=AI_DAYS)).isoformat()
     todo = [a for a in arts if "ai" not in a and a["date"] >= cutoff][:AI_MAX]   # arts 는 최신순
-    client = anthropic.Anthropic()
+    client = anthropic.Anthropic(timeout=180, max_retries=1)
     system = ai_system()
     done = 0
     for i in range(0, len(todo), AI_BATCH):
+        if left() < 10 * 60:          # 사건 묶기·요약·저장할 시간을 남긴다
+            log.append(f"질문 후보 시간 상한으로 멈춤({i}건째)")
+            break
         batch = todo[i:i + AI_BATCH]
         payload = [{"id": a["id"], "title": a["title"], "outlet": a["outlet"], "summary": descs.get(a["id"], "")}
                    for a in batch]
@@ -355,6 +369,7 @@ def main():
             by_key[k] = a
     descs = {}   # 기사 id → 이번에 받은 RSS 요약. 질문 후보 만들 때만 쓰고 저장하지 않는다
 
+    stamp("기사 받기")
     got, log = collect()
     if not got:
         print("받은 기사가 하나도 없어 저장하지 않습니다:", " · ".join(log))
@@ -399,10 +414,13 @@ def main():
     if old_events and remap:   # 합쳐서 사라진 기사 id 는 남긴 기사 id 로 바꿔 사건에 그대로 둔다
         for e in old_events.get("items", []):
             e["ids"] = list(dict.fromkeys(remap.get(i, i) for i in e["ids"]))
+    stamp("질문 후보")
     annotate(arts, descs, now, log)
+    stamp("사건·키워드")
     sys.path.insert(0, str(Path(__file__).resolve().parent))
     import events   # 사건 묶음·사건 요약·키워드 요약(매일)
     events_data, keywords_data = events.run(now, arts, descs, old_events, old.get("keywords"), log)
+    stamp("주간 요약")
     import weekly   # 장별 주간 쟁점 요약(주 1회만 실제로 돈다)
     weekly_data = weekly.maybe_run(now, log, old.get("weekly"), arts)
     print(" · ".join(log))
