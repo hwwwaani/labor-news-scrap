@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-16T18:41+09:00",
+"updated":"2026-12-17T11:01+09:00",
 "chapters":[
 {
 "num":1,
@@ -57,6 +57,3607 @@
 ],
 "articles":[
 {
+"id":"a05b97a59d",
+"title":"AI에 일자리 얼마나 뺏겼나…美정부, 고용시장 충격 추적 나선다",
+"url":"https://news.google.com/rss/articles/CBMijgJBVV95cUxPU2JxbDloRVp4dUtub0F2ZkxVLVMxVm1pRGYwT3JLMktfTnZmMk9sb2w3bGhNNWwxYnZLUF9QVlp1aW41MFFXMndHRjA4YU8wckpreC1mRS1WT2ZVNk80QXNhYW9qT25GalhWa09ZX2hGYkhJWkVjUG1XdEc5aWwwYjc0VFNBV0ZuSGNtc3JtNnE5dkV2dlUyWms4Y2NJclJ3NU1GUzQ3VlQ1UDRsN1o0OU5SWHRESEx2N3RobXhfVk1iYjFCbzVjcWZ1bWhiOThnN201UGhrRkdtd0RkcjQ4UFRXb1NhX2xEaWNRUnhCaEtoVnRiYk5QZ0JPRm52ckZnbmk4UVJsdzh4Tmc2RlE?oc=5",
+"outlet":"데일리안",
+"via":"google",
+"date":"2026-12-17T11:00+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":11,
+"kw":[
+"美"
+]
+},
+{
+"ch":1,
+"kw":[
+"AI 일자리"
+]
+}
+],
+"orig":"https://www.dailian.co.kr/news/view/1728361/AI-%EC%9D%BC%EC%9E%90%EB%A6%AC-%EC%96%BC%EB%A7%88%EB%82%98-%EB%BA%8F%EA%B2%BC%EB%82%98%E7%BE%8E%EC%A0%95%EB%B6%80-%EA%B3%A0%EC%9A%A9-2026",
+"chk":1,
+"img":"https://cdnimage.dailian.co.kr/news/202612/news_1797463910981_1728361_m_1.png"
+},
+{
+"id":"6ed17f17dd",
+"title":"한은 노조, 지방 이전 반발 파업 찬반투표…“독립성 위기”",
+"url":"https://news.google.com/rss/articles/CBMibEFVX3lxTFBkVDRaN3hKYTVjS0N4RzlyYjgxN2FpYXZ0Y201d0R1d3VlY3BYWGJDSVNGR1FSRVNsMnFJcFh1OXJ6YkJQMWV4TVVOemhrbDNlNWNJbkZEQU53NkpfLVpqcHh3dW9Qc2o5U1hVXw?oc=5",
+"outlet":"뉴스토피아",
+"via":"google",
+"date":"2026-12-17T10:57+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"파업"
+]
+}
+],
+"orig":"http://www.newstopia.co.kr/news/articleView.html?idxno=37319",
+"chk":1,
+"img":"http://www.newstopia.co.kr/news/thumbnail/202612/37319_38399_5723_v150.jpg"
+},
+{
+"id":"675310f1c1",
+"title":"\"지방 이전 결사반대”…한은 노조, 파업 총투표",
+"url":"https://news.google.com/rss/articles/CBMiZkFVX3lxTE1VZklJeHBfNXFvdGxJWW1tX0xJQWZwR3EwVXZ3eVJUX2dLT3NyenpzTWRsVEo3QUhWaGZGOGRYV3Z5QTFlTWNHQUt0V2x5NmR2UUJiSWR5dlVjc0t4R0RPRm1IV2hadw?oc=5",
+"outlet":"PRESS9",
+"via":"google",
+"date":"2026-12-17T10:51+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"파업"
+]
+}
+],
+"orig":"https://www.press9.kr/news/articleView.html?idxno=90372",
+"chk":1,
+"img":"https://cdn.press9.kr/news/photo/202612/90372_200385_4348.png"
+},
+{
+"id":"e499541500",
+"title":"[정국인터뷰] 김형동② \"사법부 독립은 민주주의 요체\" \"탄핵 정국에도 민생 놓쳐선 안 돼\"",
+"url":"https://news.google.com/rss/articles/CBMibkFVX3lxTFBOTnhkcVpsSFlfVEhkeTNGejUtSG91TWVnNmxrNkNnekZuTW1rMVh2RjBrdjRPM0NkWkhxUkVxOHlyUW5uWE4wQzhGbXA1NWUxVWpHS0c1QXdOOGctM0NjSENLVGRXSVdadm1hWjl3?oc=5",
+"outlet":"폴리뉴스 Polinews",
+"via":"google",
+"date":"2026-12-17T10:51+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"노란봉투법"
+]
+}
+],
+"orig":"https://www.polinews.co.kr/news/articleView.html?idxno=750982",
+"chk":1,
+"img":"https://cdn.polinews.co.kr/news/photo/202612/750982_576659_4327.jpg"
+},
+{
+"id":"b8eac34609",
+"title":"(설명) 서울경제, \"노동장관도 정년 연장 부작용 인정…대책은 나랏돈 땜질인가\" 기사 관련",
+"url":"https://news.google.com/rss/articles/CBMib0FVX3lxTE9XTjV4RWR6bmRDNnhJUWV4eXhQNUh6Q05Tdy0xSS1LRG1TRzUyaVgxeHZhTXV3OXVFYTB0ajRTdFdDOHFocW1rV0g1X1VROXdxM3hHeTl5SlQ3TnNaZkcwUVoyakhaWnlqQjFKWHctbw?oc=5",
+"outlet":"대한민국 정책브리핑",
+"via":"google",
+"date":"2026-12-17T10:50+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":6,
+"kw":[
+"정년"
+]
+}
+],
+"orig":"https://www.korea.kr/briefing/actuallyView.do?newsId=148978191",
+"chk":1
+},
+{
+"id":"5d294f9155",
+"title":"60여년 인천 자동차산업사, ‘공장 안에서, 공장 밖으로’ 첫 공개",
+"url":"https://news.google.com/rss/articles/CBMiUkFVX3lxTE5DdXVNYXVNVmhhWXBWeGRnLVlqREhHRHdtLTB4bmowbTNvTDFpdTJrRWxaWnBwY0N5bVp3MDRSYlVYMWdfSk1WNHR5S3RDQU1lMEE?oc=5",
+"outlet":"경인일보",
+"via":"google",
+"date":"2026-12-17T10:48+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":7,
+"kw":[
+"노동운동"
+]
+}
+],
+"orig":"https://www.kyeongin.com/article/1776946",
+"chk":1,
+"img":"https://wimg.kyeongin.com/news/cms/2026/12/17/news-p.v1.20261217.ec510a23e06f45098bde6c10657875dc_R.jpg"
+},
+{
+"id":"a643063811",
+"title":"與 “한은 이전 우려 존중하지만…정치적 언사 압박 선 넘어”",
+"url":"https://news.google.com/rss/articles/CBMiVEFVX3lxTE8yZ3BSREJlNFlpcEFOc2N1b241eHVpOG1wc1dXME1WM1RWd0k4bjB2LXVvM3BVckFORnllUDVDMEpIMmgwNTJ6SFRrZDRxRUtVSHFVNA?oc=5",
+"outlet":"이투데이",
+"via":"google",
+"date":"2026-12-17T10:44+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":11,
+"kw":[
+"미국 노조"
+]
+}
+],
+"orig":"https://www.etoday.co.kr/news/view/2662113",
+"chk":1,
+"img":"https://img.etoday.co.kr/pto_db/2026/12/20261217104334_2434975_1200_822.jpeg"
+},
+{
+"id":"623b04ad47",
+"title":"한은 노조, 지방 이전 \"결사 반대\"…파업 찬반 총투표 추진",
+"url":"https://news.google.com/rss/articles/CBMijAJBVV95cUxNTlc3Tmp6dXFaSlJlMFVDR0hiTmZpTGZwbGRTNGpaTUZrdURTaVBqZWNackcwYTFzd1MzeGo0SDZYZFVoc1FmNUxPSXVGY1BYdGh4Si13c1FESUZ3M3NJdm5heDYxQ2NoUU56dmt0RUJLZnllV0NCbWw1dXhsWWhYODNVbXVtcENDUXg2NWE2X1dTYjlna3RBQUpoSVhoMGkwdElrU19GaXN3Qkx0OUNidjBmdFhHVVpZODBja1RqTkZIeWVvU2NfWUN6Q3J5NFgwWnNEUXd1c1F5S09Jb3ZpWHp5Ukd2azNDQjAxa0psUVh1S0M1VjllQ3gzS0hpdnpKQXF1MzFEZHd6Zm1W?oc=5",
+"outlet":"데일리안",
+"via":"google",
+"date":"2026-12-17T10:41+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"파업"
+]
+}
+],
+"orig":"https://www.dailian.co.kr/news/view/1728514/%ED%95%9C%EC%9D%80-%EB%85%B8%EC%A1%B0-%EC%A7%80%EB%B0%A9-%EC%9D%B4%EC%A0%84-%EA%B2%B0%EC%82%AC-%EB%B0%98%EB%8C%80%ED%8C%8C%EC%97%85-2026",
+"chk":1,
+"img":"https://cdnimage.dailian.co.kr/news/202612/news_1797471673345_1728514_m_1.jpg"
+},
+{
+"id":"3dfb9decaf",
+"title":"'한은 이전 파동'에 與, 총재까지 나무라나…\"심장-몸 비유 신중치 못했다\"",
+"url":"https://news.google.com/rss/articles/CBMiU0FVX3lxTE5pTlNoTEJKRFhoV2l2R29hSl93ei0xZlB6YUZTRGg1UUlna0M1SnpUNjlGeWtSWm9sRUF2T21JamdNamNDTFdsZnFJMlNRbVFHOTNZ?oc=5",
+"outlet":"데일리안",
+"via":"google",
+"date":"2026-12-17T10:41+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":11,
+"kw":[
+"미국 노조"
+]
+}
+],
+"orig":"https://m.dailian.co.kr/news/view/1728479",
+"chk":1,
+"img":"https://cdnimage.dailian.co.kr/news/202612/news_1797471983313_1728479_m_1.jpg"
+},
+{
+"id":"b94f720668",
+"title":"'노란봉투법' 시행 9개월…장형순 대전시의원, 노동안전 정책토론회 개최",
+"url":"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiQ184b2JXV2RBc0E4ZWlZNWY2RjlOdk9CRFUxUEFzZGE3YTdkdHVVY2FyTFVKYTRJTzgzbHYyWlFuWFR5Z1ppRzVNWkNpYnlON0dJVHpNdVIwWmPSAVZBVV95cUxNQUMwOTRYYVVFOVNnMXdzNXVVR1cySlRVMDlsT2V0aEhLcW1sMm5sbEhRellfTTY4Q3RWNmZvOGV3cGxWWkZqSTN1UFNWdUJsZlpXTmo4dw?oc=5",
+"outlet":"더팩트",
+"via":"google",
+"date":"2026-12-17T10:39+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"노란봉투법"
+]
+}
+],
+"orig":"https://news.tf.co.kr/read/national/2402220.htm",
+"chk":1,
+"img":"https://img.tf.co.kr/article/home/2026/12/17/202684191797471240.jpg"
+},
+{
+"id":"e99e44f5e1",
+"title":"한은 지방 이전 반발 격화…노조 파업 총투표·부서장 집단성명",
+"url":"https://news.google.com/rss/articles/CBMibEFVX3lxTFBFOEw1MG1UTVZ1ank2MEdkOVBhX0JjNGNKbnBlazRKSWI3OW55eFdJbzJUNW9UYjBBalM5X0taQlpQck5SRGViM1Y1d09HNERmR3c5dXI3TVYtamtqRHU1NkJ1eTlVN1J4UlhCUQ?oc=5",
+"outlet":"뉴시안",
+"via":"google",
+"date":"2026-12-17T10:35+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"파업"
+]
+}
+],
+"orig":"https://www.newsian.co.kr/news/articleView.html?idxno=103394",
+"chk":1,
+"img":"https://cdn.newsian.co.kr/news/photo/202612/103394_104398_317.jpg"
+},
+{
+"id":"df0b67ed83",
+"title":"한은 노조, 본부 지방 이전 추진에 파업 찬반투표 결의",
+"url":"https://news.google.com/rss/articles/CBMiS0FVX3lxTE0xUTJQdzExMmpaQkNsM0EzQWhjbUFVX2lVUU9FUG11dmFfUFcyQzBSdG41U1NkRWRRV1M5OUZqWW83eENodnBQSmRWUQ?oc=5",
+"outlet":"재경일보",
+"via":"google",
+"date":"2026-12-17T10:33+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"파업"
+]
+},
+{
+"ch":11,
+"kw":[
+"해외 노조 파업"
+]
+}
+],
+"orig":"https://news.jkn.co.kr/post/1172392",
+"chk":1
+},
+{
+"id":"7ce91b77ea",
+"title":"코딩 몰라도 AI 자격증 도전… 세종대 대학일자리플러스센터, 겨울방학 실무교육",
+"url":"https://news.google.com/rss/articles/CBMiakFVX3lxTE9iWXRfc2JVNFIydGhNWUtFbnl6bnp5eU9YbFJJV05lUEZ3MlptNXAyVWYyNzNxQWgtdl9pLUpQRXd6WmhzNjZSSjNMeTc1aXEzNWJTdnBYTmNQcXJGdTRHazFCYTBIODJrbGc?oc=5",
+"outlet":"천지일보",
+"via":"google",
+"date":"2026-12-17T10:31+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":1,
+"kw":[
+"AI 일자리"
+]
+}
+],
+"orig":"https://www.newscj.com/news/articleView.html?idxno=3458278",
+"chk":1,
+"img":"https://cdn.newscj.com/news/thumbnail/202612/3458278_3589514_2321_v150.jpg"
+},
+{
+"id":"c2ebea190f",
+"title":"세종대 일자리플러스센터, ‘동계 AICE Basic 자격 과정’ 운영",
+"url":"https://news.google.com/rss/articles/CBMibEFVX3lxTFBCVkkybmdaYVJ2SXpnT2NtOGZQekxqV01XclJxQW8zVjZxSU9qelFfWjF4bjNGSzBlejlucHo5ajZvV0EyYUVSU0dkVVI4SkRQUV9Gd0JLYURfZ1h2Q0ZrTVkzRGFDSGdfMFZaUQ?oc=5",
+"outlet":"뉴스웰",
+"via":"google",
+"date":"2026-12-17T10:27+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":1,
+"kw":[
+"AI 일자리"
+]
+}
+],
+"orig":"https://www.newswell.co.kr/news/articleView.html?idxno=24631",
+"chk":1,
+"img":"http://www.newswell.co.kr/news/thumbnail/202612/24631_39002_5846_v150.jpg"
+},
+{
+"id":"565b6135a4",
+"title":"與, 한은 '이전설' 반발에 \"공식화 안됐는데 정치언사…선 넘어\"",
+"url":"https://news.google.com/rss/articles/CBMiUkFVX3lxTE1JWW80RERJRmg5M2dDVUEwX2E1bkxIUE50U1lfU1g3WEVVSE5DMFN0R2hpVkFlWmw3Tms2WjlVMTZpRHFBVzljVmhJRkRoQVNhZ2c?oc=5",
+"outlet":"매일경제 마켓",
+"via":"google",
+"date":"2026-12-17T10:25+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":11,
+"kw":[
+"미국 노조"
+]
+}
+],
+"orig":"https://stock.mk.co.kr/news/view/1219089",
+"chk":1
+},
+{
+"id":"a389da6dbe",
+"title":"경기도 노동안전지킴이 예산 전액 삭감 위기…산재 예방 공백 우려",
+"url":"https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2aC01NWFPanlPSWllc243X2wtemtoTzk3LWM5VkF5Z01UX3liV3BtY2hHVHo4VVNQaHgyTmg3Ujg5TFJfM1pQRXh2NU1oM2NMb2l2LXBkRXg2V3ZOVVRUQW5mVznSAWhBVV95cUxQY2xoQzJTeUZsYld4dlVaWTFXa3FVWjJya3g2ckVUaG51eFdwQklaWGJzeDVrZ2F1T0Y5c2M4dkN2bkZ0VDNfMGtZdzVCdF9fY2Y2cWFHMGZfMEVadWQ1ZlFYLVhQYThNeg?oc=5",
+"outlet":"경인방송 뉴스",
+"via":"google",
+"date":"2026-12-17T10:22+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":4,
+"kw":[
+"산재"
+]
+}
+],
+"orig":"https://news.ifm.kr/news/articleView.html?idxno=487557",
+"chk":1,
+"img":"https://cdn.news.ifm.kr/news/thumbnail/202612/487557_161029_178_v150.jpg"
+},
+{
+"id":"a03155e955",
+"title":"한은 노조, 지방 이전 추진에 파업 총투표…15년 만에 사내 집회",
+"url":"https://news.google.com/rss/articles/CBMiakFVX3lxTFBCd0hBU3NtanRuVGdwRHFYbmF1YUZETEhPUUNXT0V2b0h2akFsb2NQdWN0cElPN09uU0dvaG1SbUt6el9OWm54RnN6c0IwRUdEcmpEdFF4aURRcEhVRnVjRFpvWEcxMGp0WFE?oc=5",
+"outlet":"hidomin.com",
+"via":"google",
+"date":"2026-12-17T10:21+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"파업"
+]
+}
+],
+"orig":"https://www.hidomin.com/news/articleView.html?idxno=734243",
+"chk":1,
+"img":"https://cdn.hidomin.com/news/photo/202612/734243_438103_1937.jpg"
+},
+{
+"id":"7e198c5b24",
+"title":"충남공무원노조, 도청 전체 공무원 대상 설문조사 통해 선정·인증서 수여",
+"url":"https://news.google.com/rss/articles/CBMia0FVX3lxTFAyTUFQYW5tNXVhQVBmaWFfVndfaThzaTRHcUhPMFpkVVFwbGJ0eWsyYWFPV0twb1hWN25maXpPRWt2cGFQSzdRM21ERlZsMGxDVF80OVAtX01YZDYtUEVJMXRZdW9sOHFfaUNB?oc=5",
+"outlet":"일간투데이",
+"via":"google",
+"date":"2026-12-17T10:20+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":10,
+"kw":[
+"공무원노조"
+]
+},
+{
+"ch":9,
+"kw":[
+"공무원노조"
+]
+}
+],
+"orig":"https://www.dtoday.co.kr/news/articleView.html?idxno=811171",
+"chk":1,
+"img":"https://cdn.dtoday.co.kr/news/thumbnail/202612/811171_684859_643_v150.jpg"
+},
+{
+"id":"10e1a79557",
+"title":"노동부, 고용노동정책 전문가 간담회 개최…AI 확산 노동시장 변화 논의",
+"url":"https://news.google.com/rss/articles/CBMiowJBVV95cUxNQzZ2OXZOc0NEZUc2OWlaWEtoOVd5dndaVmg4eFNUQWFUdVA4MkdFMTYtZGtZSTk1QjBDS3oxcVhhRWRwd2djYTlESUFuTmo1SG04Y0xpX2Vxam9zMmtlblQ0RE95dTRFRkpFU2dtaHZETjFmVy02YUNwSGdMRDVPb281Nk4zaWt4RFh1UmFxR19uT3pfTWhNM0NqcjBWWDFDTHU1YWN0THB0Nmg5eWRBUEsyLUxJLXhFMndxM1JHaWFmTWxYOEdWSDhlZUs1aVdTVktmakc4RDk4UmxNNXgwTzZzLTFSeDdIMlZZVlN4Tko2Y3pJTWw0a1ZlSjhOX2hxSjF2SVlsZVBqeFRlTFFZR0ktMzhGdmtZNkpFMHI1SnM0Y0E?oc=5",
+"outlet":"데일리안",
+"via":"google",
+"date":"2026-12-17T10:16+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":1,
+"kw":[
+"노동시장"
+]
+},
+{
+"ch":7,
+"kw":[
+"사회적 대화 노동"
+]
+}
+],
+"orig":"https://www.dailian.co.kr/news/view/1728478/%EB%85%B8%EB%8F%99%EB%B6%80-%EA%B3%A0%EC%9A%A9%EB%85%B8%EB%8F%99%EC%A0%95%EC%B1%85-%EC%A0%84%EB%AC%B8%EA%B0%80-%EA%B0%84%EB%8B%B4%ED%9A%8C-%EA%B0%9C-2026",
+"chk":1,
+"img":"https://cdnimage.dailian.co.kr/news/202612/news_1797470179698_1728478_m_1.jpeg"
+},
+{
+"id":"2db4586b5f",
+"title":"한은 노조, 지방 이전 반발 확산 … 파업 찬반 총투표 추진",
+"url":"https://news.google.com/rss/articles/CBMie0FVX3lxTE9sM3B1bERyRWtfdkxRcmtVTGxUZlYtWHpJWGdZdGQyc0tLYk83VGoweGFVY0tQSWM5RVpyRDlxU25mNEVxYWFzS3BVbUkyRzRicVRraklDRkRoVXgydnVYZncyQ1Mtbi01U2Vvd3FxeWJvWkR0UHFEMUhCb9IBgAFBVV95cUxQamlvSGdxQ004NXJVNU9TNG1idVZMYzlOakxsSUZBQ2NKeGpJbFM2UkVNRDlwS0VaVl96aFMxaEk5NndMWUUyTi1VMFJJZW1DdGdKU1FPdjBlY1MtQWQ0NDNWMzUyU05lTnlCY2x2TUpQZ2Vqd2x1R1FYM2EwcUJiVw?oc=5",
+"outlet":"뉴데일리 경제",
+"via":"google",
+"date":"2026-12-17T10:16+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"파업"
+]
+}
+],
+"orig":"https://biz.newdaily.co.kr/site/data/html/2026/12/17/2026121750098.html",
+"chk":1,
+"img":"https://image.newdaily.co.kr/site/data/img/2026/12/17/2026121750098_0.jpg?u=20261217101636"
+},
+{
+"id":"cb9b630e30",
+"title":"한국은행 지방 이전 반발 노조 파업 찬반투표",
+"url":"https://news.google.com/rss/articles/CBMiV0FVX3lxTE9YTUtFSTd1dEJfT05tX2J2TFo1d0k1enNGVjA5ZGRxenMtVUoyWndrWE9RdXpNTVNaTGdGN3M2SlZMYkdESXo0Yzl3VmxzbWYyLUNzSm5GZ9IBXEFVX3lxTFA1MjFaSm5leHFFd29kS2pxNFpjMUltQnZreXNwazlGUi12VzhDVFBCbGE0OUpVMngyNjJETGJ4SnpiWUxPWGpWbU1rYkIxNF83R1JIVDlFZklINGVj?oc=5",
+"outlet":"기독일보",
+"via":"google",
+"date":"2026-12-17T10:16+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"파업"
+]
+}
+],
+"orig":"https://www.christiandaily.co.kr/news/169379",
+"chk":1,
+"img":"https://images.christiandaily.co.kr/data/images/full/157546/image.jpg"
+},
+{
+"id":"fe3b54e6d4",
+"title":"손경식 경총 회장 \"정년연장, 청년 일자리 문제와 함께 풀어야\"",
+"url":"https://news.google.com/rss/articles/CBMijwFBVV95cUxOZjhzdElTTkNUVU4teVBQVWY1R1VXdHlVVElQdnlRV0hqeVNzSmRkMDI3OFlBYVhxOWF3dkhCV2RtS041OEpfTXdKQlB0eDBpdi02Q2xhUk9pRzVBZ1JuZUlSeEh3V1VMRzE3SFM1dUZqQXhkWS1KQlhWTzhPVGF1c3hMOVJMcE1hdTdrZUx2MA?oc=5",
+"outlet":"조선일보",
+"via":"google",
+"date":"2026-12-17T10:15+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":6,
+"kw":[
+"정년"
+]
+},
+{
+"ch":1,
+"kw":[
+"청년 일자리"
+]
+},
+{
+"ch":8,
+"kw":[
+"경총"
+]
+}
+],
+"orig":"https://www.chosun.com/economy/industry-company/2026/12/17/VG4BKURNKRHCFIN4VUOXKSE54Y/",
+"chk":1
+},
+{
+"id":"0c02b978bb",
+"title":"세종대 대학일자리플러스센터, 겨울방학 'AICE Basic' 운영...청년 AI 실무역량 키운다",
+"url":"https://news.google.com/rss/articles/CBMickFVX3lxTE1xN0V3UXVOWGZGWGVCUHpkRXRQWHpZaERrUTF1OU5HTi15VHNUWUROWnpXb2VFY2EtbHFnMkw2UzYzS3NGQzR4cXRvbm9mVmtrd2szYzBCUFlpN242aUdLb2pWUU5aQVUzV3hULW1VZnZ1dw?oc=5",
+"outlet":"중앙이코노미뉴스",
+"via":"google",
+"date":"2026-12-17T10:13+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":1,
+"kw":[
+"AI 일자리"
+]
+}
+],
+"orig":"https://www.joongangenews.com/news/articleView.html?idxno=571692",
+"chk":1,
+"img":"https://cdn.joongangenews.com/news/photo/202612/571692_380025_122.jpg"
+},
+{
+"id":"201eae7816",
+"title":"與권칠승, 한은 노조 향해 \"반대 의사 표현에 지킬 선 있어…정치적 언사 부적절\"",
+"url":"https://news.google.com/rss/articles/CBMickFVX3lxTFA0bFBlYmc4UlNYbmRFRzVrS3RSX19OVW0zS2N4dVFjU29jdWJ5Rm5ldzhmWV80LXJlUkQ4TVFPS3phWGdUSmJYWk9QNURNZXZDMFRxeUZhXzlhMktESFZRemNQVlFnb3N0UHZ2MlZ5SVdtQQ?oc=5",
+"outlet":"KB Think",
+"via":"google",
+"date":"2026-12-17T10:13+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":11,
+"kw":[
+"미국 노조"
+]
+}
+],
+"orig":"https://kbthink.com/news-list/view.html?newsId=20261217101343971",
+"chk":1,
+"img":"https://kbthink.com/content/dam/tam-dcp-cms/kbthink/KB의 생각_한글.png"
+},
+{
+"id":"a251bf2451",
+"title":"증평군, 간부공무원 대상 폭력예방교육",
+"url":"https://news.google.com/rss/articles/CBMiY0FVX3lxTE5tY00tNXFveEl0emQyZUN5WmZ0cXFXRXdqU1FhSFdqd05VZnd5QW9rQUIwRVdPb290SU5BZUdpeWQ1MjR2cFB0bGhISElJbnJZM2JWN3JXVjRDTXlYZDNEUHRmcw?oc=5",
+"outlet":"경기뉴스원",
+"via":"google",
+"date":"2026-12-17T10:12+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":5,
+"kw":[
+"직장 내 성희롱"
+]
+}
+],
+"orig":"https://www.ggnews1.co.kr/news/article.html?no=710071",
+"chk":1,
+"img":"https://www.ggnews1.co.kr/data/photos/portnews/202612/20261217094658-95971.jpg"
+},
+{
+"id":"0aa5d5689e",
+"title":"\"FA 관련 발언 의미 잘못 전달됐다\" 뿔난 스킨스…피츠버그와 연장 계약 가능성 충분",
+"url":"https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhOHUzd2w1TXFsYjZ3bEFyOVZIVThaX0haVmlsOXZGVE1iWF91Rkx0WnVoN0dRcmczcHZZSlpsN1l2dWRraHMyTEsyeW42LXFBcjU0aXB3YXJGaDdsZTVhN19uZEVtZw?oc=5",
+"outlet":"마이데일리",
+"via":"google",
+"date":"2026-12-17T10:12+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":11,
+"kw":[
+"미국 노조"
+]
+}
+],
+"orig":"https://www.mydaily.co.kr/page/view/2026121710064557757",
+"chk":1,
+"img":"https://img.mydaily.co.kr/photos/2026/12/17/2026121710080252671_x.jpg"
+},
+{
+"id":"3c32b77a15",
+"title":"[현장] 한은 노조, 지방이전설에 '결사항전' 선포…출근길 집회 열어",
+"url":"https://news.google.com/rss/articles/CBMiXkFVX3lxTE9iTXh0OVZadF9QVkF2R1JfVURDbnotV2p2UEJpZHlMQ243UzhzUjNzbThXM0xrVUEtbk1ZOGYteVI4T0J5N1JUcGd4Nm5jWkxSN0sxTDlMUlBrTXdaZFE?oc=5",
+"outlet":"뉴스투데이",
+"via":"google",
+"date":"2026-12-17T10:11+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"파업 노조"
+]
+}
+],
+"orig":"https://www.news2day.co.kr/article/20261217500129",
+"chk":1,
+"img":"https://cdn.news2day.co.kr/data2/content/image/2026/12/17/.cache/512/20261217500122.jpg"
+},
+{
+"id":"b81faf9a8a",
+"title":"격랑의 한국은행…지방 이전에 맞서 노사 한목소리",
+"url":"https://news.google.com/rss/articles/CBMiY0FVX3lxTFBzd2xfZXJBMDdOOXBvUHdiRFdDenFjbVNqWDJBeGVmRUxNQ1psTmZkVjMtV1ZiRGRBN0ZuTXN3dlo1QnJxRHdqMGlTdmQ4RklwSk4tbEV4QUxNVXY2TVB2aGpNMA?oc=5",
+"outlet":"조세금융신문",
+"via":"google",
+"date":"2026-12-17T10:11+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":10,
+"kw":[
+"공공기관 노조"
+]
+},
+{
+"ch":11,
+"kw":[
+"해외 노조 파업"
+]
+}
+],
+"orig":"https://www.tfmedia.co.kr/news/article.html?no=209830",
+"chk":1,
+"img":"https://www.tfmedia.co.kr/data/photos/20261251/art_17974697207806_ad2fd4.jpg"
+},
+{
+"id":"79d9070a34",
+"title":"한국은행 노조, 지방 이전 반발…조합원 파업 찬반투표 추진",
+"url":"https://news.google.com/rss/articles/CBMia0FVX3lxTE5ETU5sWlFsS0tiREpZdUNERFdFQkpYSVVTRU5hWW9BVFVCZU1EOUJGS2ZJOGhLSXhnUlV1ZUdjbkdQSWkxVERka0ZQRmZSX0RKbmQ4aExwY2QwYzVQNzZMbF9TMXZIUm1sVEZr?oc=5",
+"outlet":"뉴스인",
+"via":"google",
+"date":"2026-12-17T10:08+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"파업"
+]
+}
+],
+"orig":"https://www.newsin.co.kr/news/articleView.html?idxno=135682",
+"chk":1,
+"img":"https://cdn.newsin.co.kr/news/thumbnail/202612/135682_145957_811_v150.jpg"
+},
+{
+"id":"98bd8442ad",
+"title":"한보총, AI 활용 산업재해 예방 위한 경영책임자 역할 강조",
+"url":"https://news.google.com/rss/articles/CBMicEFVX3lxTE42eHFncUxqbkIxOUhOZFBhcUxiOG84ZlRBQjRSZGw1OFF0a1E3SmI5N1NTdlpnbURtWlZyOUNYWEU4SDA2VHhpOE5nbHlQUmtTdk5kajBRQ1lGTzA3YkNyNEZVNXdwQ21MSm5tRFFycnQ?oc=5",
+"outlet":"안전신문",
+"via":"google",
+"date":"2026-12-17T10:03+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":4,
+"kw":[
+"산업재해"
+]
+}
+],
+"orig":"https://www.safetynews.co.kr/news/articleView.html?idxno=252178",
+"chk":1,
+"img":"https://cdn.safetynews.co.kr/news/thumbnail/202612/252178_252879_259_v150.jpg"
+},
+{
+"id":"f458be07d6",
+"title":"한은 노조, 세종 이전설에 \"파업 찬반 총투표 추진\"",
+"url":"https://news.google.com/rss/articles/CBMib0FVX3lxTE9GZlRFOVZic1U2cC1hZ3NiSXQ1UnlvTEowdnJpY05xeDNsYlJvY21wazVjWmlZM3c1dEdydTdMQTkxYTRULWRZUDA4ZElYX29hVi1OMXAyRC1UVXFpSUZyS1hLbTNxbENlWUs4MlIydw?oc=5",
+"outlet":"대전일보",
+"via":"google",
+"date":"2026-12-17T10:03+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"파업"
+]
+}
+],
+"orig":"https://www.daejonilbo.com/news/articleView.html?idxno=2321360",
+"chk":1,
+"img":"https://cdn.daejonilbo.com/news/photo/202612/2321360_758905_0320.jpg"
+},
+{
+"id":"66a16bbfd4",
+"title":"경총 손경식 \"정년연장 앞서 고령·청년 동시고용 여건 마련을\"",
+"url":"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WZDdidFhLRzMyLXd0NzF4dnpPUDc0dVlNMkJPU2VRejZWdmo0LTc1RGRlaE9RdUE1N2tDeTBOVTBMRzd3bHVpOXdqZVJMNllxd0JFcGlNVHJTbk3SAWBBVV95cUxNUlVpUkVjS2lhU3RaQm14ekRyaFRqc1NtSjNUUXlQejJrOTRNX3RkN1I0V0pUZGxacWZUV1dPU2Nlbl9sci1mc1djWDVHUXN6X2xwam1jcGgtSlI3Q1pnTno?oc=5",
+"outlet":"연합뉴스",
+"via":"google",
+"date":"2026-12-17T10:01+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":6,
+"kw":[
+"정년",
+"고령"
+]
+},
+{
+"ch":8,
+"kw":[
+"경총"
+]
+}
+],
+"orig":"https://www.yna.co.kr/view/AKR20261217054800003",
+"chk":1
+},
+{
+"id":"e2a4e5aad0",
+"title":"노동장관 \"연공형 임금으론 AX 대응 못해…임금체계 개편해야\"",
+"url":"https://news.google.com/rss/articles/CBMigAFBVV95cUxPdVNCWXlmaEtmUHNUaU5odllfdVJnbU5uZXZySmR4QWc5OG9MS3hqakF6b1doTzRyOHZ3NlowS043VjVUTkllNHJTZFZCZ003MGpERHdPTVNZYzU0bm5PVkJDUnBRbklLWkFZbk5RQmxmdGpUZWJpOUVtTnE1WS1JOA?oc=5",
+"outlet":"이데일리",
+"via":"google",
+"date":"2026-12-17T10:00+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":2,
+"kw":[
+"비정규직"
+]
+}
+],
+"orig":"https://www.edaily.co.kr/News/Read?newsId=02282886645679504&mediaCodeNo=257",
+"chk":1,
+"img":"https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26121701002048600215231.jpg"
+},
+{
+"id":"65bf146708",
+"title":"김영훈 노동부 장관 \"정년연장 하지 않으면 사회경제적 비용 너무 크다\"",
+"url":"https://news.google.com/rss/articles/CBMiXEFVX3lxTFBmV3JhTlo3TlJoMGNJSE5PQmE3dUxWSGgtTWhka0hoUWx6X3RjQWFOcDdZcEh4eDVobEFnZGUxVFVlekxTNmZxaWdYbVBsQkhlQU9ZWXd1UFdxdEth?oc=5",
+"outlet":"뉴스핌",
+"via":"google",
+"date":"2026-12-17T10:00+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":6,
+"kw":[
+"정년"
+]
+}
+],
+"orig":"https://www.newspim.com/news/view/20261217000229",
+"chk":1,
+"img":"https://img.newspim.com/news/2026/12/17/261217092231015_t1.jpg"
+},
+{
+"id":"2867d973b9",
+"title":"안양시, 공무원노조 새 임원진과 상생 협력 강화",
+"url":"https://news.google.com/rss/articles/CBMiYEFVX3lxTE56ZDVUenk5Z1RsRmpHUk9hUEhuN1dmQWR3X0tvMXZYMk1TeHkwOXBVY0lZTjJEVncxYUZJNE5NXzdzc2piVnZ0b1RiSVdqOVRDeEJDTUIzNE5aa2pKOWNkSQ?oc=5",
+"outlet":"메트로신문",
+"via":"google",
+"date":"2026-12-17T10:00+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":10,
+"kw":[
+"공무원노조"
+]
+},
+{
+"ch":9,
+"kw":[
+"공무원노조"
+]
+}
+],
+"orig":"https://www.metroseoul.co.kr/article/20261216501289",
+"chk":1
+},
+{
+"id":"0a906e5947",
+"title":"한국은행 지방 이전 논란 본격화…한은 노조, 파업 찬반 총투표 추진",
+"url":"https://news.google.com/rss/articles/CBMiXEFVX3lxTFBfM21ibm5NVXo5SWFySFJ3QWdfMFRfS2RCdjlQUy1FaDZxQVRKMzVXMWE3aU5mVEpXVl84alhiTU9HMzBzc0FLODdpdnF0R204WUhCbVVyMGprSjJP?oc=5",
+"outlet":"뉴스핌",
+"via":"google",
+"date":"2026-12-17T09:59+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"파업"
+]
+},
+{
+"ch":10,
+"kw":[
+"공공기관 노조"
+]
+},
+{
+"ch":11,
+"kw":[
+"해외 노조 파업"
+]
+}
+],
+"orig":"https://www.newspim.com/news/view/20261217000302",
+"chk":1,
+"img":"https://img.newspim.com/news/2026/12/17/2612170952463820_275_tc.jpg"
+},
+{
+"id":"fa07aa0935",
+"title":"한은 본점 지방 이전 논란…신현송 총재 “금융 중심지에 있어야”",
+"url":"https://news.google.com/rss/articles/CBMibEFVX3lxTE53SFYwcGU3bFF2bFlOMktscmY0UWNYWllkbnpKbDBNbnhwNDdBSXVXTkRQdklvWkdScW5KbEVfNDByUkNGeTJ6aXdpcGFpUDRrUlVwaEZFLTM4eHpTV09aU08wcXZjSDlZUkdqddIBcEFVX3lxTE5Xb1c4UDFFMnhVM2ZQY1UzNDVaSTBYUU44THBvZVoxbE9icmJQS1lyOExNcGNVVmo1dDZsRzBmZEsxbWI0azd3VmZxR3dXZDUtSzQwRWNGU2cxOU8xRVR2MG0yVWUtWjdWdmFfLTJraHI?oc=5",
+"outlet":"내외뉴스통신",
+"via":"google",
+"date":"2026-12-17T09:59+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":10,
+"kw":[
+"공공기관 노조"
+]
+}
+],
+"orig":"http://www.nbnnews.co.kr/news/articleView.html?idxno=1078492",
+"chk":1,
+"img":"https://cdn.nbnnews.co.kr/news/thumbnail/202612/1078492_1138349_5956_v150.jpg"
+},
+{
+"id":"980767f294",
+"title":"한국은행 지방 이전 반발 확산…노조, 파업 투표 추진·부서장들도 집단 대응",
+"url":"https://news.google.com/rss/articles/CBMiaEFVX3lxTE8zRTNHcS15QkZqWlFFaWNaWlFBY2YxenIwYWhHNmxHZ3FuT0cxRE1RM296UDRETGUzbFZYYXVxMC1pZDRvekhFVVdLVXRRa0g1QlpfLUcwMnRIdzlnVGJpMGljUFdvQW9L?oc=5",
+"outlet":"Queen 이코노미퀸",
+"via":"google",
+"date":"2026-12-17T09:57+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"파업"
+]
+}
+],
+"orig":"http://www.queen.co.kr/news/articleView.html?idxno=468095",
+"chk":1,
+"img":"http://cdn.queen.co.kr/news/thumbnail/202612/468095_215602_5639_v150.jpg"
+},
+{
+"id":"f83fa9e989",
+"title":"원주시 공무원노조, 최혁진 의원실 자료 요구 자제 촉구",
+"url":"https://news.google.com/rss/articles/CBMiZEFVX3lxTFBOWWNJODN5NE11ejZsQzEweEM2a1RSSDl2N1VqLXpFSktsY2ZrQUg2TDJaV0draDI4Uk5FbGJhTHJJSXFjOWFzcWp5QUxtdERXcWNhZ2hORlZPcUJjckowY0VrSnY?oc=5",
+"outlet":"G1방송",
+"via":"google",
+"date":"2026-12-17T09:57+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":10,
+"kw":[
+"공무원노조"
+]
+},
+{
+"ch":9,
+"kw":[
+"공무원노조"
+]
+}
+],
+"orig":"https://www.g1tv.co.kr/news/?mid=1_207_3&newsid=352527",
+"chk":1,
+"img":"https://www.g1tv.co.kr/thumb/NEWSMEDIA/LINE/2026/12/LINE20261217_09.jpg"
+},
+{
+"id":"961176366e",
+"title":"법무법인 화우, 문해진 前 르노코리아 법무총괄 영입… 외국계·제조업 노동 자문 강화",
+"url":"https://news.google.com/rss/articles/CBMigwFBVV95cUxPWWFWc2FNNnhiS0VGZWtnNC1NU29taE9ubmtlVzYycWJSVFdCcjRNTDhQZlIzYzg4VmpKX3I2aVRGM2dNbFhNQWZXaU5rQnZROWRnVzVpTGRndzhxWWtkMWZrNFZWY1Y2MHMyY01PSHpVb0EybU9WQjJnMDFrbFQxWnNsMNIBlwFBVV95cUxPZVQxaHo1ME81c19DVW1vVjltTTJWYXUtT3UtTlhiVEppNUdSMjFsN1g2TktUMS1NRWxkTWV1QnNDaUlCTnBYbHJCR19EdjIzSlp4UHYtdWdoYnpSQWFTakNWSnByejdpR0gyWG5pV3FBWEJ1RWlhSG1nRXB5anZUaFRVWUdDVG5GMDNocmg1YVpZV1YtZDFR?oc=5",
+"outlet":"Chosunbiz",
+"via":"google",
+"date":"2026-12-17T09:54+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":11,
+"kw":[
+"해외 노조 파업"
+]
+}
+],
+"orig":"https://biz.chosun.com/topics/law_firm/2026/12/17/645FZZZB7VD4LGWJHB4EUQITBE/",
+"chk":1
+},
+{
+"id":"9c85d754bd",
+"title":"[속보] 한국은행 노조, 지방 이전 반발해 파업 찬반 총투표 추진…정부와 정면충돌 예고",
+"url":"https://news.google.com/rss/articles/CBMia0FVX3lxTE1jMVo0bVh2U1FYQndtRnFWX2NwYkRZU3lQUnJORHlwUkVYUUFIVHRuS2RqeW5JUGtZNjUtWl9RaklScmFsSnF6TWJsb3BYVmF5ZTlUZFE4blNwa3lRR1ZDeUJhZTFGX3VGQWZ3?oc=5",
+"outlet":"독립신문",
+"via":"google",
+"date":"2026-12-17T09:54+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"파업"
+]
+},
+{
+"ch":11,
+"kw":[
+"해외 노조 파업"
+]
+}
+],
+"orig":"https://www.ainews1.co.kr/news/articleView.html?idxno=39885",
+"chk":1,
+"img":"https://cdn.ainews1.co.kr/news/photo/202612/39885_39593_497.jpeg"
+},
+{
+"id":"f23b5f078b",
+"title":"한국은행 노조, 파업 찬반 투표 돌입...23일 정부의 2차 공공기관 이전 발표 앞두고 반발",
+"url":"https://news.google.com/rss/articles/CBMifEFVX3lxTFBmb2ViMDh1b1Bnc2FpdF85d3ljWG1tUGZYS09tYjJqTFdFR0dON2VnVk85aXlTVkd4bmRacHJjTmV4aE9pT1NrdkhPUS1rYU1FYzBqVlU3RWtEeGMySGFHcnV5anlGaHNaRTNLS3k1bWF0MDh3ZkwyZGd0QWw?oc=5",
+"outlet":"비욘드포스트",
+"via":"google",
+"date":"2026-12-17T09:53+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"공공기관",
+"파업"
+]
+},
+{
+"ch":10,
+"kw":[
+"공공기관 노조"
+]
+}
+],
+"orig":"https://www.beyondpost.co.kr/view.php?ud=2026121709484519722aaae0046f_30",
+"chk":1,
+"img":"https://cgeimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=202612170949150985502aaae0046f3912410149.jpg&nmt=30"
+},
+{
+"id":"1be1dc914e",
+"title":"한은 노조, 본점 지방 이전 반발…파업 여부 조합원 총투표 추진",
+"url":"https://news.google.com/rss/articles/CBMia0FVX3lxTE5SVHdkY1h4aUhPbTJ4eU42M1BadFFicVN0UkZGZ3VTUUpDY1F1aFZtMmZfcTgxS0JURi1aalNFWmNUcmYxWldhSUZLcHAzRW9IYkl3REIyZHdRLTFPMjVtVXljYXlwemdJN1RN?oc=5",
+"outlet":"서울뉴스통신",
+"via":"google",
+"date":"2026-12-17T09:53+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"파업"
+]
+}
+],
+"orig":"http://www.snakorea.com/news/articleView.html?idxno=1072641",
+"chk":1
+},
+{
+"id":"5f6a4aed12",
+"title":"[속보] \"지방 이전 안돼\"...한은 노조 '파업 찬반 총투표' 예고",
+"url":"https://news.google.com/rss/articles/CBMiYkFVX3lxTE12TmFtUUFqV0dTNVM5SkdsUFpsY2dRcDExWVpieW90aFdtMURyN2EwTlpaUVhDODFNNWR6SlM5OU4xZ2Fid2M4eUg4VVBZcXlMZ1UyWFk2QzdYZ0VfaGFCd2VB?oc=5",
+"outlet":"이코노미스트",
+"via":"google",
+"date":"2026-12-17T09:51+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"파업"
+]
+},
+{
+"ch":11,
+"kw":[
+"해외 노조 파업"
+]
+}
+],
+"orig":"https://economist.co.kr/article/view/ecn202612170008",
+"chk":1,
+"img":"https://economist.co.kr/data/ecn/image/2026/12/17/ecn20261217000017.800x.0.jpg"
+},
+{
+"id":"3b8abb58fd",
+"title":"AP통신 \"야구팬 60% MLB 샐러리캡 도입 찬성…경기 취소는 공동 책임'\"",
+"url":"https://news.google.com/rss/articles/CBMiYEFVX3lxTE9WaFhLWTRYaDJRRVpTWE5JQnA1NEs3Z1BpblNxVkJFNWxWYVY2eXFTTl9Hb1pXUnZQa0VFakNkVzdyM0ZGWkNBRUhGdWtQaGFuNzlVS1lOTW91V3VleWtXbdIBeEFVX3lxTE1fRDI5OVh2Wk5McHpQMWRmS0hDclZ3b1Y0YzZqRER5T3FaRGNmWnpad25fSnV1R1FXYUY3WUktSmNwTVh4OW5yOXRMR3Q5dXVjOWJmY2FMaDByczd4VnA3bzhFRkM0YTBCemZRdzkwbFEzOVFIZ2x1Tw?oc=5",
+"outlet":"뉴시스",
+"via":"google",
+"date":"2026-12-17T09:51+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":11,
+"kw":[
+"미국 노조"
+]
+}
+]
+},
+{
+"id":"90bfb4365b",
+"title":"“지방 이전 결사반대”…한국은행 노조, 15년 만에 사내 단체 집회",
+"url":"https://news.google.com/rss/articles/CBMiW0FVX3lxTE9QYWkxanBMamRwVC1PUUh5Yl81cG5xZE9VOXByWmkwaFB0WEMtR2FzX192VEJJeWFvRmhyT3V3TlhZSDVqaFBiWHZnaGFwbmNOMHdOdW9ZcE11YkU?oc=5",
+"outlet":"경기일보",
+"via":"google",
+"date":"2026-12-17T09:49+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"파업 노조"
+]
+}
+]
+},
+{
+"id":"66912c28d4",
+"title":"한국은행, '지방 이전' 반발 격화…노조 파업 총투표 추진",
+"url":"https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lYXBiVjJPd2lVajNPRTVJbEt4YVk0RjhPdWVYbnpuSU05ZlRHdjd5eGF0MktFSVhTSFNFRENWWFY5SEUxYWpaM3hab2ZhVmxqdFBYZjJVTHZfU3BCc3hsbtIBeEFVX3lxTE9qekhtUllSbmRwalZSMjVjWXYxVi1ieGRTMXk3S281clJHM1UtVm9qdm5WRnlDUDFWSW43Y3F5UFpRYWZtVG0zLVpxTXFadUVKWFhNSTdENlY0VlBRNG5zbnFKblhvZkJnc0h4ckRTLTMtSGtUTmNtTw?oc=5",
+"outlet":"뉴시스",
+"via":"google",
+"date":"2026-12-17T09:48+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"파업"
+]
+}
+]
+},
+{
+"id":"50a5525d45",
+"title":"한은 노조, 지방이전 움직임에 강력 반발…파업찬반 투표 추진",
+"url":"https://news.google.com/rss/articles/CBMiYEFVX3lxTE15ZHM2Uk5sZzRLZGxGN2FMZ3BIU2xYTlBfdVZvSTBKbnVKWXNEMTVVRjBWU0tXTkR1bWVZRWZNbl84OE95UHNGWXFYQjRLMFJSVDV0MXdDQkYydUpEQ1BuNA?oc=5",
+"outlet":"아시아경제",
+"via":"google",
+"date":"2026-12-17T09:48+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"파업"
+]
+}
+]
+},
+{
+"id":"481feae982",
+"title":"전력 격차 줄이자…MLB 야구팬 10명 중 6명 샐러리캡 찬성",
+"url":"https://news.google.com/rss/articles/CBMiS0FVX3lxTE1sM3ZtMmFJcEZIWkNHcjJXSGdWUkdsVDYtTEJma20tR2FpRFFYZEZwRE1MZWEycV9oa19XYVR5NGJNSFNvMnhHWkRVRQ?oc=5",
+"outlet":"재경일보",
+"via":"google",
+"date":"2026-12-17T09:48+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":11,
+"kw":[
+"미국 노조"
+]
+}
+]
+},
+{
+"id":"c9d127e931",
+"title":"중대재해 전년 동기 대비 절반 감소… 어디?",
+"url":"https://news.google.com/rss/articles/CBMicEFVX3lxTFBVWWhCUUcyUFJFREU4aEFVdnY0NkF0M1NfTXFsc2M2Rmhza0UyZ3Zycy1wM2NYU1JwNmJleGVoMnBrY0pSeTJwbVRBNnd4MDZuM0ZnWlRXOGF6WFhkV201aV8tZlJzTC1QWlkxR1A0Rjk?oc=5",
+"outlet":"안전신문",
+"via":"google",
+"date":"2026-12-17T09:47+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":4,
+"kw":[
+"중대재해"
+]
+}
+]
+},
+{
+"id":"77fcfcd235",
+"title":"지방 이전 강행하나...한은 노조, 파업 총투표 추진 '전면전' > 뉴스",
+"url":"https://news.google.com/rss/articles/CBMibEFVX3lxTE1naXNvVVlhMVUzeXpfcHNlSWk0d05GMlVZdF9PS2VkcUc0MVBxdFpkVDZaX3dfMno5TmtXWEd6MDVDSEN6bDNkMjN1UzlhRHMzNkZBUXR3Nzh6dE8xNWJPR0gwWWJsR3Q5b2dIRQ?oc=5",
+"outlet":"지데일리",
+"via":"google",
+"date":"2026-12-17T09:46+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"파업"
+]
+}
+]
+},
+{
+"id":"91aa401591",
+"title":"'세종 이전 반발' 한국은행 노조 '파업' 선언...정부 업무 협조 거부도",
+"url":"https://news.google.com/rss/articles/CBMidEFVX3lxTE5IZC0tQXZWNktLVWVJdkpOa1Q5WXRxTF8teVhLWnB1bkNaSm85azlQeGs2X1BQLUhrRklXeWRyTFY0OEx4MF9QeFptc0hwQWhNbzlzR05WaGNtQUljSnBjQWJQb3g0b0JsVmZxVm5NQXhVOWl2?oc=5",
+"outlet":"파이낸셜포스트",
+"via":"google",
+"date":"2026-12-17T09:45+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"파업"
+]
+}
+]
+},
+{
+"id":"845361fbfa",
+"title":"원공노 \"최혁진 의원 자료요구 과도\"…최의원 \"정당한 의정활동\"",
+"url":"https://news.google.com/rss/articles/CBMiW0FVX3lxTE4yWGR3TEtsNWozN3NxY25MYjhZUmtUZWR2Rk5EaGxiS251OWVKbW9JVjJEcE9hT2tUV2ZQQWJfN2hyUHZWXy1DOW9XU1gzTHcwYlNrSy0wSnJxMk3SAWBBVV95cUxPc3d6VDl5a3NtUHlPdFpoUnFqLTZXRk5NMjRPYzVrM1oxWE1PcEVRQ3ZyVDJGZE5kN0F2OEpiNllVOW9tNHJ3Rk1ObnNlNVdjSnRmT0l5Snc0V0NHQzF1VEo?oc=5",
+"outlet":"연합뉴스",
+"via":"google",
+"date":"2026-12-17T09:45+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":10,
+"kw":[
+"공무원노조"
+]
+}
+]
+},
+{
+"id":"510412ef0e",
+"title":"한은 노사, 본점 지방 이전 반대…노조는 파업 투표 예고",
+"url":"https://news.google.com/rss/articles/CBMickFVX3lxTFBXc1lhb2dITHhreXItSVRiSXhIVlhGb1NNNERCRUtrYzhpT1VWOHVZX0VFTFV0TGRvWUJhazR5RzJidUFYSGNsNXBfcm9xMC0xNnpYZWZTcUNJUURFUS13eG10LXNxVzdCYWNJcXNnWlV6QQ?oc=5",
+"outlet":"중앙이코노미뉴스",
+"via":"google",
+"date":"2026-12-17T09:41+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"파업"
+]
+},
+{
+"ch":11,
+"kw":[
+"해외 노조 파업"
+]
+}
+]
+},
+{
+"id":"6becfd3c9e",
+"title":"한은 노조, 파업 찬반 총투표 추진⋯\"지방 이전 시 정부와 전면전\"",
+"url":"https://news.google.com/rss/articles/CBMiS0FVX3lxTFBiTGNGdVRoUmNURUxDNy12U3RQd2NSakhMcnlWOEViVlBVOHF1VHV3M2JFX0J0Q3NOeDlsNF9SeGgxZksxSlBibENiOA?oc=5",
+"outlet":"아이뉴스24",
+"via":"google",
+"date":"2026-12-17T09:40+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"파업"
+]
+}
+]
+},
+{
+"id":"19bda1fe22",
+"title":"산하기관 > 강남구신중년디지털일자리센터 > 알림마당 > 보도자료",
+"url":"https://news.google.com/rss/articles/CBMidkFVX3lxTE9QanBCeUpnSjJSdDV1WTEwMmRxMTh3d1lRQ05uUmp6LWRhUHpJa2RBak5aT09mUGlIRGxfTFNvZ0NrV0tHNEF6NGo1SXlFVW1uMXFGNlBYRVlIeG9KWWVjOFg5cmxsSFp2S3ROOXMxMlNfMjhSeHc?oc=5",
+"outlet":"강남구청",
+"via":"google",
+"date":"2026-12-17T09:39+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":1,
+"kw":[
+"AI 일자리"
+]
+}
+]
+},
+{
+"id":"d9e4b6d82e",
+"title":"전공의 통상시급 1만2,716원…비수도권은 수도권보다 897원 낮아",
+"url":"https://news.google.com/rss/articles/CBMiakFVX3lxTE5CZW9LT1JSWXc0VGxFam5VQ2NmWGZtTEhWZE1DRnhRRjN0NzZZMGdMRE5RUDBDcWRYXzdIOU9GcFdDUWgwa1lIMlFWU0FaVzVfYnJXNlZGNzJfRG4zVDJzV2VDYk9UWTdnOHc?oc=5",
+"outlet":"경기메디뉴스",
+"via":"google",
+"date":"2026-12-17T09:39+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":3,
+"kw":[
+"최저임금"
+]
+}
+]
+},
+{
+"id":"819e45fede",
+"title":"폭스바겐 노사 2차 임단협 결렬…\"1월 파업 가능성 고조\"",
+"url":"https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WV0hNa01Ta2dZdGhteDNLSjJ6UXRQamlpRGpjSFBHd2h4RkxiWE44OVFGVVQwZkxaVWp6S2tXSzJQRnlHQ1dlbDJybHlmc0RJY3U5MTZZMUplcm8?oc=5",
+"outlet":"연합뉴스",
+"via":"google",
+"date":"2026-12-17T09:37+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"임단협",
+"단협",
+"파업"
+]
+},
+{
+"ch":11,
+"kw":[
+"현지 공장 파업"
+]
+}
+]
+},
+{
+"id":"10563a7f86",
+"title":"라이온코리아, ‘2026 인천시 노사상생문화 우수기업’ 선정",
+"url":"https://news.google.com/rss/articles/CBMibkFVX3lxTE5TUk5waHQyTkk0RHVYS2VWNTlFU0YyRTR0cVNuV005d29HNWdkQlEwX0U5QzFlUHlNcHowLTlLMzRTNTVpYmw1V3ZFR1NoeGRtMFR1RVYtTFh5b0ItQ2p6SmM0am9LaUhjYktxUFJB?oc=5",
+"outlet":"아시아투데이",
+"via":"google",
+"date":"2026-12-17T09:35+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":8,
+"kw":[
+"노동조합 설립"
+]
+}
+]
+},
+{
+"id":"1ba9531969",
+"title":"한은 노조, 세종 이전설에 '파업' 맞불…현실화 땐 76년 만에 처음",
+"url":"https://news.google.com/rss/articles/CBMigAFBVV95cUxPZUVDTG9oVlotcGdWbEYxYi01SVU2ZUpyLXlqZ2h4T3ZOaTJCOEE4dnZoUEJ4N0JTMHRGWkpKMF95VXJLMTVwWEM2WG5SOThITlkzbVgzVlI3SmJ4TDZxRlZZSEZKQUNzaWFHUXpNQzUxUWxTTkVoNDNEdnhueW55ZA?oc=5",
+"outlet":"이데일리",
+"via":"google",
+"date":"2026-12-17T09:35+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"파업"
+]
+}
+]
+},
+{
+"id":"af395e9d1d",
+"title":"한은 노조, 본부 지방 이전 반발…파업 찬반투표 추진",
+"url":"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NSVpQc3dwWGhMYVJUUFVkVFNuN2FOeTBGVS1qVTcxOGlYY0haRjBDQjdTdndOLU9icUZqdThWLTl2azVWNEx4ZkhNTWJtVjhEVmlOR1YxMmR5YmJQTEVCUnAtYzVvdnc?oc=5",
+"outlet":"강원도민일보",
+"via":"google",
+"date":"2026-12-17T09:33+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"파업"
+]
+}
+]
+},
+{
+"id":"fee2de3909",
+"title":"[속보]한은 노조, 지방 이전에 반발…총파업 찬반 투표 추진",
+"url":"https://news.google.com/rss/articles/CBMiXkFVX3lxTE5wQ0hhaVktWTRmN0h1T2luVlREeDd6UmRNZ1lGNlh0aWRYYXpzTE1qaFN0eWgxZV9qa292M3RNQUN4X1hrTmFJMlNUMUFoaEVIa3NCZjNYZkRvMk1fY0HSAWNBVV95cUxQQ2tKbUlhTlF6SWQ2OXpTRE03OXVKVFdtMXgtVDhIOTY1T2xwVk9sZlJLUDNtUk9iOWZtMjlVbk5Qa1hFQ29zdHN6T2JZaFpTQjBBYjFvVXE4STBkU28tbWhkSTA?oc=5",
+"outlet":"채널A",
+"via":"google",
+"date":"2026-12-17T09:33+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"총파업",
+"파업"
+]
+}
+]
+},
+{
+"id":"fbd43be8a3",
+"title":"\"청년 고용 부진 대응 정책 시급···기존 관행 넘어야\"",
+"url":"https://news.google.com/rss/articles/CBMia0FVX3lxTE0yREc0YlFPTDAyWGVaWDZLMkhkbDdLTF9LeDl3UGJhUkxSVmV4Z3hvYXVwSGhGWFVTQlBCZlV0NW1YTFN0X3Z5ZURUa1l4djZKVFQ5R1RROUpQRWgwLTh6T28yUGtmOHJVdjJr?oc=5",
+"outlet":"한경매거진",
+"via":"google",
+"date":"2026-12-17T09:32+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":1,
+"kw":[
+"청년 고용"
+]
+},
+{
+"ch":7,
+"kw":[
+"사회적 대화 노동"
+]
+}
+]
+},
+{
+"id":"72508387af",
+"title":"LH 노조, 협의 없는 조직 분리 땐 총파업…공공주택 공급 차질 우려",
+"url":"https://news.google.com/rss/articles/CBMidEFVX3lxTFBtVEJGT2ZZSTAySzdqWXB1emJycURXa0ZSVHdwcTdoTkN5c2RHZ1l5ekxIdXBQVWtNbmdaclNaRHpibG02MkRMT3FEd3BwRE9xZ2JrQlMxYWc1TEdVazlSdFdFR2U5LVEwZkVqM3hjV0dNdHg3?oc=5",
+"outlet":"파이낸셜포스트",
+"via":"google",
+"date":"2026-12-17T09:31+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"총파업",
+"파업"
+]
+},
+{
+"ch":10,
+"kw":[
+"공공기관 노조"
+]
+}
+]
+},
+{
+"id":"bb60d56a54",
+"title":"서울시 55.8조 예산 확정…오세훈표 AI 사업 웃고, 장애인 일자리 조례는 충돌",
+"url":"https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HMVBDWXA4T2dvZ2JBV2pMQ25QUENQcDRsRFJ0cmlCNW1ieUp5VkJtMWhvQW9TdmphODdaUnpqWDJha2xBcFNBRUl2Rmd2Vk1Mc2lXTV8tT1pKUdIBWEFVX3lxTE9nNDFtZWNXVklmOWlJeFRsQWk2dFBRUlc4bTFVcFRQME51QVNoWVhnbGJtaUxGZ2UzQ0RoajE0LTFmbnE5UTFmSkNZU2NfUDgtUXpFY3h4Wlo?oc=5",
+"outlet":"아주경제",
+"via":"google",
+"date":"2026-12-17T09:30+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":1,
+"kw":[
+"AI 일자리"
+]
+}
+]
+},
+{
+"id":"fd6c3a7f19",
+"title":"MLB 팬 60% 샐러리캡 찬성…전력 균형·공정 경쟁 선호",
+"url":"https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5Y0xGdDJLcjZScnFGbm5IemVTMlN4VzRHOWVUZ2pLN05SNjctaUxmNGhjdXBVamYzaFRBdW1MZFU1cjh1MTFTRkRsN1RQZjljQ2Z5U3Z6YkVkUGPSAWBBVV95cUxQNC1NTWJZbkloejFqRU4ya2k3cTZ5b1ZTVlVmRUxIMVhWQWwxekYyRW9LaHBhT09TMTZ2TkxEeUZWR3h0blNoLUw4N05udDlLWVVvLTJIM3pmT3FsQ2tDS24?oc=5",
+"outlet":"연합뉴스",
+"via":"google",
+"date":"2026-12-17T09:25+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":11,
+"kw":[
+"미국 노조"
+]
+}
+]
+},
+{
+"id":"eb8088da3d",
+"title":"한은 지방 이전 갈등 격화…노조, 파업 찬반 투표 추진",
+"url":"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRdDNNenNLS3FpM3FWS2RweUY2TEdyaFZJa04zaGg3d0JVLWFWbnlfMEN6WU9laEItc1NwcDNXQUExUGYwRzRUYVlnOEV1UGNXaHhvc2lsWlp2Z03SAWBBVV95cUxQMmpSb05JMk9GZEgycE1JNVM5b29BUXI3TVlsb0RlTzBKeTBFczM4MHZ1NUVROGo3dVNsRGpsRmR0Z0lhSmdlbnIzMGhxWm11OEppUGdIdlJRNWdNa3otY0E?oc=5",
+"outlet":"연합뉴스",
+"via":"google",
+"date":"2026-12-17T09:23+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"파업"
+]
+},
+{
+"ch":11,
+"kw":[
+"해외 노조 파업"
+]
+}
+]
+},
+{
+"id":"a133aa35f6",
+"title":"[속보] 한은 노조, '지방 이전 반대'에 파업 찬반 총투표 추진",
+"url":"https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iZ2tBY2lXOWc2V3V5SjM4NVU4SWQtVGlZYTRVWFlKZ2I0UUpGOWNhOHVRMXEtcGhDbkwtcVdvR2RfVlJVMzZ1aXZoLWt1RFI3QTVfbWVRNmxGbW45?oc=5",
+"outlet":"티제이비",
+"via":"google",
+"date":"2026-12-17T09:23+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"파업"
+]
+}
+]
+},
+{
+"id":"3c7153fc32",
+"title":"[속보] 한은 노조 \"지방 이전 반대\"…파업 찬반투표 추진",
+"url":"https://news.google.com/rss/articles/CBMiXEFVX3lxTFB1VWUzY3B6dmEwWl9NWFRXRkl5dlZWcTRYMUFETlU0cS1mckpJUVVCYUd6ZDJYNl9TNy16QnBvb0kxSnhjUU42dE9JeXVHSFNmTTlxX1hLLTR0S1R5?oc=5",
+"outlet":"뉴스핌",
+"via":"google",
+"date":"2026-12-17T09:20+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"파업"
+]
+}
+]
+},
+{
+"id":"72d9c4ecaf",
+"title":"첫 파업 치른 포스코 노조, 이번엔 회장 평가…회추위 ‘첫 시험대’",
+"url":"https://news.google.com/rss/articles/CBMibkFVX3lxTE4ybzl6M0V1UkZ5QnFpRFFNd1dyd0FpckJOZDVuQ3ZNNXlyUUFCN19PSlA0RlNkZXM4aC0tcWtqY0JqUS1LZHJNa0VkMGVEUUV3ak1zcXpiV0d3bzJXZmEwZ21hUjVDeWp6bDRaN0hR?oc=5",
+"outlet":"업코리아",
+"via":"google",
+"date":"2026-12-17T09:20+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"파업"
+]
+},
+{
+"ch":11,
+"kw":[
+"해외 노조 파업"
+]
+},
+{
+"ch":12,
+"kw":[
+"노동이사제"
+]
+}
+]
+},
+{
+"id":"f26b879f7b",
+"title":"\"휴식 20분 연차로 깔게요\"…중소기업 황당 규정",
+"url":"https://news.google.com/rss/articles/CBMia0FVX3lxTE1lcUxfQ0VGWmJYTUgyTGMtMUppekhYTnZQVU5MQ2pkS0t5azFQR2Y4WXVKMEtOR21RaG1ZMDlYV056QlNHRy14OTJPcjkyc2M2WHdiVEFwSzZpUi04ZjFGd3NIUXpDUldMRWhV?oc=5",
+"outlet":"한국신용신문",
+"via":"google",
+"date":"2026-12-17T09:17+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":3,
+"kw":[
+"근로기준법"
+]
+}
+]
+},
+{
+"id":"0805bcc23a",
+"title":"[속보] '지방 이전 반발' 한은 노조 \"파업 찬반 총투표 추진\"",
+"url":"https://news.google.com/rss/articles/CBMiVEFVX3lxTE50N0hTaDBYai1Ld0JZcTNZM0I1MWhIOHVTTkRqZ0xmZ3lMd0ZRUk9IUzZqcHQ2UE5fZUJLbVdiWGE3U2J6bGVTdVBQaDY2eXdYclZXdQ?oc=5",
+"outlet":"뉴스1",
+"via":"google",
+"date":"2026-12-17T09:17+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"파업"
+]
+}
+]
+},
+{
+"id":"473acfe8d6",
+"title":"[속보] 한은 노조, 지방 이전 반대하며 파업 찬반 총투표 추진",
+"url":"https://news.google.com/rss/articles/CBMic0FVX3lxTE0xTmxpMjNyT3lmeEFHQm4xdVdiOEhJRWlBVzRhcmNuT1JmRlZVcU5jUnJVdjNsc19OWVJkdzRuY3JvbFRrVi11NXR5d3YyR3AtSmh2WWdTdWNVUWFwZHVRMDM5a3RCTnN5Nks2a2hBeEE5UkE?oc=5",
+"outlet":"스페셜타임스",
+"via":"google",
+"date":"2026-12-17T09:16+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"파업"
+]
+}
+]
+},
+{
+"id":"5f8c2c7643",
+"title":"안양시, 공무원노조 새 임원진과 상견례…근무환경 개선 논의",
+"url":"https://news.google.com/rss/articles/CBMicEFVX3lxTFBodzY4d2xBR1JRM1locFkyYVdram9PVThoenVZV2xqTjFVZEVVdEZ3Z29WUml4MkdSRUcyalFOWW5iR3BseGlhczJBVEV2VmdWdGJsT1pxOXk1cF80RVpSeG1LNlRzS0IwWC1zNl9XM0k?oc=5",
+"outlet":"신아일보",
+"via":"google",
+"date":"2026-12-17T09:16+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":10,
+"kw":[
+"공무원노조"
+]
+},
+{
+"ch":9,
+"kw":[
+"공무원노조"
+]
+}
+]
+},
+{
+"id":"a5f27ddd9e",
+"title":"[속보] 한국은행 '지방 이전' 갈등 격화…노조 \"정부와 전면전\" 파업 찬반 투표 추진",
+"url":"https://news.google.com/rss/articles/CBMiYEFVX3lxTE4zbTZwWmVncmI1d0VFM3NESmxHUllIbGdhTEN0eUtqbkpRd2NTelRSTWxVc0R2eVlzbVdsY0NCSnp1VGhNMmZCOU9icVVGY3BtOFgzSmluWjFGT2VqUndBNA?oc=5",
+"outlet":"KBC광주방송",
+"via":"google",
+"date":"2026-12-17T09:14+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"파업"
+]
+}
+]
+},
+{
+"id":"9a5d6c8f45",
+"title":"[속보] 한은 노조, 지방 이전 반발···파업 찬반투표 추진",
+"url":"https://news.google.com/rss/articles/CBMicEFVX3lxTFBackJxRGR2aGMwdjRJbkUxdEJPLTg4SXhGTTlIMFVjY3lOSDgzaUg2dmJhYmZlM3FUS1NFVno2SjNXNk5pbEhSYlYySEdmUFRvRFF5VVZKS3hiQTdqaG93WTdNb3lNbWF3bjk2ODZDSkrSAXRBVV95cUxPY21oR3pDSnBuelRSR0dfdXRMOE93WXNhcWpaRHR0a2g4M1VYXzVLUXFjZGJLSW9tdmhfMnIwaUpCQ01PaURSOUt6WWYtT1lzcWdSa1lzb3lJUUVVZ1VfNVNNX2pmQ0lhaGh5SUdheDR3U0Y2ZA?oc=5",
+"outlet":"이뉴스투데이",
+"via":"google",
+"date":"2026-12-17T09:13+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"파업"
+]
+}
+]
+},
+{
+"id":"15e3d2f343",
+"title":"[속보]'지방이전 반발' 한국은행 노조 \"파업 찬반 총투표 추진\"",
+"url":"https://news.google.com/rss/articles/CBMiYEFVX3lxTE5RREdRWmlLZTJ5eDh2S045LWkzbzJZUWdodEU3OU1BSWhNMXN0cV95V0YyQmJFRXRBb1Y4b0dvSFJBM0F3cHN1UmtqRWVSVm04SGJFY1hFdTh5a3l4dDRYc9IBeEFVX3lxTE1KU29tZGdlNlNIYm82V0laRU9Qa1ZoSHl2a2VHOENHZF9paEE2eHczU1ZBcThPRmxsMlpLRUhha09mMURqc3U0dDdvTk5XUmRQdzVnVVVMdmFseVQ4OHlLWlpIc1g0OGJuUHpaU3dBd3pNVXBlYm1rdw?oc=5",
+"outlet":"뉴시스",
+"via":"google",
+"date":"2026-12-17T09:12+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"파업"
+]
+}
+]
+},
+{
+"id":"aa4f385446",
+"title":"한은·국책은행 지역이전설 또 ‘솔솔’…정부, 23일 계획 발표",
+"url":"https://news.google.com/rss/articles/CBMicEFVX3lxTFBYT0xBZjlqOE1TWjExUEcwdTJBREY4NkdvdlZjQ1lYMkRvcVpuNmFtajB2UlhueF9kcXBwYll5Y015b28yWGlNN2VUV0pfLUlqTzdlVUpXU20wM0hvUk9WX3JWV25lQlNvYnRHUWw2RGbSAXRBVV95cUxPWFBUYlQ5Q1EtZUZSUTdjU185WGlJVTR2WEhxc1REd2tYN2ktNXl0YWE1ckJ6MGFTQXkxSkRRZENvSzQ4enpyVUF5NXJiMlVJVVM3bC1aVFBQZmRxLTNHamxidzJDdF96Um1tenBINWxpb1pXQw?oc=5",
+"outlet":"주간한국",
+"via":"google",
+"date":"2026-12-17T09:12+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":10,
+"kw":[
+"공공기관 노조"
+]
+}
+]
+},
+{
+"id":"75d6ee0502",
+"title":"인천시 노사민정협의회에서 라이온코리아가 2026년 건강한 생활 습관 기업 우수기업으로 선정",
+"url":"https://news.google.com/rss/articles/CBMic0FVX3lxTE9PeHJCMWRRaEJuTEZ2Ml9VUDc4bkE1TTd1QzI0QzVkQ2tfOUZuTzl4ZDdPa3gtV3YtSGlFWkpQeHlfQlA4QnVTblVvb2RmQXdZTGcwZlpCUTlhX3RmTDhPYjNFNXdrWFNTWjBpb2IzUkM1WlU?oc=5",
+"outlet":"스페셜타임스",
+"via":"google",
+"date":"2026-12-17T09:11+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":8,
+"kw":[
+"노동조합 설립"
+]
+}
+]
+},
+{
+"id":"71652475b9",
+"title":"[속보] ‘지방 이전 반대’ 한은 노조 “파업 찬반 총투표 추진”",
+"url":"https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQM0RYQW1ZX3VJeHJseWJ6QTlSUlYtYnlmU1A0S21NTmwtYUJIcHZlRFVxd05SMEJlT24zUDRnR1JSTVdjWmZQWkx3R3E4MUI0RVZDUkZn?oc=5",
+"outlet":"중앙일보",
+"via":"google",
+"date":"2026-12-17T09:08+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"파업"
+]
+},
+{
+"ch":11,
+"kw":[
+"해외 노조 파업",
+"미국 노조"
+]
+}
+]
+},
+{
+"id":"ce6a9d903c",
+"title":"한국은행 노조 \"지방 이전 규탄, 파업 찬반 총투표 추진\"",
+"url":"https://news.google.com/rss/articles/CBMiWkFVX3lxTE54ckF1bEpNY1U4SDgwQWJiTzZ0MkY2SW1XOFd2czRSanoyTEZEdm4zNU80RVpKbnlfYklwWmtQVjA5TDBPNzZvcXVLRndkdUw4cGhsR3NIMHVHQQ?oc=5",
+"outlet":"한국경제",
+"via":"google",
+"date":"2026-12-17T09:08+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"파업"
+]
+}
+]
+},
+{
+"id":"aa26e401aa",
+"title":"한국은행 지방 이전 검토에 근조 화환까지…노조 \"정부와 전면전\"",
+"url":"https://news.google.com/rss/articles/CBMiYkFVX3lxTE5USXlRelNubVRVRmJKLU42X1h1MHBualE3WG5UVnNidk45VVg3X1dWQ2ljcC0tX0M0bEJFOV9iN1hSM2tVNGVmQThuRnFrYlJKT2Zhdko0VGxYVG82bmdoYWpR?oc=5",
+"outlet":"매일신문",
+"via":"google",
+"date":"2026-12-17T09:08+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"파업 노조"
+]
+}
+]
+},
+{
+"id":"08ac3c88bb",
+"title":"청년 일자리·임금 격차 해법 찾는다…AI 전환·원하청 교섭 과제",
+"url":"https://news.google.com/rss/articles/CBMia0FVX3lxTE9SMXNMbmdpWTdodGRudHBmYnJuSkEyQWZHQVJrQUpBdmdDSzFiR3A0TXk2YlRFWUlLcktLX0NYR00xZWlzcWFFbUdRS2FfSlN6aERGZmlvbkYxdkNNdU45MHdINUJhcEE3UF9N0gFwQVVfeXFMUE5ycElYVWh4LWxlSlNObnBESTQwUWhiWXZTMjRLRHJuaWt6TkYweDZ1bVBjOTY1TzBabjVRRkx5cGhzQnM5bzFuUmlBc2dFRmNMRFlSclR3cGdCT0dKa29Dd29mOXFJOXl1REI3a2dYRQ?oc=5",
+"outlet":"머니투데이",
+"via":"google",
+"date":"2026-12-17T09:00+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"하청 교섭",
+"교섭"
+]
+},
+{
+"ch":1,
+"kw":[
+"청년 일자리"
+]
+}
+]
+},
+{
+"id":"ce11582243",
+"title":"전문가들 \"청년 고용 부진·일자리 격차 심화…정책 대응 시급\"",
+"url":"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LeXR5WkpTOTF3ekZrWVdyS2p2ZGU2d3drSmNoTzB2Y2drMUN0TFBRMFpKY3pMWGRZUEFVNzhTMnJRX2UwakVKRmtVLWxYbE5yM0FvWGpEMjIteWvSAWBBVV95cUxOVndWekQ5VDI4am5Wenl6ZTA1QVB0cllMQmJXTV93TnhzeDE2Q2R0ZzFpdkhkWFlwOF80Qy14MUdmcEt0NlpsOGlXT1Bwa0dZdDBtcVhwNlc1QjBjNDNtVk4?oc=5",
+"outlet":"연합뉴스",
+"via":"google",
+"date":"2026-12-17T09:00+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":1,
+"kw":[
+"청년 고용"
+]
+},
+{
+"ch":7,
+"kw":[
+"사회적 대화 노동"
+]
+}
+]
+},
+{
+"id":"307dc7554c",
+"title":"직장 내 괴롭힘 신고, 목격자도 가능…회사는 조사 의무",
+"url":"https://news.google.com/rss/articles/CBMiaEFVX3lxTE12dlB4dkVHZ2ZoYmVEWElKNTRVRE9aVXdMd1c3aUo2blJiMDVfMjN4TFZyT3ZRdk5QRkZhUkdlZ3NjMVJzZENaRUI3cTQzSFZuNUNTSE9NSDZLYVdnUW5wR3NjdGgyaERI?oc=5",
+"outlet":"비건뉴스",
+"via":"google",
+"date":"2026-12-17T08:57+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":5,
+"kw":[
+"직장 내 괴롭힘",
+"괴롭힘"
+]
+},
+{
+"ch":3,
+"kw":[
+"근로기준법"
+]
+}
+]
+},
+{
+"id":"c2e1c99f3c",
+"title":"일자리 걱정에서 ‘사람에게 어떤 역할이 남을까’까지…AI 불안의 두 얼굴",
+"url":"https://news.google.com/rss/articles/CBMibEFVX3lxTE04T1Z0SjlEMjhUOFlZUFl5UFFXQUcxYm1BQWc1RUpUdmdaZGlMSlBqOGFWMXBUc2pkbWEzV3k3TW93RWlFWWF2WGVMTktnSExOSmNZeDBJRmFjaWI3bEFVWWVKam9meElIWjd2ZQ?oc=5",
+"outlet":"메디컬투데이",
+"via":"google",
+"date":"2026-12-17T08:41+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":1,
+"kw":[
+"AI 일자리"
+]
+}
+]
+},
+{
+"id":"c77e619971",
+"title":"필리핀뉴스 코르디예라·카라가 최저임금 인상…가사근로자 월 7,000페소",
+"url":"https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ySmtlcWJ4QnhPWW51YkozN3dzUmJPWmstNVo4ZVByMi04UDUxemppVENxWU5TZEI2aU8zUHVoeVE0WHVXaXduNEYxb1U0NkQzYlNUSjhMdldUUQ?oc=5",
+"outlet":"뉴스케이",
+"via":"google",
+"date":"2026-12-17T08:37+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":3,
+"kw":[
+"최저임금"
+]
+}
+]
+},
+{
+"id":"71e1a7b932",
+"title":"LH 개혁안·공공기관 2차 이전 언제쯤…결론 나도 내부 반발에 험로 예고",
+"url":"https://news.google.com/rss/articles/CBMiXEFVX3lxTE82MlNyMU5DOVUzbkpYQTM2aWIwWk1uYTBQSHZXVGlTc29lU2pRbFZ1SzNQUnQ3MVoyX1dFbS1XbXBRS1R5X3FrZFh5WV9sOUFVZGVPS1FPNTl1ZFN0?oc=5",
+"outlet":"뉴스핌",
+"via":"google",
+"date":"2026-12-17T08:36+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"공공기관"
+]
+},
+{
+"ch":10,
+"kw":[
+"공공기관 노조"
+]
+}
+]
+},
+{
+"id":"7735a0e2d6",
+"title":"AI 도입하자 신입 채용부터 줄였다…일자리 15만9000개 감소",
+"url":"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMdk90bXY0a0hPNUNxN3NlSGc3QXpTWUNLLXJlclZMMWl5MGJKazVGMTdFRFo2TE1vYzlXR2NrSzRqaURjOWpvU29TaDloQTJ2bk4tSENKVVlmUQ?oc=5",
+"outlet":"파이낸셜뉴스",
+"via":"google",
+"date":"2026-12-17T08:23+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":5,
+"kw":[
+"채용"
+]
+},
+{
+"ch":1,
+"kw":[
+"AI 일자리"
+]
+}
+]
+},
+{
+"id":"308e570b13",
+"title":"경기고용노동청, 산업재해 예방 성과 공유… 현장 대응 강화",
+"url":"https://news.google.com/rss/articles/CBMiYkFVX3lxTE01bXRZX3ZkN3k0WlpjLUhXbVBOT0pYaWtZY3Z2Z3RiWTdtR29WcHAzOVQ4MkI0ZFc4aWlxOTUyYWM3QllUcUUwRGhxQ3ZRNTM5aVBGN1lCZmRhM2poNmNWaEl3?oc=5",
+"outlet":"livesnews.com",
+"via":"google",
+"date":"2026-12-17T08:23+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":4,
+"kw":[
+"산업재해"
+]
+}
+]
+},
+{
+"id":"8ca4937d0e",
+"title":"AI가 일자리 없애는 진짜 방식…대량 해고 아닌 '조용한 채용 동결'",
+"url":"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBCcm54NUZBUmZmUXItV004QlFEcEhsWDlyUjQwQWt2RXJwTFctb3JKUXVCNk9TYzdjQ2g3X1hLQ0FXMmk0QURpYlZQUzA1VnlJLVdmbVAwOEE0Zw?oc=5",
+"outlet":"한국경제",
+"via":"google",
+"date":"2026-12-17T08:22+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":5,
+"kw":[
+"채용"
+]
+},
+{
+"ch":6,
+"kw":[
+"해고"
+]
+},
+{
+"ch":1,
+"kw":[
+"AI 일자리"
+]
+}
+]
+},
+{
+"id":"543306e5c8",
+"title":"배달 오토바이 막는 아파트… 입주민·배달기사 갈등 확산",
+"url":"https://news.google.com/rss/articles/CBMia0FVX3lxTE81ZGNWU1J5NGE2SUM2bmtJT1RrbHNRT29HaXZvMDBxcGo2Y0lEaGpFLVJWTlFCdnhVS2FEbFg2R3ZZTkF0YW94YTZuRnJGNDJ1MWJ6N2RsaUw1ajR5c3BGaHRENk8xZ1RCUWZv?oc=5",
+"outlet":"현대경제",
+"via":"google",
+"date":"2026-12-17T08:21+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":7,
+"kw":[
+"노동운동"
+]
+}
+]
+},
+{
+"id":"eb3900f3fe",
+"title":"정부, 23일 2차 공공기관 지역이전 계획 발표…한은노조, 국회·민주당사·청와대 앞 시위",
+"url":"https://news.google.com/rss/articles/CBMicEFVX3lxTE9PQlB2bHJsTWtsM2tGRENkRUhpOHhDdjJTbkcyU05ObWJadm5yTExrZjFiSkdJNXJ6bVk4NFpzN1p6V1JpbmptXy1uRWxob0FlUUd5a0lzM3I4dHhsWDdVS00yVmdlalU5UXFoa0VkWHrSAXRBVV95cUxPTU9XX05Bbk9IZlRPS0tBYXJZcVBwWWV1WHdOMnBvZG96RFd4TkZRTWhQYXZfenpwbnFkZ1FVNlg1Q2NhZlh2WnUyZW9rVXZFVE1uZzFyWXNuRC1GV1lkejdXMV9Vd0trOFhqLTJzb3pveUUxVA?oc=5",
+"outlet":"주간한국",
+"via":"google",
+"date":"2026-12-17T08:15+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"공공기관"
+]
+},
+{
+"ch":10,
+"kw":[
+"공공기관 노조"
+]
+}
+]
+},
+{
+"id":"8d4b66c8b7",
+"title":"노사 합의 뒤에 남은 노노 갈등",
+"url":"https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wN3dpQ1RXLXJmQjBVa1QzRWxJaWVraGFJeU1ROWRwb2Z4SjdocFZqVW96R2J5Ry1mZlBveERacTVZTjA5bEFocU9tVjUwTnBpV3JEWHd5dERpTE9jS3VWeFoyWmk?oc=5",
+"outlet":"일요시사",
+"via":"google",
+"date":"2026-12-17T08:00+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":8,
+"kw":[
+"노동조합 설립"
+]
+}
+]
+},
+{
+"id":"d188a31d54",
+"title":"안양시, 제12기 공무원 노조 임원진과 노사 소통 강화",
+"url":"https://news.google.com/rss/articles/CBMifEFVX3lxTE5ZS3dqTlB6YmRMZUltanBxVm1aT2NaOG5ncUk1eExPWFlDbmdaQUwyVEEwQ2Z1SlNSSWFsR0xsUll5MXdKVXZHTkdVMlo5bXY0RmdvVy1SZHdRc2I2UGdjZC1TTExfaWVlWDd4VjN6cnVwck5lblZqT0o0amY?oc=5",
+"outlet":"경기헤럴드",
+"via":"google",
+"date":"2026-12-17T07:54+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":10,
+"kw":[
+"공무원 노조"
+]
+},
+{
+"ch":9,
+"kw":[
+"공무원 노조"
+]
+}
+]
+},
+{
+"id":"49628ddc33",
+"title":"노란봉투법 첫해, 원하청 교섭 467곳 중 17곳만 타결",
+"url":"https://news.google.com/rss/articles/CBMiS0FVX3lxTE1remYzbFFhWmVYeERzZzhBeGNTajM2X0JWXzg4Rks1YXM4MU5TdXptR3BYTEdIMktVNDc0SG9wb0pNeDJ5R25iODV0aw?oc=5",
+"outlet":"재경일보",
+"via":"google",
+"date":"2026-12-17T07:32+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"노란봉투법",
+"하청 교섭",
+"교섭"
+]
+}
+]
+},
+{
+"id":"e5fb4344ae",
+"title":"[2026결산] 노란봉투법 시행·성과급 전쟁…정년연장 합의 불발",
+"url":"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tNE02eU1QamlxbzFlbzJuR0FBeUxoV0tKRmZqdU1EVk9sbFJLZE4yRFFwTHQyUHZEV29Ba0ZnMlNvLTJ5b09maTNWSm1XdmljNE9seFFocm5sNnPSAWBBVV95cUxPLTFsNDNMbHhyQzVQdzhxczI0bm1SczFvZXRhZ255N1NkRWhkMnJnUTc2RnRMZDFvQTFILWRqTXBvMWNVRXp3TG9uY0w4U0dXTE1NSmpfTy1VM2sxMzBnWS0?oc=5",
+"outlet":"연합뉴스",
+"via":"google",
+"date":"2026-12-17T07:11+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":6,
+"kw":[
+"정년"
+]
+},
+{
+"ch":8,
+"kw":[
+"성과급"
+]
+},
+{
+"ch":9,
+"kw":[
+"노란봉투법"
+]
+}
+]
+},
+{
+"id":"1e6b6cfc11",
+"title":"AI발 ‘조용한 채용 동결’…미 기업, 해고 대신 신규 채용 줄인다",
+"url":"https://news.google.com/rss/articles/CBMibkFVX3lxTE1tbVRJYWVmeTFjTTlyNXQxQnBrX1lkVUp4YzBJZ2ZzV2hKTzltYng0aU93UElpRTBmS2NSQlBNQ0F0TnRBS1hVN2VMR1cwUTB3RXdCdVlUaTdXMy1zRG5NMEZRblRqSFA0ckQ2eHR3?oc=5",
+"outlet":"아시아투데이",
+"via":"google",
+"date":"2026-12-17T07:10+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":5,
+"kw":[
+"채용"
+]
+},
+{
+"ch":6,
+"kw":[
+"해고"
+]
+},
+{
+"ch":1,
+"kw":[
+"AI 일자리"
+]
+}
+]
+},
+{
+"id":"044cdd71ad",
+"title":"환경시설 1061곳 중대재해 ‘0건’...넥스트워터, 안전경영대상 종합 1위",
+"url":"https://news.google.com/rss/articles/CBMibEFVX3lxTFBTMGRtM2RfLUdMZWR6c2ZwN2lfZVluaTU0eU02cm82ZFE5dG9iclBrVDgwOS0wVkZ4OVhPSjZCOXc3U0NXeHBTdnpDUWVxRHV6RjZiX2J6SjFxUXktMWtRYWNzeEJuOVNZazJ2ZtIBcEFVX3lxTE5QNUpaSUQtMUM2di1lNWtEbk9PTm5jRlQxZ3owNF9fRkkxQV84b1YyZnBWRlZEQlB6dW9UaTdQN1ZSOS10VzZVVVVOMkctRkFMQkRGaTM0UXA0T0owSlJCTHMxbDV3ZHBjaDJ1VVc0b3Y?oc=5",
+"outlet":"전기신문",
+"via":"google",
+"date":"2026-12-17T07:05+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":4,
+"kw":[
+"중대재해"
+]
+}
+]
+},
+{
+"id":"03ceb5ec75",
+"title":"[단독]고액 퇴직금·재고용·대통령 훈장…SK인텔릭스 노조위원장 특헤논란",
+"url":"https://news.google.com/rss/articles/CBMigAFBVV95cUxOWnQ2ZGZaQVJzaTJsOEJxMGl1aHMybUotTDg5dVhBNjRSQzFsZG5veGNlS3AxUTNwYXdJSC1KYTFURDJJUUlkd19mSWN2SlVydHFxeWJWMnExeUIyTlpPb3NZYkxmVTBDVWxUSmQ3MmtyeFowNy1ZbldUUjJqWU85Sw?oc=5",
+"outlet":"이데일리",
+"via":"google",
+"date":"2026-12-17T07:00+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":2,
+"kw":[
+"비정규직"
+]
+}
+]
+},
+{
+"id":"c56e85343f",
+"title":"최저임금 받아도 근로장려금 탈락…‘식대 20만원’에 갈린다",
+"url":"https://news.google.com/rss/articles/CBMiVkFVX3lxTE80ZGE5NnNDU2JOLVhOMjBOZTkyTTR3VjhzSkpXZE9sY2Q5dV9xbFJ6YXNOTUZNNDBRNU5Cc1hxVmVaLVZqaW5VQlNZanl6dFMzbzlVUlV3?oc=5",
+"outlet":"헤럴드경제",
+"via":"google",
+"date":"2026-12-17T07:00+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":3,
+"kw":[
+"최저임금"
+]
+}
+]
+},
+{
+"id":"9a7146418a",
+"title":"직장폐쇄 MLB, 내년 시즌 취소되면 누구 책임?",
+"url":"https://news.google.com/rss/articles/CBMibkFVX3lxTE1NT1htSVZlZU9jc0ZGZVlMYnVycG0za2Q4aEhlM3B5ZkgxVHIzY3V4c2FOMEdQQTRxNXc3RGlMaUxxUkdyOGZ4c1o0SnBKOFlETmFtX09zS2pFdUo1U3ZkUXpoeHgzc0FzSUpVTG5B?oc=5",
+"outlet":"아시아투데이",
+"via":"google",
+"date":"2026-12-17T06:46+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"직장폐쇄"
+]
+},
+{
+"ch":11,
+"kw":[
+"미국 노조"
+]
+}
+]
+},
+{
+"id":"3c3752ebfe",
+"title":"산업단지의 가짜 3.3, 산재 사고까지 덮을 수 있을까",
+"url":"https://www.labortoday.co.kr/news/articleView.html?idxno=238310",
+"outlet":"매일노동뉴스",
+"via":"rss",
+"date":"2026-12-17T06:30+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":4,
+"kw":[
+"산재",
+"산업재해"
+]
+},
+{
+"ch":1,
+"kw":[
+"자동화"
+]
+},
+{
+"ch":2,
+"kw":[
+"비정규직"
+]
+}
+],
+"chk":1,
+"img":"https://cdn.labortoday.co.kr/news/thumbnail/202612/238310_116611_0128_v150.jpg"
+},
+{
+"id":"d305332859",
+"title":"주요일정(12월17일)",
+"url":"https://www.labortoday.co.kr/news/articleView.html?idxno=238309",
+"outlet":"매일노동뉴스",
+"via":"rss",
+"date":"2026-12-17T06:30+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":6,
+"kw":[
+"정년"
+]
+},
+{
+"ch":7,
+"kw":[
+"경사노위"
+]
+}
+],
+"chk":1,
+"img":"https://cdn.labortoday.co.kr/news/thumbnail/202612/238309_116612_1217_v150.jpg"
+},
+{
+"id":"69bd15b709",
+"title":"넓어진 재해원인조사 대상, 과로사는 왜 빠졌나",
+"url":"https://www.labortoday.co.kr/news/articleView.html?idxno=238308",
+"outlet":"매일노동뉴스",
+"via":"rss",
+"date":"2026-12-17T06:30+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":4,
+"kw":[
+"산업재해",
+"중대재해",
+"산업안전"
+]
+},
+{
+"ch":5,
+"kw":[
+"전보"
+]
+}
+],
+"chk":1,
+"img":"https://cdn.labortoday.co.kr/news/thumbnail/202612/238308_116610_0127_v150.jpg"
+},
+{
+"id":"9615b5eb9f",
+"title":"1970년 ‘빵계’가 2026년 ‘풀빵계’로 되살아나다",
+"url":"https://www.labortoday.co.kr/news/articleView.html?idxno=238307",
+"outlet":"매일노동뉴스",
+"via":"rss",
+"date":"2026-12-17T06:30+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":3,
+"kw":[
+"연장근로"
+]
+},
+{
+"ch":7,
+"kw":[
+"전태일"
+]
+}
+],
+"chk":1,
+"img":"https://cdn.labortoday.co.kr/news/thumbnail/202612/238307_116609_0127_v150.jpg"
+},
+{
+"id":"da579783bb",
+"title":"서로 다른 몸을 존중하며 일하는 세상을 꿈꾸며",
+"url":"https://www.labortoday.co.kr/news/articleView.html?idxno=238305",
+"outlet":"매일노동뉴스",
+"via":"rss",
+"date":"2026-12-17T06:30+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":5,
+"kw":[
+"괴롭힘"
+]
+}
+],
+"chk":1,
+"img":"https://cdn.labortoday.co.kr/news/thumbnail/202612/238305_116608_0126_v150.jpg"
+},
+{
+"id":"c49600ec86",
+"title":"울산대병원 외주화 갈등 여전, 노동자 투쟁 결의대회",
+"url":"https://www.labortoday.co.kr/news/articleView.html?idxno=238304",
+"outlet":"매일노동뉴스",
+"via":"rss",
+"date":"2026-12-17T06:30+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":10,
+"kw":[
+"구조조정",
+"인력감축"
+]
+},
+{
+"ch":6,
+"kw":[
+"구조조정"
+]
+}
+],
+"chk":1,
+"img":"https://cdn.labortoday.co.kr/news/thumbnail/202612/238304_116607_0126_v150.jpg"
+},
+{
+"id":"efbeded95a",
+"title":"전공의 임금도 수도권 프리미엄? “지역 수련병원 지원 확대해야”",
+"url":"https://www.labortoday.co.kr/news/articleView.html?idxno=238303",
+"outlet":"매일노동뉴스",
+"via":"rss",
+"date":"2026-12-17T06:30+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":3,
+"kw":[
+"최저임금"
+]
+},
+{
+"ch":6,
+"kw":[
+"임금격차"
+]
+}
+],
+"chk":1,
+"img":"https://cdn.labortoday.co.kr/news/thumbnail/202612/238303_116606_0125_v150.jpg"
+},
+{
+"id":"c15e1298e6",
+"title":"하나 된 대한항공의 과제",
+"url":"https://www.labortoday.co.kr/news/articleView.html?idxno=238302",
+"outlet":"매일노동뉴스",
+"via":"rss",
+"date":"2026-12-17T06:30+09:00",
+"seen":"2026-12-17",
+"tags":[],
+"chk":1,
+"img":"https://cdn.labortoday.co.kr/news/thumbnail/202612/238302_116605_0125_v150.jpg"
+},
+{
+"id":"b17a3e0566",
+"title":"‘고졸’과 ‘노조 출신’은 차별의 언어다",
+"url":"https://www.labortoday.co.kr/news/articleView.html?idxno=238301",
+"outlet":"매일노동뉴스",
+"via":"rss",
+"date":"2026-12-17T06:30+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":6,
+"kw":[
+"차별"
+]
+}
+],
+"chk":1,
+"img":"https://cdn.labortoday.co.kr/news/thumbnail/202612/238301_116604_0125_v150.jpg"
+},
+{
+"id":"4a49e6c9fa",
+"title":"웅진 렉스필드CC 매각에 노조 “고용승계 최우선”",
+"url":"https://www.labortoday.co.kr/news/articleView.html?idxno=238300",
+"outlet":"매일노동뉴스",
+"via":"rss",
+"date":"2026-12-17T06:30+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":5,
+"kw":[
+"고용승계"
+]
+}
+],
+"chk":1,
+"img":"https://cdn.labortoday.co.kr/news/thumbnail/202612/238300_116603_0124_v150.jpg"
+},
+{
+"id":"626b062e95",
+"title":"“서울여대 교원 채용시 비기독교인 배제는 고용차별”",
+"url":"https://www.labortoday.co.kr/news/articleView.html?idxno=238299",
+"outlet":"매일노동뉴스",
+"via":"rss",
+"date":"2026-12-17T06:30+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":6,
+"kw":[
+"차별",
+"정년"
+]
+},
+{
+"ch":5,
+"kw":[
+"채용"
+]
+}
+],
+"chk":1,
+"img":"https://cdn.labortoday.co.kr/news/thumbnail/202612/238299_116602_0124_v150.jpg"
+},
+{
+"id":"acf3134e94",
+"title":"미국 마러라고서 19일 한미 정상회담",
+"url":"https://www.labortoday.co.kr/news/articleView.html?idxno=238298",
+"outlet":"매일노동뉴스",
+"via":"rss",
+"date":"2026-12-17T06:30+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":11,
+"kw":[
+"미국"
+]
+}
+],
+"chk":1,
+"img":"https://cdn.labortoday.co.kr/news/thumbnail/202612/238298_116601_0123_v150.jpg"
+},
+{
+"id":"5ea86f13ae",
+"title":"“일방적 조직 분리 중단” LH노조, 국토부 앞 결의대회",
+"url":"https://www.labortoday.co.kr/news/articleView.html?idxno=238297",
+"outlet":"매일노동뉴스",
+"via":"rss",
+"date":"2026-12-17T06:30+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"파업 노조"
+]
+}
+],
+"chk":1,
+"img":"https://cdn.labortoday.co.kr/news/thumbnail/202612/238297_116600_0123_v150.jpg"
+},
+{
+"id":"5688a380ad",
+"title":"공무직위 내년 3월까지 복지 3종 개선안 만든다",
+"url":"https://www.labortoday.co.kr/news/articleView.html?idxno=238296",
+"outlet":"매일노동뉴스",
+"via":"rss",
+"date":"2026-12-17T06:30+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":10,
+"kw":[
+"공무직"
+]
+},
+{
+"ch":6,
+"kw":[
+"차별"
+]
+}
+],
+"chk":1,
+"img":"https://cdn.labortoday.co.kr/news/thumbnail/202612/238296_116599_0123_v150.jpg"
+},
+{
+"id":"7c3df491c3",
+"title":"“김홍연 사장 퇴진” 압박 수위 높이는 한전KPS노조",
+"url":"https://www.labortoday.co.kr/news/articleView.html?idxno=238295",
+"outlet":"매일노동뉴스",
+"via":"rss",
+"date":"2026-12-17T06:30+09:00",
+"seen":"2026-12-17",
+"tags":[],
+"chk":1,
+"img":"https://cdn.labortoday.co.kr/news/thumbnail/202612/238295_116598_0122_v150.jpg"
+},
+{
+"id":"a30032614a",
+"title":"최저임금 ‘턱걸이’ 임금피크제, 도로공사 현장직 단식",
+"url":"https://www.labortoday.co.kr/news/articleView.html?idxno=238294",
+"outlet":"매일노동뉴스",
+"via":"rss",
+"date":"2026-12-17T06:30+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":3,
+"kw":[
+"최저임금"
+]
+}
+],
+"chk":1,
+"img":"https://cdn.labortoday.co.kr/news/thumbnail/202612/238294_116597_0122_v150.jpg"
+},
+{
+"id":"2b296b8490",
+"title":"정규직 전환 지연에 건보 고객센터 다시 파업",
+"url":"https://www.labortoday.co.kr/news/articleView.html?idxno=238293",
+"outlet":"매일노동뉴스",
+"via":"rss",
+"date":"2026-12-17T06:30+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"파업"
+]
+},
+{
+"ch":3,
+"kw":[
+"최저임금"
+]
+},
+{
+"ch":4,
+"kw":[
+"건강보험"
+]
+}
+],
+"chk":1,
+"img":"https://cdn.labortoday.co.kr/news/thumbnail/202612/238293_116596_0121_v150.jpg"
+},
+{
+"id":"488871e82b",
+"title":"인천공항 자회사 노동자들 농성·선전전 돌입",
+"url":"https://www.labortoday.co.kr/news/articleView.html?idxno=238292",
+"outlet":"매일노동뉴스",
+"via":"rss",
+"date":"2026-12-17T06:30+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":3,
+"kw":[
+"노동시간"
+]
+}
+],
+"chk":1,
+"img":"https://cdn.labortoday.co.kr/news/thumbnail/202612/238292_116595_0121_v150.jpg"
+},
+{
+"id":"7a5627b350",
+"title":"22일 첫 회의 앞둔 초광역특구특위, 노동계는 “하지 마”",
+"url":"https://www.labortoday.co.kr/news/articleView.html?idxno=238291",
+"outlet":"매일노동뉴스",
+"via":"rss",
+"date":"2026-12-17T06:30+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"교섭"
+]
+},
+{
+"ch":7,
+"kw":[
+"사회적 대화 노동"
+]
+}
+],
+"chk":1,
+"img":"https://cdn.labortoday.co.kr/news/thumbnail/202612/238291_116594_0120_v150.jpg"
+},
+{
+"id":"ecef74ec1c",
+"title":"정부 탈석탄 로드맵, 2040년까지 석탄발전 폐지",
+"url":"https://www.labortoday.co.kr/news/articleView.html?idxno=238290",
+"outlet":"매일노동뉴스",
+"via":"rss",
+"date":"2026-12-17T06:30+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":7,
+"kw":[
+"사회적 대화"
+]
+}
+],
+"chk":1,
+"img":"https://cdn.labortoday.co.kr/news/thumbnail/202612/238290_116593_0120_v150.jpg"
+},
+{
+"id":"fd16a019db",
+"title":"‘초광역특구법 저지’ 초강력희망버스 시동",
+"url":"https://www.labortoday.co.kr/news/articleView.html?idxno=238289",
+"outlet":"매일노동뉴스",
+"via":"rss",
+"date":"2026-12-17T06:30+09:00",
+"seen":"2026-12-17",
+"tags":[],
+"chk":1,
+"img":"https://cdn.labortoday.co.kr/news/thumbnail/202612/238289_116592_0119_v150.jpg"
+},
+{
+"id":"7893b0a525",
+"title":"하루 안 강행하던 타워크레인 설치·해체, 각 3일로",
+"url":"https://www.labortoday.co.kr/news/articleView.html?idxno=238288",
+"outlet":"매일노동뉴스",
+"via":"rss",
+"date":"2026-12-17T06:30+09:00",
+"seen":"2026-12-17",
+"tags":[],
+"chk":1,
+"img":"https://cdn.labortoday.co.kr/news/thumbnail/202612/238288_116591_0119_v150.jpg"
+},
+{
+"id":"385fe98a71",
+"title":"법원 “불법파견 직고용 땐 ‘무기계약직’이어야”",
+"url":"https://www.labortoday.co.kr/news/articleView.html?idxno=238287",
+"outlet":"매일노동뉴스",
+"via":"rss",
+"date":"2026-12-17T06:30+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":2,
+"kw":[
+"파견",
+"기간제"
+]
+},
+{
+"ch":6,
+"kw":[
+"부당해고",
+"해고"
+]
+},
+{
+"ch":3,
+"kw":[
+"근로계약"
+]
+}
+],
+"chk":1,
+"img":"https://cdn.labortoday.co.kr/news/thumbnail/202612/238287_116590_0118_v150.jpg"
+},
+{
+"id":"4a1d80e6b2",
+"title":"만료 앞둔 지엠 ‘한국사업 유지 협약’ 인천시·노동계 공동대응",
+"url":"https://www.labortoday.co.kr/news/articleView.html?idxno=238286",
+"outlet":"매일노동뉴스",
+"via":"rss",
+"date":"2026-12-17T06:30+09:00",
+"seen":"2026-12-17",
+"tags":[],
+"chk":1,
+"img":"https://cdn.labortoday.co.kr/news/thumbnail/202612/238286_116589_0110_v150.jpg"
+},
+{
+"id":"9235cff386",
+"title":"11월 취업자 증가 5개월 만에 10만명 미만",
+"url":"https://www.labortoday.co.kr/news/articleView.html?idxno=238285",
+"outlet":"매일노동뉴스",
+"via":"rss",
+"date":"2026-12-17T06:30+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":1,
+"kw":[
+"취업자"
+]
+},
+{
+"ch":5,
+"kw":[
+"전보"
+]
+}
+],
+"chk":1,
+"img":"https://cdn.labortoday.co.kr/news/thumbnail/202612/238285_116588_0109_v150.jpg"
+},
+{
+"id":"c72bb1862d",
+"title":"[단독] 신발 유통 1위 기업 ABC마트의 ‘퇴직금 꼼수’",
+"url":"https://www.labortoday.co.kr/news/articleView.html?idxno=238284",
+"outlet":"매일노동뉴스",
+"via":"rss",
+"date":"2026-12-17T06:30+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":2,
+"kw":[
+"기간제"
+]
+}
+],
+"chk":1,
+"img":"https://cdn.labortoday.co.kr/news/thumbnail/202612/238284_116586_0109_v150.jpg"
+},
+{
+"id":"8d08bfe28f",
+"title":"“AI, 일자리 소멸보다 직무 전환”…美 채용 수요 370만 건",
+"url":"https://news.google.com/rss/articles/CBMiZEFVX3lxTFBGT2N4eU1xZXpJN19GYy1XZXlGNF9laWt6aUhHeHRodUxyTjdJc1NNYlV4UEIzYmlrWGQ0UmtCMVdfbDdZYzBQNFM3MjBwVEd4cUdFMFFiYUpsWWg3elpDQXh5dFU?oc=5",
+"outlet":"bnt뉴스",
+"via":"google",
+"date":"2026-12-17T06:29+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":5,
+"kw":[
+"채용"
+]
+},
+{
+"ch":11,
+"kw":[
+"美"
+]
+},
+{
+"ch":1,
+"kw":[
+"AI 일자리"
+]
+}
+]
+},
+{
+"id":"17ff764d04",
+"title":"똑같이 최저임금 받는데…비과세 식대 20만원에 갈리는 근로장려금",
+"url":"https://news.google.com/rss/articles/CBMiYEFVX3lxTFBPR1ZlMjYtVHA0dHEyOHR2UWRURUxUQU5Xa0RpRzhZQWVVUENQaWd1M3M5eDVMeEprRkZOdXpHakppMmFwOXg5VnRabmV3RkdSMUVYOHpjaTNNdENTOURLWtIBeEFVX3lxTE5TTWg4SlhiMm9fd1RZc2hpS0JJd2NuNFRYaUhJNU9ad281YWhGVGRRTHk2R3V5R0RjWWtKeFFpYzhUUTEyektRY19QaGtuYzJwZ2pSSGpMYnp0LTg3UzFPbHZncjNUWTVJOEZBbzB6U2owMGlnMWpYSw?oc=5",
+"outlet":"뉴시스",
+"via":"google",
+"date":"2026-12-17T06:00+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":3,
+"kw":[
+"최저임금"
+]
+}
+]
+},
+{
+"id":"911a2f4ab6",
+"title":"[직썰 2026 결산] 관세·중국차 파고 넘은 K자동차…수출 호조 속 내수 경고등",
+"url":"https://news.google.com/rss/articles/CBMiaEFVX3lxTE85Q3kxczMtNHlLa0F3QTBHVVlHOWpxTFdGVlYtbEFTMVZ1eVh6MTdOek4tdGtQeUhEVHBGTlhyZHp1Y1dCbWJLZkZvT1pTVWh5ejNwc0dsREk5OXBhY2VGVTdoeHhCZlly0gFsQVVfeXFMT1NWS21XVWd4ZGJRdjlXdk1Ga0JWNlRFSDJqN1RUVElGSFUxNWFkc0hCXzlsRlgxdWVvc25LM3dRNGdTZmtRdjN6dzF3RGpPeXdvdUhCOUJJb3BSOXlvOFZlS0lnZ2g5dG15cklL?oc=5",
+"outlet":"직썰",
+"via":"google",
+"date":"2026-12-17T06:00+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":11,
+"kw":[
+"중국"
+]
+}
+]
+},
+{
+"id":"a95a1198d1",
+"title":"[박삼열 박사 특별기고4] 세계 1위 도요타도 안전하지 않다 — 중국차의 공습, 한국 노사는 무엇을 하고 있는가?",
+"url":"https://news.google.com/rss/articles/CBMickFVX3lxTE9YZmpDZ2ZhTGEtUzlscUZzMThTVE05XzZGaXA0VHcyM2MwTE1XM1ctaTlCbFpLUTRTWjA4T3VCNk1wRVBRQVVKVXAyejV4TWIyRFhGaDVqZHU4anpIcmNJU2tobUFPSVhxX2ExLTkwX1pOZw?oc=5",
+"outlet":"아웃소싱타임스",
+"via":"google",
+"date":"2026-12-17T06:00+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":11,
+"kw":[
+"중국"
+]
+}
+]
+},
+{
+"id":"f61150c53b",
+"title":"[2026 전자·전기 10대 뉴스] HBM4 쟁탈전→100조 클럽까지…격변의 AI 영토 전쟁",
+"url":"https://news.google.com/rss/articles/CBMidEFVX3lxTE9COVcyTlAyYzZnOEpubUFucTh4WVdCYnNWRENROWdoSThtLTJxajZZVENid21iNWk4eEpteWZSQzNJSXRDT2ZrMU1ib0ZBQ3NnbDZNOE9nNEZlVV92aTI5TlFKSm1CeXJtRTVZTXRERm1kZXdm?oc=5",
+"outlet":"파이낸셜포스트",
+"via":"google",
+"date":"2026-12-17T06:00+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":11,
+"kw":[
+"미국 노조"
+]
+}
+]
+},
+{
+"id":"922be995d4",
+"title":"“전공의 통상시급 평균 1만 2716원, 비수도권 절반은 최저임금 110% 미만”",
+"url":"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5hY0s1ME1ZS0Jza2RvRHlELWQyYjc1R2t1eVB5UTMydzIwdFplNC1EeGR4OUF2WUh2NW1pdVBSclRWUW1JNzVYRjM0VW9vTEFKY3E4QmZkZ1FmV0U2UDUyeEgyNGptd3Zq?oc=5",
+"outlet":"의약뉴스",
+"via":"google",
+"date":"2026-12-17T05:59+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":3,
+"kw":[
+"최저임금"
+]
+}
+]
+},
+{
+"id":"0aafd17196",
+"title":"임금체불 사장님, 법원은 봐주지 않았습니다",
+"url":"https://news.google.com/rss/articles/CBMiV0FVX3lxTE9iOTFFcjVDaGVqQWYxcXZfYTg5VWJsTWE1VHVtM3VIZzNKSEpiYjYtX2RVUWNDUzl0U3VsNnhFLVRxMDU0QmZUSkM3XzR4QlNCMXhyVGs1Zw?oc=5",
+"outlet":"로톡",
+"via":"google",
+"date":"2026-12-17T05:56+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":3,
+"kw":[
+"임금체불",
+"체불"
+]
+}
+]
+},
+{
+"id":"7fd2238a60",
+"title":"與김남근, ‘임금정보 청구권’ 추진…다른 성별 급여 확인",
+"url":"https://news.google.com/rss/articles/CBMiUkFVX3lxTE54Z3QtSXVEdWtkZktkQ05OcTIwVnpOckh4Vjk5WmNzZ2ZnSWlRUXRQRlpQLVhNN3VYZE1OaWluSDZuQ1JiM2FBQWhPYXlHMGFCSVHSAVNBVV95cUxORE5ncnVXSzRweWtMMG8yd3AzaDdpb1VPWXA4M0ItMmVRR2doSHQ4VHhMTUpjX0VSRnhNTXVCVlVtS1VUZkdENjhGZ3M1T2ExeUV2Yw?oc=5",
+"outlet":"서울경제",
+"via":"google",
+"date":"2026-12-17T05:35+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":12,
+"kw":[
+"근로자대표"
+]
+}
+]
+},
+{
+"id":"c58b4000ca",
+"title":"AI발 조용한 고용 충격…미 기업들, 해고 대신 채용 줄여",
+"url":"https://news.google.com/rss/articles/CBMia0FVX3lxTE5ma1NCdHpvTjB6ZzdxYVZXVVh4eFh4Vy1rSnprMnFsTGdJc1pubHlqcGJkcERkSGh3VDY2cTA0bUJIcThIWndFbEFmR2tld2ZLRnBENFV3dDR4RzlER2IzMkFmYV9vZzZza2Vn?oc=5",
+"outlet":"m.news.sbs.co.kr",
+"via":"google",
+"date":"2026-12-17T05:34+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":5,
+"kw":[
+"채용"
+]
+},
+{
+"ch":6,
+"kw":[
+"해고"
+]
+},
+{
+"ch":1,
+"kw":[
+"AI 일자리"
+]
+}
+]
+},
+{
+"id":"ca959052a3",
+"title":"AI발 '조용한' 고용 충격…美 기업들, 해고 대신 채용문 닫는다",
+"url":"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vQWRQbWVNeHVYZGVMSUJtRGVJcUFQVzE5RXFOSmxDVU1BWlBhck1lOEwwOHlkbjNYMjZfeVZ2Z3I1UVU1MWV3RHZOUGtfQ3BsTXN5S0JlbUU2SXPSAWBBVV95cUxQQnN0OU93cTZnaWh3U3VtLW9BeWdjSnRPbHllVUtCQmRUTEMzdkpLTXptcTUxSktrZVBWeGlFSWZlVDRndEhnSkpjazk2TklaYUJTd1h4cUtCdG52SF9CeUg?oc=5",
+"outlet":"연합뉴스",
+"via":"google",
+"date":"2026-12-17T05:16+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":5,
+"kw":[
+"채용"
+]
+},
+{
+"ch":6,
+"kw":[
+"해고"
+]
+},
+{
+"ch":11,
+"kw":[
+"美"
+]
+}
+]
+},
+{
+"id":"4435ec72cc",
+"title":"[오승호 칼럼] 기득권만을 지키기 위한 정년 연장은 안 된다",
+"url":"https://news.google.com/rss/articles/CBMiZEFVX3lxTE5xWU40azlQbVlrNHJSdnZmWWpPM3FwMjlGOTN0SmRub096enNJLWdXelBDOXd3ajdFTnVVQ2ZqV2tRQWtCUHJjZWxBMEZiSWxrNjZYdjFFTXVRRS1GVWUyRF9seUM?oc=5",
+"outlet":"디지털데일리",
+"via":"google",
+"date":"2026-12-17T05:00+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":6,
+"kw":[
+"정년"
+]
+}
+]
+},
+{
+"id":"780cc77e84",
+"title":"법원 ‘삼성전자 파업금지 가처분’ 일부 인용…어기면 1일 1억원",
+"url":"https://news.google.com/rss/articles/CBMiakFVX3lxTE1uVzFwSnRvYWUyZGdLVFZGb2VkT19hNG15R1Y5ck1fR1dyQVNoSVJhdDRXS3dBVHZBYlN0SHVjMm5wMjdibUMtYW15R1R1Smo0YWhzZ0pELWtCQ1BYZzhCcldMUmtLclJJbUE?oc=5",
+"outlet":"JTBC",
+"via":"google",
+"date":"2026-12-17T04:34+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"파업"
+]
+},
+{
+"ch":11,
+"kw":[
+"미국 노조"
+]
+}
+]
+},
+{
+"id":"1b6bcb8884",
+"title":"‘제2차 공공기관 이전 계획’ 정부 발표 23일로 '임박'...21년 6개월 만에 350여곳 대상, 전국 지자체 ‘촉각’",
+"url":"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tUW9fY0FzY0RyZzJibmtnNjFLSUJzTWF5OWtBVnNkcVdMOFR0djI4dHU3a2NuSVhObnZ6d3pQdkkwaFZaRWs3MnFXUGRMTGlVV0hVenMzZW5aNGEwVWdmYVRvUXlyOEU?oc=5",
+"outlet":"전북의소리",
+"via":"google",
+"date":"2026-12-17T04:11+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"공공기관"
+]
+},
+{
+"ch":10,
+"kw":[
+"공공기관 노조"
+]
+}
+]
+},
+{
+"id":"7f5685d1f4",
+"title":"폭스바겐, 아우디 美 조지아 공장 만장일치 승인",
+"url":"https://news.google.com/rss/articles/CBMid0FVX3lxTFBQOVBnZzMxWjI1Q0JHZWt6RkZXOXhrOGZlN0ZuQWlDcmU3ZVdKZFRFZG1RdGsyMGRwd1cxOGNlTHhFV0FVZjR1bmdyU0NYSzl2OEh4d0pjd3JZRGktTE44aV9FdVl0RWdoV1VSOXNKMDhWTzNyRW9V?oc=5",
+"outlet":"AMEET MEDIA",
+"via":"google",
+"date":"2026-12-17T04:04+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":11,
+"kw":[
+"美"
+]
+}
+]
+},
+{
+"id":"6961feb2ab",
+"title":"미국 민주당, AI 사전 안전검사 의무화 추진…데이터센터 노동 기준도 강화",
+"url":"https://news.google.com/rss/articles/CBMiUEFVX3lxTE45VmtpUHRiNWVqWW9CLTMxbV9zTTFlUGdBcFBOYkRIX3d1cFktbjhPNHRlZE1wWTBZRlRtSzltUlA5VGs4ZEI2UnNrSG1DZHh2?oc=5",
+"outlet":"블루밍비트",
+"via":"google",
+"date":"2026-12-17T03:09+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":11,
+"kw":[
+"미국"
+]
+}
+]
+},
+{
+"id":"40ec465274",
+"title":"사회적 대화, 대타협이 전부 아니다[청계광장/이정식]",
+"url":"https://news.google.com/rss/articles/CBMia0FVX3lxTE5GMjBwWWN5M3M2bEZ4eGl3S1NKWHVhWlUwTWlFNGY5dlZTN3hBa3lRRmxJbk9ock5uVzNpaXByRm9uUHIwWUJZVHFxOE42STBibUh3WktNaTJMb19rN0lwRVhsR2V2ZmJWZ1ZN0gFwQVVfeXFMUDFZR043UlRMSXUtdHQzVlJqdThhbkd6YjRiY3dOOTBUZS02SF9UbElXTWpid1N4b2htcGRqb3dORzRZckxuX00ydDFQZi1TcGhQaExsQm9WSDJZSU5QMThlUmpuR0xtLVcyZHNRVlRkcg?oc=5",
+"outlet":"머니투데이",
+"via":"google",
+"date":"2026-12-17T02:00+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":7,
+"kw":[
+"사회적 대화"
+]
+}
+]
+},
+{
+"id":"1a2f2d6f32",
+"title":"아우디 美 공장 신설 현실화…모회사 폭스바겐, 만장일치 승인",
+"url":"https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tUWpSck1NbHRLSDdOekdJQVZfQ0J5Tm9rVHNZUmgwYkRRd3I4cjhNNlVhQk5kUnFzaWlidUhMQzZ5WGJjREpoeTU3WXEwQk5uSVVmMEtZZEhhN2PSAWBBVV95cUxNZ1RBTW5qLUQyampOOW9keVJkZWFLcVVpa0RkTmdLOUxpQkJMdHRSdlJOTlNwaEdyZktOZGhTX0VEMnVPSFdsQmxRazdrVGVSOFVBcWpnd3JxTWlvVmNrVGY?oc=5",
+"outlet":"연합뉴스",
+"via":"google",
+"date":"2026-12-17T00:04+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":11,
+"kw":[
+"美"
+]
+}
+]
+},
+{
+"id":"b8611bec33",
+"title":"전공의 통상시급 평균 1만 2716원",
+"url":"https://news.google.com/rss/articles/CBMickFVX3lxTE5yNjFkZHFzMW9JMDBFd0RqQWJubXBmNnFsQWtTcHdvU0drbkNPYUJJMGhIUlVURU1PTjdLNFVtNXlZZ0tPTmVwUi1qcE1tUFNPUHktMjJSd0ZjTlluZktyMFpEY0NjbGhWTDJRWFlxUnJrQQ?oc=5",
+"outlet":"헬스포커스뉴스",
+"via":"google",
+"date":"2026-12-17T00:00+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":3,
+"kw":[
+"최저임금"
+]
+}
+]
+},
+{
+"id":"9c5f7836e7",
+"title":"안양시, 12기 공무원노조와 상견례…노사 소통 보폭 넓힌다",
+"url":"https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nblhSM2NHWWlxVHdtLTUwbVRJM1dBWjVfaXF2REF4bDQ3ekVjU1VhdVNNZ0VSckZfNU1IcFVZby1nLWl0SUM2Q01CWnB2dUhFYkpBUkZyS21IVmFtQ0ZTTEdEOTdhdw?oc=5",
+"outlet":"이로운넷",
+"via":"google",
+"date":"2026-12-16T23:55+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":10,
+"kw":[
+"공무원노조"
+]
+},
+{
+"ch":9,
+"kw":[
+"공무원노조"
+]
+}
+]
+},
+{
+"id":"ea151a42c5",
+"title":"최만식 경기도의원, 공무원노조 선정 ‘2026년 의정활동 우수 도의원’ 수상",
+"url":"https://news.google.com/rss/articles/CBMiZEFVX3lxTE9oTjhuWnRJSUhuSmx4VE1ZY0E3VGNWS0dlY2Yzck9fMG1vRXNHam9CQjJlNTQ3VGVacjdUM2tKZ3Z3V3R0VjRNUGl3LTdQam9SRHMtcEZlaFdCc1BHYUtUQWhSV3c?oc=5",
+"outlet":"중앙뉴스타임스",
+"via":"google",
+"date":"2026-12-16T23:36+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":10,
+"kw":[
+"공무원노조"
+]
+},
+{
+"ch":9,
+"kw":[
+"공무원노조"
+]
+}
+]
+},
+{
+"id":"26c016c3b4",
+"title":"구본환 대전시의원, 소방통합공무원노조 감사패",
+"url":"https://news.google.com/rss/articles/CBMickFVX3lxTFBDd2ZwbDRvOU1yV0doeXBaZ19reV9RaVBabm03WEVmSUZKNGl5MEFCd1VKSDBtbmFYNHlMcVgzdG93RHVJM0hwYXJ6d1lQdzhRaURoVVRvejZuMkdJWEp6Z096YVBNSjNfa3h6bDZ6bTlMZw?oc=5",
+"outlet":"굿모닝충청",
+"via":"google",
+"date":"2026-12-16T23:22+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":10,
+"kw":[
+"공무원노조"
+]
+},
+{
+"ch":9,
+"kw":[
+"공무원노조"
+]
+}
+]
+},
+{
+"id":"f0293944b8",
+"title":"대전시의회, 노란봉투법 시행 9개월 맞아 노동안전 정책토론회 개최",
+"url":"https://news.google.com/rss/articles/CBMickFVX3lxTFBTWVF6bkItN3VlT2xEaXA5UTlwdXB6ZkhSVi0zUEpIMzg2TVJEYlNLSE5wdEtPMllIWENFWXVFYWNMYThJWkdaX2lqcjcwYk95bnNhQmZlbUthRG8xZVJKTjAySkx3UDJkeVpmaEN1RmFvdw?oc=5",
+"outlet":"웹이코노미",
+"via":"google",
+"date":"2026-12-16T22:31+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"노란봉투법"
+]
+}
+]
+},
+{
+"id":"44f88649b6",
+"title":"최혁진 의원, 원주시 공무원노조에 정면 반박…“자료요구가 문제인가, 방치된 시민 피해가 문제인가”",
+"url":"https://news.google.com/rss/articles/CBMiZEFVX3lxTE14a2pWRTZrZDE5TGUwYlExeWxSZTNGSTgzWlVRVHlhU0N3LVUwQ3k0YTZsNm83TE83WTNDSXZiS193U1BneUw1aF9PU0dvSWV0ZXpDYXBmYXRkLWlHczZFckNITmw?oc=5",
+"outlet":"서울경제TV",
+"via":"google",
+"date":"2026-12-16T22:15+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":10,
+"kw":[
+"공무원노조"
+]
+},
+{
+"ch":9,
+"kw":[
+"공무원노조"
+]
+}
+]
+},
+{
+"id":"b396596ec4",
+"title":"[2027년 AI가 대체할 직업은? 자동화 위험 가장 큰 역할] WEF는 2032년까지 8,900만 개의 일자리가 사라지고 2억 1,700만 개의 새로운 일자리가 생길 것으로 예상한다. 근로자에게 가장 큰 위험은",
+"url":"https://news.google.com/rss/articles/CBMiQEFVX3lxTE5xSG9vUEQ2WWMwb3IxbVoyT3lWOTFDY1I5RFQ1RWtndUMzSlRKcUF1d3FzNVkyUWl5LVNMZWRPUlE?oc=5",
+"outlet":"AI넷",
+"via":"google",
+"date":"2026-12-16T22:14+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":1,
+"kw":[
+"자동화"
+]
+}
+]
+},
+{
+"id":"6583294559",
+"title":"한국은행 지방이전설에 총재·노조 한목소리로 '반대'",
+"url":"https://news.google.com/rss/articles/CBMicEFVX3lxTE04THk2M0liWHRSNlJOdFZna1hmbXpEUXRQR1NwNDN5SmczakN4N2RPY0hXMUFzSmFHQzFDUHJmQ3BwcVdJQUFSRTZGakZ6UDY4RVpPajRIVkFYNHFmNVlmSjFTdW5NdTJtQ2NEdkQtV1M?oc=5",
+"outlet":"코리아리포트",
+"via":"google",
+"date":"2026-12-16T22:08+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":10,
+"kw":[
+"공공기관 노조"
+]
+}
+]
+},
+{
+"id":"8702178178",
+"title":"대전시의회, '원·하청 노동안전 확보부터 생존수영 확대까지'... 현장 해법 모색",
+"url":"https://news.google.com/rss/articles/CBMicEFVX3lxTE1mLXRPRUJTMnd6WXJWWGRKY0l3U2UtYi1KX3ZCSEZKcUZPa0pxejZGWk9oQV9kaXRWVTNzei10eXE3R0ZVbzVxSlNtZmNMQlRETU43eG9kTnVETUZpMEo0c3U3WS1TX3NNMURTU3YySlrSAXRBVV95cUxNUGlFUlpaek1YOTE1X2xVYXo0UE5PMmx6Sk9MMVNfcVVSdE4wbUM4czVkNkd6RGgxODVrN09VUWlXdEpnSGJuUFZJYlA5dGdGelp0VWZZSDg2LUZ5eDE0OFpaelF1NGdZd3Vzb1IwVDdBMU96Wg?oc=5",
+"outlet":"뉴스워커",
+"via":"google",
+"date":"2026-12-16T21:51+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"노란봉투법"
+]
+}
+]
+},
+{
+"id":"2c57fd948e",
+"title":"민주노총, 원청교섭 요구 600곳 중 10% 미만 응답 주장…초광역특구법 저지 촉구",
+"url":"https://news.google.com/rss/articles/CBMikgFBVV95cUxQQXhIaERXZmhnSHZHOWUyU3BEc2d0ckdBMFZvZVktMm9JaG9lUGRmWUR6V0NkcXJXMFRDMS1jb0JjUldtTmlRM0IxdG5Lak5oX0FNUGJ6WlBiYVhMOTBja25VaXZ3QjZ2RVdSMGpIRy1tdTNDM3dEUThNbmxPanR4WTJ5YzI1VFIzbjBub1FSNUZwZw?oc=5",
+"outlet":"네이버 프리미엄콘텐츠",
+"via":"google",
+"date":"2026-12-16T21:46+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"원청교섭",
+"교섭"
+]
+}
+]
+},
+{
+"id":"2b9ccff353",
+"title":"최만식 경기도의원, 공무원노조 선정 우수 도의원…5명에 포함",
+"url":"https://news.google.com/rss/articles/CBMib0FVX3lxTE5qaXg2TUxmV2NoSlVNbnVWdHoyclFpTDY5WmV0bE5SRFItV2I0X0NLMUlWYUVGN0dyampQTWhoZUU1QU1uMzdDWmRJOVY1Wjh5bUg2QkFaNFRWYmo3RTNETTdtelFidU02YnF2M2ZfMA?oc=5",
+"outlet":"굿타임즈",
+"via":"google",
+"date":"2026-12-16T21:22+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":10,
+"kw":[
+"공무원노조"
+]
+},
+{
+"ch":9,
+"kw":[
+"공무원노조"
+]
+}
+]
+},
+{
+"id":"4e8d30f089",
+"title":"가스기술공사, 노사 공동 안전경영 강화…2027년 예방 중심 안전관리 추진",
+"url":"https://news.google.com/rss/articles/CBMickFVX3lxTFBYaWVQbG9uc3M2TVVvc3RaWU9XTkVOMUJaLUcwc0p1V1pnYnQ4dGVYSDhRdWJRNFFRWmhGUU1QX2xqcjhtU09rMl9NYlRZcTJsNjFQRFJYRWwycTJSYlZtY2dGdTNtSkpHbnEwXy1qMnNtQQ?oc=5",
+"outlet":"에너지데일리",
+"via":"google",
+"date":"2026-12-16T21:19+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":12,
+"kw":[
+"노사 공동"
+]
+},
+{
+"ch":4,
+"kw":[
+"산업재해"
+]
+}
+]
+},
+{
+"id":"632301fbc7",
+"title":"인천 5·3 민주화운동 인권침해 의혹 40년 만에 진실규명 착수…노동운동·강화 민간인 희생 사건도 조사",
+"url":"https://news.google.com/rss/articles/CBMiX0FVX3lxTE9hRXRRTk9pYzQ4djl2S2JRMHBzR256MFpZaTcweW43b2IwNk5VMTkyeW0tb2FUUUNFZU81RG81QVpYZVBLTFNQQnN1MUhkV0xuUlZJUk5zdXd3RGd6aTY0?oc=5",
+"outlet":"자치의정브리핑",
+"via":"google",
+"date":"2026-12-16T21:13+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":7,
+"kw":[
+"노동운동"
+]
+}
+]
+},
+{
+"id":"bdb0c848f9",
+"title":"전남도청공무원노조 ＂시군 4·5급 원칙적 전입은 불합리＂",
+"url":"https://news.google.com/rss/articles/CBMiU0FVX3lxTE51OG1VRWdXWWpsdkNxR0hDVUpXdDNIVTdrWVUtNGp2LTZMemdXdzdlUE9kY0wyQXNhXzRjWFh0WWZtcnY2aXFEcGtjanRQSHZJelNN0gFTQVVfeXFMTnU4bVVFZ1dZamx2Q3FHSENVSld0M0hVN2tZVS00anYtNkx6Z1d3N2VQT2RjTDJBc2FfNGNYWHRZZm1ydjZpcURwa2NqdFBIdkl6U00?oc=5",
+"outlet":"KPI뉴스",
+"via":"google",
+"date":"2026-12-16T21:07+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":10,
+"kw":[
+"공무원노조"
+]
+},
+{
+"ch":9,
+"kw":[
+"공무원노조"
+]
+}
+]
+},
+{
+"id":"62a8a70d5f",
+"title":"한은 지방 이전설 발칵…총재·노조 한목소리 반발",
+"url":"https://news.google.com/rss/articles/CBMiW0FVX3lxTE41TU9BVEZkMWZGY3d0UXFCbHRVR2JhMEJSVlE5UWxmZEtrakJNcHpJT0JmV1l6MjU4TmxlUV84Vk5GUFBEUlE3RnN5bVEzaTMwdlpmRk1BSUhIclXSAWBBVV95cUxONUlhN2RXRGlsR2JfNzZsWFRPUlVmQnFZcy1tbFNEOURBWUdISjFoNkJGRmZxekxQS0hUeU5pVklORTh0eDFEQ0hoQWoybVpmV2x4WnhwbFE3VnluUmxfTUk?oc=5",
+"outlet":"연합뉴스",
+"via":"google",
+"date":"2026-12-16T21:06+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":10,
+"kw":[
+"공공기관 노조"
+]
+}
+]
+},
+{
+"id":"63dd760b3b",
+"title":"안양시-공무원노조 새 집행부 상견례…근무여건 개선 협력",
+"url":"https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wMmtyNVVOQnJpeTFtWlZFZmVYcUZKVmxRbTNCMU54SmFJdHZuVDlad3lKNWZnUFF6Y0VjUEhoUGF6NlA3VEc2aWRzZ25Bc1h0bFhqb2UycmJKa05NbWNEZdIBeEFVX3lxTE5oQWJ1eHd5X3dGZWN3WUVtUENMbGdpZ2xrckZWMlVhUnkyUzdqQjZVZjFQVEM2WkltbXVISFhXYUdBcGRDbEZLYzZuOXB2ckNCejBqUG9QYTE5OEJQY2cxckIzQ3hKeER5R1dRcWZ0eTZibEdNWGRNUw?oc=5",
+"outlet":"뉴시스",
+"via":"google",
+"date":"2026-12-16T20:59+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":10,
+"kw":[
+"공무원노조"
+]
+},
+{
+"ch":9,
+"kw":[
+"공무원노조"
+]
+}
+]
+},
+{
+"id":"65db403fb9",
+"title":"최대호 안양시장 “노사민정 상생으로 사람 중심 AI 도시 만들 것”",
+"url":"https://news.google.com/rss/articles/CBMifEFVX3lxTE1VSjdIMkJEQ2ljRGcwcHA3c1VGaHJ4Y09tSVY4b2tPZ2lmYURzdTNJcFlJSmIydDRoYUhZWEZTVDY0WjJ3cDJVVlRlX0dXY3BwRVd3TGhQMG5KRFMweWg2NGpWdDhUSFVRbzNxRk1SVl80aEMtMWVwSll6UTk?oc=5",
+"outlet":"비욘드포스트",
+"via":"google",
+"date":"2026-12-16T20:56+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":7,
+"kw":[
+"사회적 대화 노동"
+]
+}
+]
+},
+{
+"id":"496b969784",
+"title":"[기고]청년의 첫 일자리, AI 도입 지원 사업에서 만들자",
+"url":"https://news.google.com/rss/articles/CBMiWkFVX3lxTE5uQy1hTkFFSy1GTVl1eVhxdlJ4aTJYdW5oNHdmTW1ZZ1N6d3A2dy1jYkFDZVdxNGxEZlBnd3VBb2hOcjhxbzdmRy1oNEFaRTBkSHRBVXlUekdVQdIBX0FVX3lxTE9sUG54d21PU0o3YjMybFNKaV9vWFNpek4wd3ZXaHdrY1pHWGlqUE1FR0JCVG84aGZKNFE5RVZkdXhfM0d0YUUzTjVJZzJiV3U3RGxpX2p2ZjJRR1d3c0xj?oc=5",
+"outlet":"경향신문",
+"via":"google",
+"date":"2026-12-16T20:24+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":1,
+"kw":[
+"AI 일자리"
+]
+}
+]
+},
+{
+"id":"54b45338ed",
+"title":"대구가톨릭대의료원 노조, 단체협약 개악안 철회 촉구…10일 공동투쟁 예고",
+"url":"https://news.google.com/rss/articles/CBMikgFBVV95cUxPUV9PRU45dGRNemh3cFlvSGh2dFoxYVpxWDNMdV9SNHBjc2N3N3hnbHl3bDNrc0VuYmNIZDZZbTJvQ1RQemZEV3UxNVVCUTlJR1NnTlpuUUNTdFJPWnB1N005Nk5PeWNHbHc0SEZBQk96Q1JKRGNSWk9CSXBrRndxa1JaMUh5dUU1YlZVVW1vaGZVQQ?oc=5",
+"outlet":"네이버 프리미엄콘텐츠",
+"via":"google",
+"date":"2026-12-16T20:19+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"단체교섭"
+]
+}
+]
+},
+{
+"id":"6266065471",
+"title":"배달기사 \"차별 대우 모욕감\"…‘청담동 아파트’ 인권위로",
+"url":"https://news.google.com/rss/articles/CBMiVEFVX3lxTE0zS1gxT3g5WDQxSjNKTmlFb0lZZF9yeDRMdDZfaEgycl9VbWtTTk1ocHNQSjJFSS1TeUExYzZEdnNXQlJ5VHJscHQ2VmI5dWFuTGVoSA?oc=5",
+"outlet":"JTBC",
+"via":"google",
+"date":"2026-12-16T20:01+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":6,
+"kw":[
+"차별"
+]
+},
+{
+"ch":11,
+"kw":[
+"미국 노조"
+]
+}
+]
+},
+{
+"id":"856b15b33f",
+"title":"비전투 일자리 미끼로 최전선 끌고 갔다…AI '클로드' 악용한 러시아군 모집망 적발",
+"url":"https://news.google.com/rss/articles/CBMibkFVX3lxTE9MckRNRDl5ZVZyMGQ4UGhtWHBTclFsdWxmVDNrSXo0Rkh3QS1PLW5lQ3h5NVF3V3c2WGxkQ3B1d2x1aEZEbEpsaGVhMTAxMDhUU2tORzNPclp4dVQtd0tsVVFxaHFRaDRsbzdIV1h30gFyQVVfeXFMTVZxSmZnTmRqSEN2RnJ6cTRPQ3dVaHBvUDdNaGh5VUJCZVg0VlJ1YnJ5N1dxa3NGWEVIMWdETE1FdkFveXpXM2dxdzAtdjhoZUN4WGJPMi1MY2tRSW8waTRwTjhrUWFiZkZ4QTEtRjRPZXdB?oc=5",
+"outlet":"AI포스트",
+"via":"google",
+"date":"2026-12-16T19:56+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":1,
+"kw":[
+"AI 일자리"
+]
+}
+]
+},
+{
+"id":"da4b23f98d",
+"title":"[포토] 강영대 한은 노조위원장, 지방 이전 반대 1인 시위",
+"url":"https://news.google.com/rss/articles/CBMibEFVX3lxTE5uZmVGNy1mcXI1c294b2dBUDNLQzQ1RjQ1OE1HVGkydWxWZkRqNHJHYzNYeVJZcXNWN0VodnBUd2tRZkRjam0tdFdfb3k3N21jRGx0emJGUzN6MTFWc09rN3J4Y1RLV3BMQXFmaQ?oc=5",
+"outlet":"파이낸스투데이",
+"via":"google",
+"date":"2026-12-16T19:54+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":11,
+"kw":[
+"미국 노조"
+]
+}
+]
+},
+{
+"id":"444dd05ff4",
+"title":"초광역특구법 저지 희망버스, 1월 16일 국회로",
+"url":"https://www.laborplus.co.kr/news/articleView.html?idxno=42021",
+"outlet":"참여와혁신",
+"via":"rss",
+"date":"2026-12-16T19:41+09:00",
+"seen":"2026-12-17",
+"tags":[],
+"chk":1,
+"img":"https://cdn.laborplus.co.kr/news/photo/202612/42021_75656_2634.jpg"
+},
+{
+"id":"0a44d8fd7b",
+"title":"LH 노조, 조직 분리 추진에 대정부 총력투쟁 “일방적 개혁 중단하라”",
+"url":"https://news.google.com/rss/articles/CBMiWkFVX3lxTE12V0NCM0M3X29nOXlSQ25sQmJuZ3JqTXJtNmZtcTJzbmh6ZWtDcEhQWm1wYUx6eVRlMl9sMDM0RGV4ZTRJbGVTWWg1QUlDSlhDSGhuaElsUDVTUQ?oc=5",
+"outlet":"브릿지경제",
+"via":"google",
+"date":"2026-12-16T19:39+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"단체교섭"
+]
+}
+]
+},
+{
+"id":"e65661a697",
+"title":"2차 공공기관 지방이전 23일 윤곽…특목고·자사고 신설로 정주 여건 대폭 손질",
+"url":"https://news.google.com/rss/articles/CBMiWEFVX3lxTE5uODdaWWxySEdRUlF0am5mUERRX3dOQ1dWOGc3RkVKZlZuTWxicDJWb2JHWUxjclZEa1NnZ2k5RFQ0S3phb3JKSDZnb3hKbkQzSGptVE9xNDU?oc=5",
+"outlet":"세계일보",
+"via":"google",
+"date":"2026-12-16T19:36+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"공공기관"
+]
+},
+{
+"ch":10,
+"kw":[
+"공공기관 노조"
+]
+}
+]
+},
+{
+"id":"4f9eead615",
+"title":"“남의 일 아냐, 내년엔 내가 잘릴 수도”…직장인 10명 중 3명, ‘구조조정’ 불안",
+"url":"https://news.google.com/rss/articles/CBMiU0FVX3lxTFBsUEUzVnQyRjNuSlB5T0VZNnYxbzVyMDdIYnRwVTBxMlhlbDNGc2hDbkNPa01CRlNLclhIb1dUeUxXUjNUdGtVa2tHUXVZOFZrRzdR0gFTQVVfeXFMUGxQRTNWdDJGM25KUHlPRVk2djFvNXIwN0hidHBVMHEyWGVsM0ZzaENuQ09rTUJGU0tyWEhvV1R5TFdSM1R0a1Vra0dRdVk4VmtHN1E?oc=5",
+"outlet":"서울경제",
+"via":"google",
+"date":"2026-12-16T19:07+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":10,
+"kw":[
+"구조조정"
+]
+},
+{
+"ch":6,
+"kw":[
+"구조조정"
+]
+}
+]
+},
+{
+"id":"1027270e02",
+"title":"공공기관 2차 지방이전 계획 23일 발표…한은 이전 여부 ‘촉각’",
+"url":"https://news.google.com/rss/articles/CBMigAFBVV95cUxQRzRmX2g4TVBuMDZIX29xQ0FwZ1lJYmFJMWkwa01KaElialNCOGEwZTA4aU80a1BvTWhmNklSUXdzaTdIV29Zb3VwRmg0a1dWLXN1U2dsSnJ5UVhhbHk5RzZuUzFkX2ZmcWgzSHM1RkRmTFFxQVh4TktKc3RNSXhtag?oc=5",
+"outlet":"이데일리",
+"via":"google",
+"date":"2026-12-16T19:03+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"공공기관"
+]
+},
+{
+"ch":10,
+"kw":[
+"공공기관 노조"
+]
+}
+]
+},
+{
+"id":"2d4485e5ab",
+"title":"장형순 대전시의회 의원, 산재 예방 위한 산업안전보건센터 설치 추진",
+"url":"https://news.google.com/rss/articles/CBMiVEFVX3lxTE9YUmdzdTA2VG1Kcm1YbnozMnRTMTl5TVc1Wk9sRGVwX0dRcG1mWjlkR2dKLVhpYllSd1JNUWRYWHhlMm5rQllIWVhCMHlhekp6SElRbQ?oc=5",
+"outlet":"타임뉴스",
+"via":"google",
+"date":"2026-12-16T18:55+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":4,
+"kw":[
+"산업안전",
+"산재"
+]
+},
+{
+"ch":5,
+"kw":[
+"전보"
+]
+}
+]
+},
+{
+"id":"5cc7e7ed90",
+"title":"정부, 23일 공공기관 2차 지방이전 계획 발표",
+"url":"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Zd2pJTXNXek9xWmFyaFBsMTNZSUU3ejFjNXk3UWgwd2xkVzQyUlRldFhFQWZJeHNOMHBrS19CZnBOa3k1SkgzdGRwUU1ReVBKOUlPMWQxQWs5b03SAWBBVV95cUxPQTZvaWt2cHp2SHRfSEJXUW9oRHgzSEN4Q2F3MVBQYzVlZ3RSR1BvbmFscnFOV0RDN1RsU0t0LXRrX19CNkFCVTlWcWoxNm1KYlE4Qm0zZHNnZGdRbS0wdTA?oc=5",
+"outlet":"연합뉴스",
+"via":"google",
+"date":"2026-12-16T18:51+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"공공기관"
+]
+},
+{
+"ch":10,
+"kw":[
+"공공기관 노조"
+]
+}
+]
+},
+{
+"id":"7d0d218841",
+"title":"노사가 함께 일군 상생문화…국제성모병원, 노사상생문화 우수기업 선정",
+"url":"https://news.google.com/rss/articles/CBMia0FVX3lxTFBXM1pFc0JHRlk2UVpSUTdPTkxpMFdIYWVVc1BYNGZzWnNfVnlSWEZjUmZoV21LOFpSdFJnQm1IcW9UMjdXQ1BxWHZpalZMSEJMMUd1WU0xMGFpMkdFSUUyWmlSM2Y0SjVESlUw?oc=5",
+"outlet":"헬스경향",
+"via":"google",
+"date":"2026-12-16T18:49+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":8,
+"kw":[
+"노동조합 설립"
+]
+}
+]
+},
+{
+"id":"c243bbfc67",
+"title":"[포토] 한전KPS노조, 사장 ‘직무 정지’ 촉구",
+"url":"https://www.laborplus.co.kr/news/articleView.html?idxno=42025",
+"outlet":"참여와혁신",
+"via":"rss",
+"date":"2026-12-16T18:32+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":8,
+"kw":[
+"노동조합"
+]
+}
+],
+"chk":1,
+"img":"https://cdn.laborplus.co.kr/news/photo/202612/42025_75677_728.jpg"
+},
+{
 "id":"a89ed97d8c",
 "title":"언어 장벽 허물고 산재 막는다…안전보건공단, 외국인 안전리더 20명 포상",
 "url":"https://news.google.com/rss/articles/CBMickFVX3lxTE4zbW1RaDhaN0pDSUFfTWRsZm0yaUk1Q2hyMzZFSW1qcW1NR0FmOWs2YzFYR081TFJ2R3BLWVZ3c3pveWxsR1J3THNaSE1QX090X3Jzc3Q2dDFRTDNMbUI0TVdqbEdoOHFZd0lvME1QUThzQQ?oc=5",
@@ -101,6 +3702,23 @@
 "orig":"https://www.newsian.co.kr/news/articleView.html?idxno=103353",
 "chk":1,
 "img":"https://cdn.newsian.co.kr/news/photo/202612/103353_104332_2451.jpg"
+},
+{
+"id":"dea059d23a",
+"title":"한은 지방 이전설에 총재 직접 제동…신현송 “중앙은행 독립성·대외신인도 훼손”",
+"url":"https://news.google.com/rss/articles/CBMibEFVX3lxTE85a2h3S3d5VExFMHpQeXV1T0pkRlNCQ0hOdzJ3WTIxS0VDQzFKSVJGWTI1RGRnWTVpeW1EbjBvclhKTGpsU0xyaEp1Y3dGU0FqS3VhMkppbzZmeXNkd1EwX29sWWk3dElmRFdZcg?oc=5",
+"outlet":"뉴시안",
+"via":"google",
+"date":"2026-12-16T18:26+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":10,
+"kw":[
+"공공기관 노조"
+]
+}
+]
 },
 {
 "id":"3ced8e0a87",
@@ -187,6 +3805,29 @@
 "orig":"https://www.jejutwn.com/news/article.html?no=465621",
 "chk":1,
 "img":"https://www.jejutwn.com/data/photos/20261251/art_17974125000542.jpg"
+},
+{
+"id":"e28bbf8707",
+"title":"창원시공무원노조, 노인요양시설서 봉사·성품 기탁",
+"url":"https://news.google.com/rss/articles/CBMiWkFVX3lxTE9odG9ZU29wSnBBeFF5XzNyVVo2aHNGNHNRelNxUmhpaDN1SVdjRVdBMU9PeHd2SUY1Vlowd1FsZFhHaFV6S1NkR0dIOERNZXpmcHBXRUV0WUl4Zw?oc=5",
+"outlet":"경남신문",
+"via":"google",
+"date":"2026-12-16T18:12+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":10,
+"kw":[
+"공무원노조"
+]
+},
+{
+"ch":9,
+"kw":[
+"공무원노조"
+]
+}
+]
 },
 {
 "id":"af36ac355d",
@@ -288,6 +3929,23 @@
 "img":"https://cdnimage.dailian.co.kr/news/202612/news_1797408288829_1728143_m_1.jpg"
 },
 {
+"id":"5c53fe0334",
+"title":"또! 죽음을 생각하는 씁쓸한 연말, 구직노조에게 후원을...",
+"url":"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jTFhicVI2cHZLTWVNbW9iMVdkeGIydjdJc21rdDAzWTRBTVFMc25vTUpqVFVfMDl2X0VkV3ZrWjNZc2xUendtbS1rVWVsRzQ4UkdKSDVFRzFuY05fQlB4bTMycDZaZDg?oc=5",
+"outlet":"전국구직노조신문",
+"via":"google",
+"date":"2026-12-16T18:06+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":7,
+"kw":[
+"노동운동"
+]
+}
+]
+},
+{
 "id":"ba3841ea14",
 "title":"노동장관도 정년연장 부작용 인정 \"좋은 일자리서 세대 간 충돌 우려\"",
 "url":"https://news.google.com/rss/articles/CBMiWkFVX3lxTE01aDRkVzdpTkQyN21OeGI4eUVaMGNfa09jUzQzN09VbkFqWXVBWW9uTjVPM2RCa2NKVWROaW9Pb2ZlN25wb0ZGaHZQb2JsUi1adGNxa1F5S01qQQ?oc=5",
@@ -359,6 +4017,29 @@
 "img":"https://cdn.pressian.com/_resources/10/2026/12/16/2026121515000246376_x.jpg"
 },
 {
+"id":"bd40894529",
+"title":"논산시의회·노조 3곳, 갑질·부패 근절 협약…피해자 보호 약속",
+"url":"https://news.google.com/rss/articles/CBMiSEFVX3lxTE1weU9fdjQ5b2w0S3Y1MWtJa0UxMVE4NHpjcjFZN25kTzE0bkQxb1YwWFFMZlZ1ZnpQbkFlX3ZTbjQ0c1lmR3BhYg?oc=5",
+"outlet":"미디어이슈",
+"via":"google",
+"date":"2026-12-16T17:56+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":5,
+"kw":[
+"갑질"
+]
+},
+{
+"ch":2,
+"kw":[
+"비정규직"
+]
+}
+]
+},
+{
 "id":"b770050455",
 "title":"광주교육청사 공무원노조, 인사권 보장 조례 제정 촉구",
 "url":"https://news.google.com/rss/articles/CBMiYEFVX3lxTE1yYnJLVF9TV3YwR0pYZmdpdUNHTVQyaGt4TGJDdFhQR25zaUxuc1NrdjNBVTdrNmRDWk8xTFFwVktSLS11TTVkTmp5SGhzVVBpb0hnZHk0ZXZMYnV6ZGx5YQ?oc=5",
@@ -386,6 +4067,23 @@
 "img":"https://img1.newsis.com/2026/12/16/NISI20261216_0002321890_web.jpg"
 },
 {
+"id":"8109b92bc5",
+"title":"[단독]‘천룡인 아파트’ 논란에…국토부, 전국 지자체에 “배달노동자 인권 조항 신설하라”",
+"url":"https://news.google.com/rss/articles/CBMiVEFVX3lxTE1QWHFNUHlGbUFDVjZERmdTUWxpSzA1NlZMRHBIQmJuOU5Oc1ZiR2tkbEFLOHBQYmtna2tySTZJdXM5WF91dVJPaG9zN2NrSG1wcUt1Vw?oc=5",
+"outlet":"JTBC",
+"via":"google",
+"date":"2026-12-16T17:47+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":11,
+"kw":[
+"미국 노조"
+]
+}
+]
+},
+{
 "id":"d7442a1b28",
 "title":"금감원 노조, 직접 교섭 촉구 1인 시위…한은·예보도 연대",
 "url":"https://news.google.com/rss/articles/CBMigwJBVV95cUxOWXEwcWlRTzlYcU42b2J0N05UQ1UzdHZ2UUFsZWw5cjdmQjcyUl9DM0JVRkpSdGR4VkJoaVlIRjBtUVd5N09kVnQxRmJwVUtVMmkzNHNHZUF3MnJSa3FOak05LW1hbFlrRlRWS1FiSE5ZOW5tN25wV0FkOWdNc1I4alFkVFc0LURGYVVaM1FBbm1oSWJSak5CNWJuaWgzZ0NQZHBlUERvd2RVd2psWVJ3TGVyRW1Wb3VJaDhjTlRUU3U5QkZDM08xTGkwbWNfN1lFa2RfbDhPanJ5VEdZUDNlUlVOOWlEZmlwZHVVb1cxMWpSUWl1YlB2ZHpRXzFPd0xTQVFZ?oc=5",
@@ -410,6 +4108,23 @@
 "orig":"https://www.dailian.co.kr/news/view/1728263/%EA%B8%88%EA%B0%90%EC%9B%90-%EB%85%B8%EC%A1%B0-%EC%A7%81%EC%A0%91-%EA%B5%90%EC%84%AD-%EC%B4%89%EA%B5%AC-1%EC%9D%B8-%EC%8B%9C-2026",
 "chk":1,
 "img":"https://cdnimage.dailian.co.kr/news/202612/news_1797410713244_1728263_m_1.jpg"
+},
+{
+"id":"242de0a5b4",
+"title":"국토부 앞에 모인 LH 노조…\"조직 분리 중단해 달라\"",
+"url":"https://news.google.com/rss/articles/CBMiXkFVX3lxTFBjX0R3bU45a1FWQkhuOU5FZDlrMEptMVhrU0NmMlhFTGZ2dkE3WTg4N1dHZHA2azIza2ViYmgzVWZEUDRUR21mb1JtU0Z1RlNpcHJaV3NwZjFGeUZHY2c?oc=5",
+"outlet":"sidae.com",
+"via":"google",
+"date":"2026-12-16T17:45+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":11,
+"kw":[
+"미국 노조"
+]
+}
+]
 },
 {
 "id":"1d40f6e422",
@@ -485,7 +4200,7 @@
 },
 {
 "id":"8bc0c838bf",
-"title":"안양시, 제12기 공무원노조 임원진과 상견례…노사 소통 강화 - 보도자료 | 기사",
+"title":"안양시, 제12기 공무원노조 임원진과 상견례…노사 소통 강화",
 "url":"https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Fbkl6aUF2c2ZHUlN5MWp2QjBaeUxRdnctd3Nub0NleGo3VE5ySHJ1M2Z0R0dvRFFFY2h4QlNXVGNENmNIZXhJWWlxVVJjM3kwMkZxZUQxS1FncC1hbXRv?oc=5",
 "outlet":"더팩트",
 "via":"google",
@@ -495,13 +4210,15 @@
 {
 "ch":10,
 "kw":[
-"공무원노조"
+"공무원노조",
+"공무원 노조"
 ]
 },
 {
 "ch":9,
 "kw":[
-"공무원노조"
+"공무원노조",
+"공무원 노조"
 ]
 }
 ],
@@ -534,6 +4251,23 @@
 "orig":"https://www.nspna.com/news/?mode=view&newsid=840992",
 "chk":1,
 "img":"https://file.nspna.com/news/2026/12/16/20261216172425_840992_1.jpg"
+},
+{
+"id":"746b594969",
+"title":"\"음식배달만 제한\" 배달기사 노조, 인권위에 '청담 아파트' 진정",
+"url":"https://news.google.com/rss/articles/CBMia0FVX3lxTE1aOWIzRUtEcmRMUWtVbVk4VFVPRUZDVm1CT3RPNnE0MU1mYk1MUU1aaGFFTFZHYnBnaTM2WWdwV0FqX2pWVUc2MnFZNWpPaS1vS21Yekd4UFlMR2VhX0NQMElCMXRERzdyUVZN?oc=5",
+"outlet":"한국부동산뉴스",
+"via":"google",
+"date":"2026-12-16T17:28+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":7,
+"kw":[
+"노동운동"
+]
+}
+]
 },
 {
 "id":"aa7bce3961",
@@ -633,6 +4367,23 @@
 "img":"https://cdn.laborplus.co.kr/news/photo/202612/42024_75667_625.jpg"
 },
 {
+"id":"b28f67a85b",
+"title":"영주고용노동지청 관내 중대재해 절반으로 줄었다",
+"url":"https://news.google.com/rss/articles/CBMiaEFVX3lxTE10S0tvVnB4MVJieWJxQ0x6RjVoTTJDUmlaTWJEekZBVDBNaFZ3REhyM3cxbmJJTmZDaUxGQ01fNU9YbC12REdFQVlRc1VjSnpIX0tBMGQ5Qk9FdTFqT1hkWVp0eERYZGFt?oc=5",
+"outlet":"영주시민신문",
+"via":"google",
+"date":"2026-12-16T17:20+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":4,
+"kw":[
+"중대재해"
+]
+}
+]
+},
+{
 "id":"da4d442fc6",
 "title":"원주시청 공무원노조, 최혁진 의원실에 자료 요구 자제 요청",
 "url":"https://news.google.com/rss/articles/CBMicEFVX3lxTE9aWk9NN2FOZFpoLVRfSWt1ekcxMTcwUDluRkZSSldZbWNWRzNDNjhodzRTNnpJc3VobF84YTNTWXR3RUtra2ViZU83WF83MkFiRXZBNUUzRjZzWC1jWkpYOWZ4OXFQdGhzVGl0bHFuMXLSAXRBVV95cUxOdVlqVVZMampoSUFRRVg4bW1ydk9WS2tkWWNyTXI5clRqNTBjSUt0QWVxUmJGRDh0V185RGRqUzBfMFNXOTFVUGphdXFaNEQ4T2NTTTkwWVAwdnhsS0FuZF93V2tvdGpvS1FveXRIVE1fUVVNcg?oc=5",
@@ -657,6 +4408,58 @@
 "orig":"http://www.enewstoday.co.kr/news/articleView.html?idxno=2505239",
 "chk":1,
 "img":"https://cdn.enewstoday.co.kr/news/thumbnail/202612/2505239_1353605_176_v150.jpg"
+},
+{
+"id":"7da5bf1da7",
+"title":"공공기관 자회사 용역계약에 낙찰률…\"지침 안 지켜\"",
+"url":"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YUkhaNnRvZjhwMHpOSHlVdE1QQUcxZDlHQlJ2NGI3SjM1OTgxd1BobVF1ekVWbmtqTjFqaS01TFBMRHhSc0Zna2owY0tIaVFTa08yYWxnZDVJVG5RY044WWhWRHQ0N0E?oc=5",
+"outlet":"CEO저널",
+"via":"google",
+"date":"2026-12-16T17:17+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":2,
+"kw":[
+"용역"
+]
+},
+{
+"ch":9,
+"kw":[
+"공공기관"
+]
+},
+{
+"ch":10,
+"kw":[
+"공공기관 노조"
+]
+}
+]
+},
+{
+"id":"e9995f9666",
+"title":"원주시청 공무원노조 \"최혁진 의원실, 과도한 자료 요구는 중단해달라\"",
+"url":"https://news.google.com/rss/articles/CBMiVEFVX3lxTE51WlpCWmRBejdrNVR6V1d2ZThqVFB2Wi1vcnc2UGtDM2wyUEdYUmtla3NscW5YMl9PYW9KWVR4UW9tWTYzMnpsSHdwVGVvWTBfUDQ5SA?oc=5",
+"outlet":"세계일보",
+"via":"google",
+"date":"2026-12-16T17:14+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":10,
+"kw":[
+"공무원노조"
+]
+},
+{
+"ch":9,
+"kw":[
+"공무원노조"
+]
+}
+]
 },
 {
 "id":"4a93870541",
@@ -747,7 +4550,8 @@
 {
 "ch":11,
 "kw":[
-"미국 노조"
+"미국 노조",
+"현지 공장 파업"
 ]
 }
 ],
@@ -828,6 +4632,23 @@
 "chk":1
 },
 {
+"id":"ea80b7a26b",
+"title":"한은 세종 이전설에…신현송 총재 \"경제 엄중한 상황, 타당치 않아\"",
+"url":"https://news.google.com/rss/articles/CBMijgFBVV95cUxOeUpxdDBLelVkWnA5LVlUOXhOZFNiZ2V4NW9PWnNJS0d5S2o3bGY5ZHhyb3lKREVmVHRzMTBfUGJZQ1oxa3Z2Z0d3SE8xZ1oxWnpCV2dLTF82UjRhck0tWFBSY0FzZjgyMDQzSm15c1lWeDJfUDVGV2p4WXVGSDFaMEZERlN5WUNQZm45VlZR?oc=5",
+"outlet":"조선일보",
+"via":"google",
+"date":"2026-12-16T17:05+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":11,
+"kw":[
+"미국 노조"
+]
+}
+]
+},
+{
 "id":"55fda9de57",
 "title":"논산시의회, 3개 노동조합과 ‘갑질·부패 근절’ 업무협약 체결",
 "url":"https://news.google.com/rss/articles/CBMicEFVX3lxTFBoSnQ4V1BBdGw3SkdpYVFVTkVFTUJELTFMYVE2eWptTGs3a21HUTJqMFVSZUNYUWZzNVJQYmFxc0lmQVRQaXk5VE9JX1NQTUpnYmxMaFFCc2g0QmZqZWhONnhBY0lvUDREaGxyR3ZOSEE?oc=5",
@@ -858,6 +4679,23 @@
 "orig":"https://www.localtoday.co.kr/news/articleView.html?idxno=418800",
 "chk":1,
 "img":"https://cdn.localtoday.co.kr/news/photo/202612/418800_364799_220.jpg"
+},
+{
+"id":"d2deb5f7ee",
+"title":"정재훈 YTN 대표 직무대행, 노조에 부당노동행위 진정 당해",
+"url":"https://news.google.com/rss/articles/CBMiZkFVX3lxTFBGYTNqdWVmbldFT0RQSy1uN0VxaHd0bHhWMlBsa3dvNFIyNDB0Tm53UTU5RmNkLUdVRS14T05YOGhWUVFQRVE4Zm1FQW84eVJmTGR1aDRDRkgzV2MyN0ZhYms4ektaQdIBa0FVX3lxTFBxci0yUzFFUExpVzlhc0g2NHdmb2N1WHBzbTZHbUlDaVNJR2xUTlBPUXRWVkVfaFJHbWtISVp5VW55ekU4ODBscWx0LU9HVHdwNWgzWWFZOHVJcnM1UE1mSkY5NFlHeENMUFFF?oc=5",
+"outlet":"CEO저널",
+"via":"google",
+"date":"2026-12-16T17:03+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":8,
+"kw":[
+"부당노동행위"
+]
+}
+]
 },
 {
 "id":"a1497c0b60",
@@ -979,6 +4817,24 @@
 "img":"https://cdn.alphabiz.co.kr/news/photo/202612/203978_168248_4442.jpg"
 },
 {
+"id":"f78b4f7416",
+"title":"LH 노조 \"분리안 발표 땐 총파업 절차 착수\"…공공주택 공급 차질 우려",
+"url":"https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4RmhLRUNTZEQ0ZktZQ2lvdWZZQzBQNGNjbzBTUGRLckZFdEltMGhJSElLQWc2cWEtdmpCQUEyYmNPTUVHVjBncndTUm9HUXJySklYUVVNOWtrUnM?oc=5",
+"outlet":"뉴스1",
+"via":"google",
+"date":"2026-12-16T16:57+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"총파업",
+"파업"
+]
+}
+]
+},
+{
 "id":"2ef859be3e",
 "title":"[단독] 식품기업 S사 A 대표 ‘직장 내 괴롭힘’ 논란…“금연 안 하면 퇴사 압박”",
 "url":"https://news.google.com/rss/articles/CBMibEFVX3lxTFBfVGVCcWNPRWE0Rm5wZGw1N0V2cFZpMC1kQWg0anlSS29qWVVTNXdoRF8xRkktcmVNT1hWYXNoRjNMSXI3eUFySHV5VG1EMDdENFBLLVdTMDJubGVidlRaMTdLRVFZS2VKNGY4Uw?oc=5",
@@ -998,6 +4854,23 @@
 "orig":"https://monthly.chosun.com/news/articleView.html?idxno=72294",
 "chk":1,
 "img":"https://cdn.monthly.chosun.com/news/photo/202612/72294_205003_4310.png"
+},
+{
+"id":"6be73618a1",
+"title":"DL이앤씨 노조,...물리적 투쟁에 이해욱 회장 고소·고발까지 검토",
+"url":"https://news.google.com/rss/articles/CBMidEFVX3lxTE5FN2JRUGF6MGRTV0xUMGljMWlsTFhkbjZScU1ZNUNFWFM4NmpWejh3RzBtUHdHZXZuZnRjLVk5elVvZ0lzWHRGOExLQTd0elp1Ri1wcTA1aTZ5a2lhWWRWN0V5WkFZRk5UUXdQbkpnVExkc0RW?oc=5",
+"outlet":"파이낸셜포스트",
+"via":"google",
+"date":"2026-12-16T16:55+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":3,
+"kw":[
+"근로기준법"
+]
+}
+]
 },
 {
 "id":"1a6d4c46b1",
@@ -1072,6 +4945,29 @@
 "img":"https://cdn.news-home.co.kr/news/thumbnail/202612/82443_116988_5149_v150.jpg"
 },
 {
+"id":"326bb3e370",
+"title":"국회입법조사처, AI 확산에 따른 청년층 신규채용 모니터링 강화 제언",
+"url":"https://news.google.com/rss/articles/CBMibEFVX3lxTE84cTdpX0xaODJMbklqVFhqdUpfYVVjU3A0dGhyWnBJbjBkRHpScXI5SktwdEY3S0pGNHhKT0JCUDVQeEkzSExJblROdUFXUmV5dlhNS1hfWXdPdG9CbjdGMkZ4TmFtZ0M5MS1fYdIBcEFVX3lxTE1jZG5ORFN6ZDQzQ3UyZ2cycDFDZDhZTGJTYzB2NmtlWE5SZE1wbWtVS2NpZVNJRmtyRWpQOXdES0EyYXc3Vzk0S1VXVTYxanJHMUUwclM2ZzdwWHRTckJYMjR6RFV5SGgyWmVnQnhYNU4?oc=5",
+"outlet":"글로벌경제신문",
+"via":"google",
+"date":"2026-12-16T16:48+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":5,
+"kw":[
+"채용"
+]
+},
+{
+"ch":1,
+"kw":[
+"AI 일자리"
+]
+}
+]
+},
+{
 "id":"c62ac8f809",
 "title":"한은도 서울 떠나나…신현송 \"심장을 몸에서 분리하는 것\"(종합)",
 "url":"https://news.google.com/rss/articles/CBMigAFBVV95cUxNS1EwQTBIWldEc2xjTVRPc2lWZk5BcVNncWdrNHl5cDhEQ29EV0hWYUtXRWowOGx4dTEwVV9KQ0llRmxsMzIzYkd1MDh4ZHhlbmpFaWQ1dkNWNUdIOXlxcGxBYVFBWlFxSHo1czctZ24xYW5wUlNVNUhvR2hKWC10VQ?oc=5",
@@ -1080,6 +4976,29 @@
 "date":"2026-12-16T16:47+09:00",
 "seen":"2026-12-16",
 "tags":[
+{
+"ch":10,
+"kw":[
+"공공기관 노조"
+]
+}
+]
+},
+{
+"id":"eeb49dfc91",
+"title":"‘지방 이전설’에 한은 노조, 파업 카드까지 꺼냈다…국책은행들도 동요",
+"url":"https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxdE9McER6ME45cmVXMnM4X3pJMVJKZTFvYUpoTXJuQnRyVUdpWUNlZjRZSEtwMHBUd1dzXzJScWRuZGs4VFhiSUpOT0ZVT0traVY0cG1vNWpPd3NQUUdQag?oc=5",
+"outlet":"헤럴드경제 미주판",
+"via":"google",
+"date":"2026-12-16T16:45+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"파업"
+]
+},
 {
 "ch":10,
 "kw":[
@@ -1198,6 +5117,29 @@
 "ch":3,
 "kw":[
 "근로기준법"
+]
+}
+]
+},
+{
+"id":"6c525fc09d",
+"title":"“사용자 책무 다하라”…금감원 노조, 금융위에 직접교섭 촉구",
+"url":"https://news.google.com/rss/articles/CBMiY0FVX3lxTE9LRnp3Z3dCTlhOQmJRTzJ1LW9LS1AxbURMMnNyclJxQXpjVGRQVWh1SkJEdXQ4Q1p3UFNKVjdnelZTTjBQeTdjYmlGQjZRVWZRS09pME5YRmxxTmFCNG9qWlRITQ?oc=5",
+"outlet":"쿠키뉴스",
+"via":"google",
+"date":"2026-12-16T16:33+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"교섭"
+]
+},
+{
+"ch":10,
+"kw":[
+"감원"
 ]
 }
 ]
@@ -1360,6 +5302,23 @@
 ]
 },
 {
+"id":"3f450b2ba0",
+"title":"알바몬, 최예나·스윙스와 겨울 캠페인 2편 공개…AI 맞춤형 일자리 매칭 강조",
+"url":"https://news.google.com/rss/articles/CBMibkFVX3lxTE1kd1FEMC1NTzBlMkxVNUxnT1ZCUDlIcWwzSHdqbEpGQ2lVM1g0eVJsbE1ZbDIxVUp5Y19GQnRmbzMtaDQ5bmljbUdPb0FnNUdoa29FWV9GNW54eG53T2tJUVhiRV91c1NDUHF5WDFB0gFyQVVfeXFMTXZXOVAzb3BnMXMzZjZ1cFJDTWd3U2pmSlg4akNpYkRicEJUdGktVXowX1hLM0J0QUNjODNPV3QzWDJ2Y1JaaGJNRlJLOGlvbHdlVkVOVGFUWUgwbGlVWlB4OFFpak51MHl0dTM2dVpaeFln?oc=5",
+"outlet":"잡포스트",
+"via":"google",
+"date":"2026-12-16T16:20+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":1,
+"kw":[
+"AI 일자리"
+]
+}
+]
+},
+{
 "id":"8470ddc33d",
 "title":"인천 부평구, 정리해고 통보 환경미화원 고용보장 '팔짱'··· 23일 재논의",
 "url":"https://news.google.com/rss/articles/CBMicEFVX3lxTFBuQmR3elkzblBwbGpEWWRTMlRlajZmRVk3XzJlVjFlbU4xdjJwZndDTmw4N25rNzlxRjJrQjkxaDNYc2dxSkhkX3NRbUhCVDdGXzVzajZRV0QzZUJGQk52Q3dCaGxoWHhZVkJqbVRwOWQ?oc=5",
@@ -1437,6 +5396,23 @@
 "ch":10,
 "kw":[
 "공공기관 노조"
+]
+}
+]
+},
+{
+"id":"2e7bbca3ca",
+"title":"선원 최저임금 3.7% 올랐다... 월 279만원 진짜 수혜자는 따로?",
+"url":"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YcTdjcVd3ZlViTVV1RmVtZWJfR3d0amwwb3Y1WjBtWWw0SXg0VVl1SWtDVjRISVNZU3lMWXZieWxRNlptSGI5bzVJUzM3am5NdHduYnhZODVqcW9mc3RnRXRrZVFEenfSAWpBVV95cUxPNnlsN3ZVVjV4Z3JaWkxqMEtGc2g2cWQzWElNQ1VzcnhJQW51VXByczdyY2N0SWZMWmVRbWVNTUFEdGVEUWRJSmZMaXVVX25VMk5kZF9JUGI0Um94bzZzLW9DVzZaMi1BME1R?oc=5",
+"outlet":"센트럴경제",
+"via":"google",
+"date":"2026-12-16T16:12+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":3,
+"kw":[
+"최저임금"
 ]
 }
 ]
@@ -1598,29 +5574,6 @@
 "ch":10,
 "kw":[
 "공공기관 노조"
-]
-}
-]
-},
-{
-"id":"b5eeb68d90",
-"title":"안양시, 제12기 공무원 노조 임원진과 상견례…노사 소통 강화",
-"url":"https://news.google.com/rss/articles/CBMiSkFVX3lxTE1tb180MWhnYjRfeS1aTnhWUUNzcUpXODhFdEcyOFo2QUlvbUVmMEtVR014RjVVR0cxdTVSVDc5T2Y3NVVRcWNkeWRn?oc=5",
-"outlet":"미디어투데이",
-"via":"google",
-"date":"2026-12-16T16:02+09:00",
-"seen":"2026-12-16",
-"tags":[
-{
-"ch":10,
-"kw":[
-"공무원 노조"
-]
-},
-{
-"ch":9,
-"kw":[
-"공무원 노조"
 ]
 }
 ]
@@ -2062,6 +6015,29 @@
 ]
 },
 {
+"id":"b73f32872a",
+"title":"\"넌 해고\" 날 자른 게 사람이 아니라니...EU '일자리법' 추진하는 이유",
+"url":"https://news.google.com/rss/articles/CBMiaEFVX3lxTE9CZmJJRDBvc1R0MkotcDZ6NjZJa3NHb1dvTEM5cy1FTUI2NjRiV010TFUtUENscVZFZzlVbWE1NGh5U0xYbXBuXzctWHRhLWhnREVSdHZPcmNpQXBlWTV6Tmh3WFIxS0Ux0gFuQVVfeXFMUEJ0Rkh4b3h1cVNsWHdXQ01oV2FiV09EXzNDRkRUeU15cmd3eFNTUXJWSXFMRTBKai1RSlZZQS1Xc29QV1JtQUJBdFNvOTh1WENBcWhLbXphWkJGbHBHdHpGcklBNTh5MjdvZkVsYnc?oc=5",
+"outlet":"머니투데이",
+"via":"google",
+"date":"2026-12-16T15:27+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":6,
+"kw":[
+"해고"
+]
+},
+{
+"ch":1,
+"kw":[
+"AI 일자리"
+]
+}
+]
+},
+{
 "id":"80ed025c1a",
 "title":"경기청, 안전한 일터 만들기 위해 달려온 1년… \"안전문화 확산·현장중심 협력체계 구축“",
 "url":"https://news.google.com/rss/articles/CBMia0FVX3lxTE5LX1ZYdFhldTJrYnV6TVpXWnN1MlBIN2lzaXVRemRpXzhSYmhxWFEzakJVSzBxRHVfTmdyS21rcXhBeWh5SVZadHl6MUpGdHVLQmdHWWtSTmdMVWJhWTZSZXJIWnRwUmZOU3Y0?oc=5",
@@ -2381,6 +6357,52 @@
 ]
 },
 {
+"id":"85993e84f7",
+"title":"[긴급 진단/노동시장 대전환 ‘정년연장’ 해법은]① 누구의 일자리를 지킬 것인가… 중재안에도 팽팽한 셈법",
+"url":"https://news.google.com/rss/articles/CBMiYEFVX3lxTE4zUVQ4RXpvUUFvejhwb1pVRFpneW10SlBTZzBWbjhTeTZDclNMV09GN2VzVVNOSVdrRDFwY2ZyazNuQ29ldHNTN1R5cGV4Z01iSWgtQlRMbXNCMjByemdDOA?oc=5",
+"outlet":"메트로신문",
+"via":"google",
+"date":"2026-12-16T15:07+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":6,
+"kw":[
+"정년"
+]
+},
+{
+"ch":1,
+"kw":[
+"노동시장"
+]
+}
+]
+},
+{
+"id":"f44dc3e1ea",
+"title":"[현장] 뿔난 금감원 노조 \"'사용자 금융위', 책무 다하라\"",
+"url":"https://news.google.com/rss/articles/CBMidEFVX3lxTE9zcmhsdEVCSXFSLTNSMkRvZXhfcGpxdk4tRXBfdHBoRE9NUWkwYk5wYXh1UEg2Zmp3S21Sdmt4NlpTY3Z0cGdDb3VoMHJuNVUzQ3ZjaFZVZ3h4NWtYeUNWZ2pHVTZWZjBIUjgyMzhOWkJLYjVK?oc=5",
+"outlet":"파이낸셜포스트",
+"via":"google",
+"date":"2026-12-16T15:07+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":10,
+"kw":[
+"감원"
+]
+},
+{
+"ch":9,
+"kw":[
+"단체교섭"
+]
+}
+]
+},
+{
 "id":"1a9e013add",
 "title":"충남 공주시, ‘제2차 직장 내 폭력예방 캠페인’ 실시",
 "url":"https://news.google.com/rss/articles/CBMiakFVX3lxTFBsUHYtNHQ5TlVDbjVXWDhwN0tGekNoOHAwNDZxRkNDVGluVlF4Rm5aLVI0MHY2MGNnVGNwdzhwbDd0a2xOMTMzakRMQm5DMjdHSF93MFNyS1F5dzhIajdKbVN5VzI4dFBQM2c?oc=5",
@@ -2664,6 +6686,23 @@
 ]
 },
 {
+"id":"5d77852343",
+"title":"[종합] 과거엔 \"인사 폭주·당랑거철\" 일갈하더니…李 대통령, 한준호 임명 강행에 여권·노조도 반발 확산",
+"url":"https://news.google.com/rss/articles/CBMiVkFVX3lxTE4tRWtNb09FMkRSN3UxU2lfWVhlR2diWC1LbEtsYkxxc2lpdnpyZWJXS2VPbnd1cHNiN3ZQTzBoVG1saDhaZVpjNFlLMjl6aGZGekpnUWN3?oc=5",
+"outlet":"위키트리",
+"via":"google",
+"date":"2026-12-16T14:47+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":11,
+"kw":[
+"미국 노조"
+]
+}
+]
+},
+{
 "id":"d8f1b039bd",
 "title":"한은 노조, '세종 이전설'에 반발…민주적 절차 무시",
 "url":"https://news.google.com/rss/articles/CBMiU0FVX3lxTE4zdUlaajJFR0lseWU1YkRKVVE4akNrd2JMeXFjVno0Yl9BeFVFRUxBQ25ONXduSC10THVvdDN0bFExd1ZYVnRrV2wtaHc4QjdxcTE00gFYQVVfeXFMUFJORU92d2pUMXNkcVV0M3pFZWEyMUZuUjZEcHZPZlBCWjRLNmJ5RWpkYm51SlhJZjV1d1lKd2E0djhBRklaWWFfeXl6eC1NZUNsNV9WNGVIVA?oc=5",
@@ -2766,6 +6805,29 @@
 ]
 },
 {
+"id":"11585b3e72",
+"title":"'갑질 논란' DL이앤씨…노조, 오늘까지 '이해욱 사과' 시한",
+"url":"https://news.google.com/rss/articles/CBMiU0FVX3lxTFB3TWo2dWdOdVEzWGdlU3pmYmNsdW51MHltVzBweTcya0ZlQmpwV2NVZVUzb2ZtUnNZamNlOWtDQ0JfOS0xMzU3aTA5V0Y4dDFxRlVR0gFYQVVfeXFMUEg2SEN0N2ZiOHJJYjMtdGZQSTZPWDA4eC1TenN3c2NDanJGSkVUdWlZMmp6SWNNaFcweGJDNGpHNEJRdGh1OWRTVFUyaW10SWZJWjdhM2hWdg?oc=5",
+"outlet":"SBS Biz",
+"via":"google",
+"date":"2026-12-16T14:33+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":5,
+"kw":[
+"갑질"
+]
+},
+{
+"ch":11,
+"kw":[
+"미국 노조"
+]
+}
+]
+},
+{
 "id":"b0a73060f6",
 "title":"한은 노조, 본부 지방 이전 반대…“총력 저지”",
 "url":"https://news.google.com/rss/articles/CBMiS0FVX3lxTE5NQWNTNnZ2WFRTbFdOX2ZJSmlEdWlha3dEQ2luVVZza0pWeVZjampwYzBCU1N2VEN1RXhtMkMyZHc0YVZIb1JhdjlNWQ?oc=5",
@@ -2853,6 +6915,29 @@
 "ch":12,
 "kw":[
 "성과급 노조"
+]
+}
+]
+},
+{
+"id":"b389216f79",
+"title":"\"우체부는 되는데 배달원은 막아 차별\"…‘천룡인 아파트’ 인권위에 5년 만에 재진정",
+"url":"https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXZU56NEZXa0wzdWhRV2RNVWtMRnV0cnJxQ0o0MlF3N2htUFREa0hSU1ZjMVBCdlRmSklSQWY1V3kxLW1xbHBzMlJZc0x3dHdfMWdFbA?oc=5",
+"outlet":"JTBC",
+"via":"google",
+"date":"2026-12-16T14:26+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":6,
+"kw":[
+"차별"
+]
+},
+{
+"ch":11,
+"kw":[
+"미국 노조"
 ]
 }
 ]
@@ -3076,6 +7161,29 @@
 "ch":10,
 "kw":[
 "공공기관 노조"
+]
+}
+]
+},
+{
+"id":"68204046a6",
+"title":"제주 고용률은 높은데…고용안전망 ‘전국 최하위’",
+"url":"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4dkxNMEVtMnFYbi15YlVJbjUtR1czZUJhcEN2TUdUX2pISG1ZeF9SNzhMVXJDN0lGMkRoQVFLTlVFbEpsbWdyd201OXdxV05VRlVhbm9hVExiVWNXdHR5bEJMUmRaWFE?oc=5",
+"outlet":"제민일보",
+"via":"google",
+"date":"2026-12-16T14:15+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":1,
+"kw":[
+"고용률"
+]
+},
+{
+"ch":4,
+"kw":[
+"고용보험"
 ]
 }
 ]
@@ -3471,29 +7579,6 @@
 ]
 },
 {
-"id":"609f6e7927",
-"title":"경기도의회 황수영 의원, 경기도청 공무원노조 선정 ‘2026 베스트 도의원’ 영예",
-"url":"https://news.google.com/rss/articles/CBMibkFVX3lxTFBBRmNoNkJiU1p6dW0tNWhReUgxT2hxTDBrTHR2bDlCeXdKTC11aFJaRjd3T1ZHRXNaTVBEeUNBTGJGNk1VX28weE5acUF4UF9SS3MwQkl0SzBGaHItdkw4ckV2V2Z2cjk5NGZYVmdR0gFyQVVfeXFMT3BMTE5iTVZ2VlBMY2dTS3Y5OEJEc1VROWgzbU51bVFrQ05oNDV0YmhMaERWZFcwaFg5emgyUkxBZUFqekxMWWkxTlRYSTFHb1JJVVlOR2ZtY19pYlduMEVaaEp6OVhmY211eVJBQWQybGt3?oc=5",
-"outlet":"경인종합일보",
-"via":"google",
-"date":"2026-12-16T13:28+09:00",
-"seen":"2026-12-16",
-"tags":[
-{
-"ch":10,
-"kw":[
-"공무원노조"
-]
-},
-{
-"ch":9,
-"kw":[
-"공무원노조"
-]
-}
-]
-},
-{
 "id":"e5761232a0",
 "title":"소방통합공무원노조, 구본환 대전시의회 의원에 감사패 전달",
 "url":"https://news.google.com/rss/articles/CBMia0FVX3lxTFA5eHBEOHl3Y2dLcy1QN2JMNzJ0UnJUYTdGc1VUVE5ZRF9KYV83Qm13ZHJZX3FaUW9mYlUzcHlpMFhyNG5DQVpBRjdzZmg0Yko3TkdqdHM4S05TSllBZ1oweHJrZUZCZTRSOTFv0gFuQVVfeXFMTjJVSXRhWTVjVTh0UHdMSml5MFJsM2dJMGhOczd1anNlTTlxXzJSODFxcFU5dHhTVGExRHp1bXRUVXA2TnZjNmtZUG83WExsdTNrQkNLU2FoeEI2RllWVFVVVS15RGRBTHVxX3JIM0E?oc=5",
@@ -3608,6 +7693,46 @@
 ]
 },
 {
+"id":"67344e3ddb",
+"title":"[단독] 최저임금도 못 받는 서울대 대학원생…“돈 걱정에 집중 못해”",
+"url":"https://news.google.com/rss/articles/CBMiVkFVX3lxTFAzMG5aQUluRmxQT25zZWVYcVBsS01WUjlfSWh2TG4wektESTl2TWE1aVF2SExnRzhvRWViai0yZDJfVXRWV1k4eFNSQ2xzSEZnR1d3TUNn?oc=5",
+"outlet":"중앙일보",
+"via":"google",
+"date":"2026-12-16T13:15+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":3,
+"kw":[
+"최저임금"
+]
+}
+]
+},
+{
+"id":"8d88b268f6",
+"title":"[한 컷으로 보는 AI만평]취업해야 경력을 쌓는데… 청년 고용한파 51개월째",
+"url":"https://news.google.com/rss/articles/CBMiZEFVX3lxTE9UMXRjRTNsdy1kQ2N1aUd5dzNVUXBpckNEOEdoQ256WFhQaXprM2JQcFRhb1IwQzBrM1JWdVZCQ2tFRUNpSkl1OGNCUlphQl95dnNFZjlhemJya2lCcGgybnlOS1k?oc=5",
+"outlet":"중도일보",
+"via":"google",
+"date":"2026-12-16T13:13+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":1,
+"kw":[
+"청년 고용"
+]
+},
+{
+"ch":4,
+"kw":[
+"고용보험"
+]
+}
+]
+},
+{
 "id":"39be3cba6f",
 "title":"충남교육청-전교조 충남지부, 특별휴가·현장체험학습·공가 보결수업 허용 합의",
 "url":"https://news.google.com/rss/articles/CBMiakFVX3lxTE9PaGhqSEtpQ19QUXJxMm9UaWl3UGhacU40MGV4c2NtTWhHaXFqbWNiX1hzOFdqalZkTEgxS1B3WHFuNG1WR2tJQTRiTzBBQmRYVFlnTm1DRS1pVVlVRHRKUDVEbUpzNGJJaGc?oc=5",
@@ -3665,6 +7790,23 @@
 ]
 },
 {
+"id":"e5c367d72b",
+"title":"20대 일자리 3년째 감소…\"첫 취업 경로 복원해야\"",
+"url":"https://news.google.com/rss/articles/CBMiU0FVX3lxTE1mVHJ3LVBYbzdqc25US1ZPOG1iZEVhQ3IyUXBVcE5hV05aZm1tM09SZVZQZ0ZIU3hfZFVhVFZ2MC1oRWhnMU1lNzRra2VtYTVDcXVZ?oc=5",
+"outlet":"경제타임스",
+"via":"google",
+"date":"2026-12-16T13:01+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":1,
+"kw":[
+"AI 일자리"
+]
+}
+]
+},
+{
 "id":"4598b80948",
 "title":"전남광주 대학생 아르바이트 ‘도농 격차’···농어촌 최저임금 미달 도시의 3배",
 "url":"https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JOUZ4bFFiYmdQWlpDX283Ukk1SG0xSFJLYXA0ZHkzU1NkRVVXb042cVRZaWRsV25BSFV3T2hFS01JVlRkbTdnTDR5NHo2V1Z6VHZ3NlBfdW1Vd9IBX0FVX3lxTE01N3lIS2FhSktUSGJHWVotZGNaaEFoQ3FsZERSaVQyOEdldXdOLUZZZFpXZHVWTDVVOElnZ29EQTdxYjhjX19uZUlQMjhWc3NRTlRmTVE2dEZnV0F6UGNn?oc=5",
@@ -3682,6 +7824,24 @@
 ]
 },
 {
+"id":"db5b3dcd3d",
+"title":"[단독]LS증권, 해외채권 전문인력 ‘토사구팽’?…홍원식호(號) 부당해고 의혹",
+"url":"https://news.google.com/rss/articles/CBMia0FVX3lxTFBGYkNsWW1pb2E2RlZtN1dCLUlEZDFfUnJHZWpITHRBY3NnSDZNSVVCUFRTeExyN1ZhQmgtNHp3dzRhWlFKWmI2anhwX053M1lSSVVsTDh3UTV0Uy1qcnNhaUlNSWJCUmszWURv0gFvQVVfeXFMT3Z3djFidWhxWEpJM25TeEhXU19hb0NrVHFvNWxIOHBsdUxGZWt4T19WWkFOQVRjcWQ5cENvNzR6VEhia3loVVJmRUM1QXBkeTBuQ3FQRFp3OFctTlRhMnpoME9DVm5HdjVySjllaWZV?oc=5",
+"outlet":"더퍼블릭",
+"via":"google",
+"date":"2026-12-16T12:52+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":6,
+"kw":[
+"부당해고",
+"해고"
+]
+}
+]
+},
+{
 "id":"1bbd394326",
 "title":"[추적 1보] \"고지 의무 없다\"는 지사장에 \"소상공인 죽이는 막말\"… 대통령실까지 이어지는 추적 시작",
 "url":"https://news.google.com/rss/articles/CBMic0FVX3lxTE0xazRQTkNlZUJ3eWZhbDNGZVVrQ3FIUXpvZk9JeDgzUnJ6eDM1S0J1NkpTbDNmYW1PTlYtX184bFhKRGVzMTlOcERXN292czI0T1lUNWFGb2duVXZXNHhsS0xlNGE5RHFTbjhNRjBBbS1NUzA?oc=5",
@@ -3689,6 +7849,23 @@
 "via":"google",
 "date":"2026-12-16T12:48+09:00",
 "seen":"2026-12-16",
+"tags":[
+{
+"ch":4,
+"kw":[
+"고용보험"
+]
+}
+]
+},
+{
+"id":"eefecdae00",
+"title":"[추적 1보] \"고지 의무 없다\"는 지사장에 \"소상공인 죽이는 막말\"",
+"url":"https://news.google.com/rss/articles/CBMic0FVX3lxTE0xazRQTkNlZUJ3eWZhbDNGZVVrQ3FIUXpvZk9JeDgzUnJ6eDM1S0J1NkpTbDNmYW1PTlYtX184bFhKRGVzMTlOcERXN292czI0T1lUNWFGb2duVXZXNHhsS0xlNGE5RHFTbjhNRjBBbS1NUzA?oc=5",
+"outlet":"한국언론연합",
+"via":"google",
+"date":"2026-12-16T12:48+09:00",
+"seen":"2026-12-17",
 "tags":[
 {
 "ch":4,
@@ -3769,6 +7946,23 @@
 "ch":7,
 "kw":[
 "노동운동"
+]
+}
+]
+},
+{
+"id":"66335ac86e",
+"title":"정년연장 대상자 11만명 추산… 김영훈 “청년고용 우려 주장, 맞는말”",
+"url":"https://news.google.com/rss/articles/CBMiUEFVX3lxTE9sQ0E1Y21kcVBsZl8tWlNTN2NTeHhyeFZyX0luMHpwc2N6cEtfcHF2WkI4eXBuNXlmdE5NRDhoOUNQRjRBRnBYSjI1UDZNNjFj?oc=5",
+"outlet":"문화일보",
+"via":"google",
+"date":"2026-12-16T12:02+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":6,
+"kw":[
+"정년"
 ]
 }
 ]
@@ -3940,6 +8134,23 @@
 "ch":12,
 "kw":[
 "근로자대표"
+]
+}
+]
+},
+{
+"id":"e893c43ac8",
+"title":"AI에게 일자리를 빼앗길까?",
+"url":"https://news.google.com/rss/articles/CBMiUkFVX3lxTE45Qm5JOUl0Z0ZhZWp2WURZeDR0a0N2cXM4VU8xNXoxa0V5WGVaN0gxbFZwYkh6dzg1OWZhZkhkamZlak1FVzVyblZHOFZ0YVN5d1E?oc=5",
+"outlet":"브런치",
+"via":"google",
+"date":"2026-12-16T11:12+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":1,
+"kw":[
+"AI 일자리"
 ]
 }
 ]
@@ -4386,6 +8597,23 @@
 "ch":3,
 "kw":[
 "최저임금"
+]
+}
+]
+},
+{
+"id":"a83049a117",
+"title":"실업급여 받으려면 '피보험 단위기간 180일'부터… 수급 중 재취업 준비는 어떻게",
+"url":"https://news.google.com/rss/articles/CBMiU0FVX3lxTE14bFVfQ1F1dzd3d0tLa3U0Mzg1UmtkQlg4ZVlOQkRqTGsxcHQyQ1RrcVZrdmduT29YWlRQVWtHM3ltVE9lR0JwMGt3NnBZeDBEY1RF?oc=5",
+"outlet":"유스연합",
+"via":"google",
+"date":"2026-12-16T10:32+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":4,
+"kw":[
+"실업급여"
 ]
 }
 ]
@@ -5213,6 +9441,40 @@
 ]
 },
 {
+"id":"161607582b",
+"title":"대전소방, 붕괴사고 대비 도시탐색 구조훈련",
+"url":"https://news.google.com/rss/articles/CBMiUEFVX3lxTFBVdnZNQXM1bUtscERVbDBUbFZySGxnOVJvUXlmYmlKV0RnSkdNTzFoZ19xU25LbmhjbkRhOTJrc21kVlc0d1lDdDc5MHdieThz?oc=5",
+"outlet":"경남포스트",
+"via":"google",
+"date":"2026-12-16T08:52+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"노란봉투법"
+]
+}
+]
+},
+{
+"id":"debcf13eba",
+"title":"대전시, 2026 원자력산업 상생협력 교류회",
+"url":"https://news.google.com/rss/articles/CBMiUEFVX3lxTE9rSWMtRXJxUklpY3dkNDR6bnRBVFRIcEZOYUtnS3pWTVA0aUlpMS1aWXFPcnZKSUR3X2pHMnRqZmNEYXN6VkxGR0YwRG5mSDlH?oc=5",
+"outlet":"경남포스트",
+"via":"google",
+"date":"2026-12-16T08:47+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"노란봉투법"
+]
+}
+]
+},
+{
 "id":"e634965f74",
 "title":"현장체험학습도 ‘보결 수업’ 가능해진다",
 "url":"https://news.google.com/rss/articles/CBMidEFVX3lxTE5nNUlRRzNUVHdWQ1E1TjRoM2YzMFBiQ3h3MElIcDN1UXdUb04wV2wxeGpwMXR3eDVhQWFwX2NqS0djRlkzdVgyWDhrZzVVT0JsMFVfbkFFNDFCQVhFNzFHbnVHaTQxc0ZQVDIxemtXTlJicW1Y?oc=5",
@@ -5271,6 +9533,23 @@
 "ch":4,
 "kw":[
 "국민연금"
+]
+}
+]
+},
+{
+"id":"46506b2008",
+"title":"[만평] 가톨릭의 '환대'는 어디에",
+"url":"https://news.google.com/rss/articles/CBMiTEFVX3lxTFBBTzczTFpmcHRWV0tuaGpuVUlGNWhLaktKRDh6TUR6d1dMRThJdnM0dDhoa2JLNml3SFBTU09meURLLS1DZm4yVXB6dm8?oc=5",
+"outlet":"대구MBC",
+"via":"google",
+"date":"2026-12-16T08:40+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"파업 노조"
 ]
 }
 ]
@@ -6081,6 +10360,23 @@
 ]
 },
 {
+"id":"e2e67f21db",
+"title":"65세 정년연장 국민 59.5% 찬성…20대 절반 이상 “일자리 줄어들 것” [쿠키뉴스 여론조사]",
+"url":"https://news.google.com/rss/articles/CBMiY0FVX3lxTE9xQWhOd0syQzM5V09venZGSkdyb2dBNXp2YWJyb1p1ZFlvNzhiSU1Uck9BR0J0NTZ6d0U1Yjg1ZmZBNjhTeTFzTWFPTmV4MllfaUVfNV9CR2Z6ZWx1YjliczgtOA?oc=5",
+"outlet":"쿠키뉴스",
+"via":"google",
+"date":"2026-12-16T06:00+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":6,
+"kw":[
+"정년"
+]
+}
+]
+},
+{
 "id":"297b6ec15f",
 "title":"AI 시대, 대학은 청년의 첫 일자리를 어떻게 열 것인가[발언대]",
 "url":"https://news.google.com/rss/articles/CBMiZkFVX3lxTE5yRl9lMjZoQ3dxamlnNkhxMXZPbVpoaGZ6S1UxWEVWdTRudTVPNkhhRWI1SzBES3M1dF81TWZIakxoa0gyOU1zNVBQXzZoeHNHdUlSazdHTTRmM1NwOW1iRFhPbzUtZw?oc=5",
@@ -6554,6 +10850,29 @@
 "img":"https://cdn.gukjenews.com/news/photo/202612/3783129_3970371_205.jpg"
 },
 {
+"id":"69a9a3789e",
+"title":"황수영 경기도의원, 경기도청 공무원노조 선정 ‘2026 베스트 도의원’ 영예",
+"url":"https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZX0dBc19JRENKeURhRmpwLWJrTGJxM0NuRDV2dE1oREFtNk85NkhhUW5Edm1IakMzQ25FcWRMd3JqSjJVWklhck54WGVQMDRpbDRjZ1dYakVkWkxzdGJDMzRlRkxNc19PZ3c?oc=5",
+"outlet":"뉴스피크",
+"via":"google",
+"date":"2026-12-15T21:16+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":10,
+"kw":[
+"공무원노조"
+]
+},
+{
+"ch":9,
+"kw":[
+"공무원노조"
+]
+}
+]
+},
+{
 "id":"091425ecb4",
 "title":"[AI·고령화·미래 일자리] 정년 65세 시대, 생성형 AI는 실버세대를 경제성장의 주역으로 만들 수 있는가",
 "url":"https://news.google.com/rss/articles/CBMicEFVX3lxTE1JVzBWcV84dmZ0ZWpxcHh2bVNUaktwd3NfSDNhWHJ1RkNFcDN3NmJHbVpmX28yY3pVblp6MjFfMV9TOU5FM1lyTmxyUGlhWnBTZ3pzcmxSZ1VRa05WZ1Nwand6ZUpOWEx3Y0w5SmhSZU0?oc=5",
@@ -6766,6 +11085,23 @@
 "img":"https://cdn.newsq.kr/news/thumbnail/202612/217616_222204_3845_v150.jpg"
 },
 {
+"id":"91375853d4",
+"title":"[네트워크 현장] 전남도청 노조, 업무·인력 배분 등 진단 촉구 외",
+"url":"https://news.google.com/rss/articles/CBMiZkFVX3lxTE9GalJvU21DLWhRQnQ2WjR0UUhjNUhSZXBrdnRCUVVwMUZDZUlCY285YlQ3NXVvSWRhVXVTbnBIVlMzeDhubFQxamtJRUNFRm1lcHJ0dy13LWxOS19rUXVvbEpXY0RRdw?oc=5",
+"outlet":"KBS 뉴스",
+"via":"google",
+"date":"2026-12-15T19:35+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":10,
+"kw":[
+"공무원노조"
+]
+}
+]
+},
+{
 "id":"df11c0c6b6",
 "title":"[로펌 iN] 법무법인 화우, '국제 원전통' 남기돈 외국변호사 영입",
 "url":"https://news.google.com/rss/articles/CBMib0FVX3lxTFBJOF84LUV3OGJlVm1tZ2tuUkJoMmhkaWFyUnVJeV9VcEd5YlRaM2tnVDZ0NVM4cUdwM0ZmR3l4dlBSLWw0TXc0ckZRZzlVcElGWE04N085R1Y5c1I3MG05Vmt5ZlVJdUNRY0xZTzhDTQ?oc=5",
@@ -6804,6 +11140,29 @@
 "orig":"http://www.ikld.kr/news/articleView.html?idxno=345960",
 "chk":1,
 "img":"http://www.ikld.kr/news/thumbnail/202612/345960_193327_1113_v150.jpg"
+},
+{
+"id":"716f4c55c5",
+"title":"노동규제에 위기감 커진 소상공인업계…“‘노사정’ 틀 바꾸자”",
+"url":"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5hdlJIZTJMc1JYT0l1R3Q4MXJYUFp4Y0FDdEg0WkFlUlRuVTFTaGh0dUd0Z1JPSFI3NWRxUnpBdV95VzhLTWw0ZTlueG1uaW9FNV90cE5RUHBzb0FHSlp5WDNfRGotTXhN0gFsQVVfeXFMTTQxUGFTX2M0cThYLTU2eGNmdGx1dDZDUWlBRHlzS2tnTC1oeTVaZktSOFdXaUxDTXhsNTUwVFFvRERqcWl4Uk96Q2ZPTDFXdEYxM0xJTnlLcGxueWxRaDJ6ajRKZUdaMzFneDg3?oc=5",
+"outlet":"중소기업투데이",
+"via":"google",
+"date":"2026-12-15T19:11+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":7,
+"kw":[
+"노사정"
+]
+},
+{
+"ch":12,
+"kw":[
+"근로자대표"
+]
+}
+]
 },
 {
 "id":"b3d0997263",
@@ -6872,6 +11231,29 @@
 "img":"https://www.imaeil.com/photos/2026/12/15/2026121517395125155_l.jpg"
 },
 {
+"id":"0e3ed93557",
+"title":"충북 학교 비정규직 파업…'급식→간편식, 돌봄→대체 프로그램'",
+"url":"https://news.google.com/rss/articles/CBMitAFBVV95cUxOY0hlckU2dmhSVjdrSk9MVy1GdE9pcmpBVktjYUFWNzBpTnpnMXFtejN3Q2lZTEdwRFlkNDlCOS1qeEhxQnF4RzRLRmtQVXJyLUZYZEV1TWd1RjcwMGFlVHlYWmhqenR3UEZsX3JoRUFtTS1uTmlzdlc2Mk9wc3Z3T3VZQkNwcmMxa1ZRR1l4aWR5SUNSemMwQjBEdWJ5aV84RDZWNG1TVi1OX1FyRnpNOHJJTTg?oc=5",
+"outlet":"뉴스통",
+"via":"google",
+"date":"2026-12-15T18:44+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":2,
+"kw":[
+"비정규직"
+]
+},
+{
+"ch":9,
+"kw":[
+"파업"
+]
+}
+]
+},
+{
 "id":"1647a9b8ba",
 "title":"AI 확산에 부산 청년 고용 부진...고노출 산업서 두드러져",
 "url":"https://news.google.com/rss/articles/CBMiZEFVX3lxTE9heWV0dDNuMFlneXFtNzVzcFJyNTlIODlzeHBLLUExVmpzME1RQkFmZ3loNmhEbUZsOHBGTm1ucmI2QmNueE1LLWg0Sy1UWFllMXVkZWpEdWV5dkNiMHFGSTRPUnc?oc=5",
@@ -6929,6 +11311,23 @@
 "chk":1
 },
 {
+"id":"b0dbc6317f",
+"title":"`개혁` 앞세워 각계 장악한 86세대, 사법부도 노린다",
+"url":"https://news.google.com/rss/articles/CBMiYkFVX3lxTE1mcklfQXI1WGFEQjdGOE9SVE9qdGRCbUJwUlZ0ZS1ueTNPTV9pZFN3Zndtb2RlV0dkQ1M2dW8xZjFnaThKbDZ6NmJOTklxdlowQ3JEWjlJWWQ5M3J6Y1VCbjVn?oc=5",
+"outlet":"매일신문",
+"via":"google",
+"date":"2026-12-15T18:35+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"노란봉투법"
+]
+}
+]
+},
+{
 "id":"bfd903f26e",
 "title":"GS엔텍, 희망퇴직 돌입…사업 전환 속 조직개편 병행",
 "url":"https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMVNHdWxlYmh2cEl1NlgxRUQtcUxVaUl1OHBROF9ER0IzcmgwN0hCUENncWlDVjUxeUF3UlBENl9KLTlyeWtyMzVpZEp3c3Mwem85RHlRa2o4OUFaMFg2UkwwbjJjaG5yOVp1LW9VQ2d2MEVIdFRYRk9IREJfbXhTU0tZYndITzlsVkxrN01vczJBTW9pY2JyNV9QYTdZTlVib0NMcW5QaVc1Ym9TXzVjMUw5WldEcXNYWF8xQUQ0ZTFzeEV5MzdOYTg4SUFXQzRKT1oxUUVHRFFDT01xYnFXdVdLaw?oc=5",
@@ -6959,6 +11358,24 @@
 "orig":"https://www.dailian.co.kr/news/view/1727752/%ED%97%88%ED%83%9C%EC%88%98-%ED%9A%8C%EC%9E%A5-%ED%9E%98%EC%A4%80-GS%EC%97%94%ED%85%8D-3000%EC%96%B5-2026",
 "chk":1,
 "img":"https://cdnimage.dailian.co.kr/news/202612/news_1797331854655_1727752_m_1.jpg"
+},
+{
+"id":"58f89c38b5",
+"title":"美 노조들 “데이터센터 반대 정치인에 ‘표’ 안줘”",
+"url":"https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSOWFiQjlKblFpdjVQd0Z5ZUVocGU3TlVyd214a2ZKNDRONWpBcFYwWm5kdElmajdZWlZTUkhmOW9nVy1aYmVyQkZqYkVFUVVicHJLcVBrQjZCSHB3NlFEdE1fYkU2RTBj0gFsQVVfeXFMTnc1ZEx2T00xVjFFY3lNaTFaME5rS3BYTUdpMXFtT1NDS1pwWXJwTUFPRDlpa2UxbThsZ1hVajJ3S0ROd1FzQ0RybzEzMU44Ymk2bzRXaG4xLXdQc2pQZFI3MlROVTlmcS1lYzcw?oc=5",
+"outlet":"중소기업투데이",
+"via":"google",
+"date":"2026-12-15T18:26+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":11,
+"kw":[
+"美 노조",
+"美"
+]
+}
+]
 },
 {
 "id":"10f15a68a7",
@@ -8595,6 +13012,29 @@
 ]
 },
 {
+"id":"8b771a0299",
+"title":"與 의총서 ‘정년연장’ 논의…“청년 고용 대책 제안도 나와”",
+"url":"https://news.google.com/rss/articles/CBMiYEFVX3lxTE1jWDRNb2huSF8xTmdDYWxRZmxmTXNjU3dGX1ZIRTc4RXRLbEZyd2lIQm83QVJXeE9ETFlzUE1HQWI4aExMaTFBRDRYU3lQVG1LaHRZM0JEa0tseHVyQ1NDTQ?oc=5",
+"outlet":"메트로신문",
+"via":"google",
+"date":"2026-12-15T16:02+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":6,
+"kw":[
+"정년"
+]
+},
+{
+"ch":1,
+"kw":[
+"청년 고용"
+]
+}
+]
+},
+{
 "id":"c6eadf0d35",
 "title":"코웨이, 서비스매니저 노조와 임금·단체협약 체결…5년 연속 무분규",
 "url":"https://news.google.com/rss/articles/CBMicEFVX3lxTE15ampQRHMyZVZNSHBiZUlaMm81REJYM2R6MjRHYnhWLVJTTVh2WXg0el9xWHFUM05MT0NrejF2U3FkeThTaGlCNmJzckxkSkRGMWJMR3NWaE93eTRKTWxpQnpkUktNaElnOFhTZ0hiQUg?oc=5",
@@ -8607,6 +13047,23 @@
 "ch":9,
 "kw":[
 "단체교섭"
+]
+}
+]
+},
+{
+"id":"425c92335e",
+"title":"키친아트 공익사업위원회, 지역사회에 공익기금 2천만 원 전달",
+"url":"https://news.google.com/rss/articles/CBMidEFVX3lxTE8yM3FUUFlkVVNVc3FVbzM5SWRnZkdLZUVhUzdOQ2Nod2QzLS11T2tWWXQ3RmtZNE1aNkFPQmRxV3lFcXNtOGs0VW5tMnl1SURubnRGb0s4WjdfbTJndlp3Q2h1Y3dwdmpvc240RVdVcVFQX2tj0gF4QVVfeXFMTXdSQjJmVlozeEFzRWNNUDFEMklDNWNBT1pGSUxyOFZLN0g1MUdmdUdyRnJmY1paTGVHV0tWaDJjczYyU1dnZlRpaDh1NHJJaEFaYzEyMVA5UTNIaGktbE1qdGVWb2s4OXFRcGpvOXUwX2RidlYwTmRZ?oc=5",
+"outlet":"인천신문",
+"via":"google",
+"date":"2026-12-15T16:00+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":2,
+"kw":[
+"비정규직"
 ]
 }
 ]
@@ -10272,6 +14729,23 @@
 ]
 },
 {
+"id":"832af227e2",
+"title":"'직원에 폭언' 녹십자 김연근, 어떤 처벌 받나",
+"url":"https://news.google.com/rss/articles/CBMiZEFVX3lxTE00SGt1Tkg2WjZxTVh0ekNOLUoyYjRCUEZXX1dhNEFHVXB5aHl3U3I2TWp2NTlqdDd5SXJoTzUxaTFRTXJQdjVGWENuQlR4WE05ellSb1lrWEZWQkV6NWRWb2JnVGo?oc=5",
+"outlet":"포쓰저널",
+"via":"google",
+"date":"2026-12-15T11:59+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":3,
+"kw":[
+"근로기준법"
+]
+}
+]
+},
+{
 "id":"d7641d304d",
 "title":"노인일자리 신청한 어르신의 이력... 한준호보다 낫다",
 "url":"https://news.google.com/rss/articles/CBMid0FVX3lxTE1JaU1QaW4wOTA1a0dQYmxId0tHRHdmYk1TS2o0WGdTdEh5VVM5Z0xpYzZ4dkZ3MnBqTDQwV0VmVVFoOVlReElXOW50cXFqWFBoWkRudGpOUkMyZUtwRGRuU2E4cUhUbUtDZF81amNsWkZQbDNhcDFz0gF0QVVfeXFMUF9Sb3laZGRoUTdlQ2R3ZHZXS0JKU1pkRkFoZ3ZDTHNmek1CUXViMlBOVzdEWl9vNkxpamlTeGJ6RmUyY2N5WUd6YmZUSkI5TWdOa3k2VjZaMldxSHdzUS1feFAwdUhVdFpmZHQzVno5cWpCQ1A?oc=5",
@@ -10877,6 +15351,29 @@
 ]
 },
 {
+"id":"ca0d77f569",
+"title":"경제6단체, 65세 정년연장 입법 반대… “청년 고용·인건비 부담 우려”",
+"url":"https://news.google.com/rss/articles/CBMicEFVX3lxTFBsb3NnRXpNM1NMdmdjY0FSSVNVZlN6U0VoSkFDSzF3U0JLZjdnUVVHYkFfV1JNMy1PLTdXTWRSSHZtcjRMdDZCNkluclJDSmd4NnZiaEY4VUhySnNLbnFEdXhzbi1iV1NmZmUxbTlka3E?oc=5",
+"outlet":"비즈트리뷴",
+"via":"google",
+"date":"2026-12-15T10:40+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":6,
+"kw":[
+"정년"
+]
+},
+{
+"ch":1,
+"kw":[
+"청년 고용"
+]
+}
+]
+},
+{
 "id":"3824b1159b",
 "title":"인신매매 논란에도… 고용허가제 ‘1억동 의무 예치’ 베트남서 재개",
 "url":"https://news.google.com/rss/articles/CBMiigFBVV95cUxPUjAxU2xGYmNFSmw4Y2lVMERCSTE2UGNZa0VUeXdtOU9tRUdIeTVTN0sxV2locE82dEh5c1hQdk5xTFhBcjNWTTluQWhCSDdkeU91STNDS1FDZHVVLTZoaGNENVlkcU14dUt5Ylp5SW01SVBKLV9NMkhYX0JjZktOVU10alFMWGZVOEHSAZ4BQVVfeXFMT2YybldqOXRxeDk1NVB0M0dvUkkwS2NEemw5MGZQcVJnSzI3bDBHbVJVOVdXQldfSktXbTZnblRhWmhfLTRhRS0tRXRDaTM5NWVfNHBlQ1hzUXVUME5Yc1g5YmJsVk91RkI2NGpEaVJpN0RKMkdYNWkyYmNwaUpXU0lkNVk2MjVuVzYxUDlfREk0RHoyeTJMZzM2OFVQZXc?oc=5",
@@ -10941,6 +15438,29 @@
 "ch":12,
 "kw":[
 "노동공제"
+]
+}
+]
+},
+{
+"id":"809e6acc1a",
+"title":"부산교통공사 자회사, ‘무파업’ 선언하며 “정규직·공무직 임금 격차 줄여야”",
+"url":"https://news.google.com/rss/articles/CBMia0FVX3lxTE1xNFp6R1lueGZxT21jRk9SNVFpaGxFV0licWM1MXlxNWJYRVZPeWFPMEdyN3AzakhvN3d3dGpkcmF3TTYzQm80Mkd6ODZhU3ozaGNtdkh6ZEFfbkV3a2E4NmwzQWtqZkhTVGtn0gFvQVVfeXFMUHFOMGJIeU8yY3lxUXQ2ZllydlhNMmRmMmNPMVI5UGtJQkVCOUZ3Y3pTbU9oZmloYjk0UWhVa0kzZ2RIMzdDZ2JDNHdlcTIzaVJlMTZtaGJsM0swQ0tlU0hUWC1JOXVXa0RtWjhWcUdR?oc=5",
+"outlet":"펜앤마이크",
+"via":"google",
+"date":"2026-12-15T10:33+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"파업"
+]
+},
+{
+"ch":10,
+"kw":[
+"공무직"
 ]
 }
 ]
@@ -14460,6 +18980,23 @@
 ]
 },
 {
+"id":"3c953ecae5",
+"title":"월 500만 원 받아도 안심 못 한다…직장인들이 가장 무서워 하는 것",
+"url":"https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4Z21ydkh4LVJpUlBYajJERHV5aXFLWS1VdVpRM0VWSFZsSTNPc1BhaXktdDYtWmlvMFlBTGtpSEs0YkdZeV8wQUU4TkRISHZlSnk1M0JB?oc=5",
+"outlet":"위키트리",
+"via":"google",
+"date":"2026-12-14T16:58+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":10,
+"kw":[
+"정리해고"
+]
+}
+]
+},
+{
 "id":"0d86a6d34a",
 "title":"전남 공무원노조협의회, 전남광주시 인사 교류 협약 수정 촉구",
 "url":"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Qd0pyUlBUMzlEcllQM2tlckU4WnpLM3lOU283b2x1MlpXOFNDYTdJRDU4cDhySno3ZHQ0UWp3LUFSdURlUEN6XzBEZk1YV2hndHNYQmk1ZEhXMmvSAVZBVV95cUxOcnUyTUJwSGlHLVdFQ2haYlNMSWJfR2puZGF1QnhNa200ZXNoMENqNWF4R0pVQmU2UjRzWHVrbUtRc1QwNzN6NEhWT0Q1OHdfV2syV19BUQ?oc=5",
@@ -15584,6 +20121,35 @@
 "ch":9,
 "kw":[
 "공무원노조"
+]
+}
+]
+},
+{
+"id":"a16e7209b2",
+"title":"[EU공공부문 개혁] 2027년 새해부터 유럽연합 산하 기구・기관에 감원 칼바람 분다",
+"url":"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5zczNvcllKWnFpbnQtbHh3TXlZOGpMZzdTSHBncEFIZ19ZbE5ERVRaRGFMYWdta1llZnVsd1FIQlI0TG5DUkh5OW5ORVN4Z3hJYVl3VW0wNzZvTUZhNG5lVk9Gc0UzQmlX?oc=5",
+"outlet":"녹색경제신문",
+"via":"google",
+"date":"2026-12-14T15:56+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":10,
+"kw":[
+"감원"
+]
+},
+{
+"ch":9,
+"kw":[
+"공공부문"
+]
+},
+{
+"ch":11,
+"kw":[
+"유럽"
 ]
 }
 ]
@@ -18038,6 +22604,23 @@
 ]
 },
 {
+"id":"5b7d6a2b3f",
+"title":"해수부, 내년 선원 최저임금 3.7% 인상",
+"url":"https://news.google.com/rss/articles/CBMiY0FVX3lxTE5QdXhpR0FEWG9QWFhQU3pGUTNqbHlpalJQYk0wdUlWdzdOQjY2c0x6WFAybjJLa3lFRV9GcVlxM3IxVnpCQ0RTbWVJbEdhMkk0dzRYOEtObnkwVXk1blVjUlFpWQ?oc=5",
+"outlet":"중도일보",
+"via":"google",
+"date":"2026-12-14T13:18+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":3,
+"kw":[
+"최저임금"
+]
+}
+]
+},
+{
 "id":"4df9951b10",
 "title":"해수부, 내년 선원 최저임금 월 279만 4천250원 확정",
 "url":"https://news.google.com/rss/articles/CBMia0FVX3lxTE1FdU1ZTVVHN1l1c1R4anVyYkMwRThSU1hhNU1yNjdvVl9EZ1VIYm1DUDlxTDA2ejYxd2JubmxFVWRpWU1DVlpMajRuTmh0cHlMYlJ1SUQtMTlMWFd4RzJZSXJEamR2TldNdEw4?oc=5",
@@ -19903,6 +24486,40 @@
 ]
 },
 {
+"id":"26727435e0",
+"title":"소상공인 비용 부담 커지고 수출 격차 확대…내년 중소기업 10대 이슈는",
+"url":"https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hTU5MWm5FYWN6em5DZFY2MzFNSktTb1Nueko1eEQxWXdxaHk4QTVYS0dWM0pDT2E4bU5Fc014R0hKdUQzcjBfM0lzTmdIQk1fXy1SdmJR?oc=5",
+"outlet":"헤럴드경제",
+"via":"google",
+"date":"2026-12-14T10:00+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":3,
+"kw":[
+"근로기준법"
+]
+}
+]
+},
+{
+"id":"ee31d327c1",
+"title":"한은 \"65세 정년 연장 시 근로자·은퇴자 모두 이득\"",
+"url":"https://news.google.com/rss/articles/CBMiXkFVX3lxTE9qcXBDdVpRS3Q0cTd4WHBrbHdPQ3dWdUZEbFVpdHJPNUtwTndkOU1tSVZCMlQzVVpNWGFxNzZ3REJOdGw3T1BqYmdjVHVzSDJ3ZUlOQ0xuTFZhM2RvR0E?oc=5",
+"outlet":"뉴스투데이",
+"via":"google",
+"date":"2026-12-14T10:00+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":6,
+"kw":[
+"정년"
+]
+}
+]
+},
+{
 "id":"01a709ea0f",
 "title":"용인시공무원노조, 내년 직원복지예산 대폭 증액·조직개편 확대 ‘적극 환영’",
 "url":"https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rMUM2b0NrUWNCbXJac3pvaHgzeEFEVTBpZWQ1NURUbDNfR0tQYl9KY2NiVGZtX1NtRnk3VVgtdThta29wd3hvcTQ3aVBMVXNnU0VsTkh3LU9NTFptcXF1MGJ0Nko?oc=5",
@@ -21308,6 +25925,23 @@
 ]
 },
 {
+"id":"20d8e58e67",
+"title":"[원옥금의 한국에 산다는 것] 이주민 느는데 국가 책임은 오히려 줄어",
+"url":"https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPOF81cUtVazZQUFVEdWFhMzJXbFhBZWpmN2JDUmlpXzVQQlJ0bmhic0djbk4zVURTMWN1dDVvV2pORjhmM1VzdlMzb004bm9pakhKeGRR?oc=5",
+"outlet":"중앙일보",
+"via":"google",
+"date":"2026-12-14T00:06+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":8,
+"kw":[
+"부당노동행위"
+]
+}
+]
+},
+{
 "id":"e43550a064",
 "title":"[사설] 대기업 3곳 중 2곳 “내년 투자 미정”…노동 규제부터 풀어야",
 "url":"https://news.google.com/rss/articles/CBMiUkFVX3lxTE55bFFQZmlsTmthRzRacEk2OVhXRGoxeTdaZXdXaGNiMXk3Y3paLUhOLXVYRGZGVUM2QVp1cHVXZ045MVh5dXloUHNrYlNTVmJaU2fSAVNBVV95cUxPcHlOeXF6azM1dXExemE2YWIyZ0M0MTNZVVMzdS03RTMwNnRDcEJXS0cyYldKcVFGMk1GQnV0R3lsUkU0VkV1Yy12ZHIxRHVJTk9aUQ?oc=5",
@@ -21325,6 +25959,23 @@
 ]
 },
 {
+"id":"c886ace51d",
+"title":"고용노동부 강원지청, 노·사 공동 산재예방 촉구",
+"url":"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zSW9rYzNWTlRpSkRwZ25QV3hrVk1NMnFtX01VQUZibGNjQkhXQWpoOVUzeXhPWjlsZ1VfOE9hVHlKNXdQX3ZQa2RfV3hqZE9OR005eTVRV3B1Q2VnUkNvY3RBUFFzWE0?oc=5",
+"outlet":"강원도민일보",
+"via":"google",
+"date":"2026-12-14T00:02+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":4,
+"kw":[
+"산재"
+]
+}
+]
+},
+{
 "id":"cc91d1835d",
 "title":"“근로자 없으면 올림픽도 없다”…LA 노조, 대회 기간 파업 경고",
 "url":"https://news.google.com/rss/articles/CBMiYkFVX3lxTE5lR2xoLUtKT1V2YTBWV0dMdml1YW9aUDFvSnpnbVUtMldjOGNPSzlvNG1nZE5RckJIWWczZS0tU2swNVMxRkd5SGNGQjJVZEZvQUJlWjBjRXFINU9MQnNEZlVR?oc=5",
@@ -21337,6 +25988,23 @@
 "ch":9,
 "kw":[
 "파업"
+]
+}
+]
+},
+{
+"id":"ac577406a2",
+"title":"네이버제트·크림에만 2300억원... 네이버의 '밑 빠진' 계열사 돈 붓기",
+"url":"https://news.google.com/rss/articles/CBMicEFVX3lxTE1sS2h4Y2tURjVBeGRab3JmSGFZZWpXUU1zTzFvSVNQR0UzMGU4SUhtYUNFb2xFM1hpM0tEZGNOV0x4djFYMC1xMDR1MEFkZ0lpT3lLT3piWTFDNVF6aERxVVd5ZW9SbkMtYlBHZk9tX0M?oc=5",
+"outlet":"시장경제신문",
+"via":"google",
+"date":"2026-12-14T00:00+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"노란봉투법"
 ]
 }
 ]
@@ -22060,6 +26728,23 @@
 "ch":3,
 "kw":[
 "최저임금"
+]
+}
+]
+},
+{
+"id":"bbf54aa166",
+"title":"전국서 한화오션에 모인 ‘함께 버스’ 시민 “하청노동자 문제는 나의 일”",
+"url":"https://news.google.com/rss/articles/CBMiakFVX3lxTE92S2l0Qi0tcDY2SFlMdldzMWFENEpZWWZRdTdueXFMSlEzY0hvNTZSQWJZMUVYbzRwTnNjS0M1VjFoc0ZKUUFTY1JlcHBIZFlCWlF4Tjc5UUVKeDdYOWZTb3pkYlItdmpaZ3c?oc=5",
+"outlet":"경남도민일보",
+"via":"google",
+"date":"2026-12-13T17:00+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"단체교섭"
 ]
 }
 ]
@@ -23884,6 +28569,40 @@
 ]
 },
 {
+"id":"89204661cd",
+"title":"\"노조도 책임의식 필요\" 李, 삼성전자 노조 겨냥했나 [퇴근길 30초 경제]",
+"url":"https://news.google.com/rss/articles/CBMiaEFVX3lxTE9kQWtnWWZXUFVxbnhwdzZJUGVfTE9TQzFwcDhxOTctVkNBUlRwVUtzOGVsa3pCajRMU3pTMVFzODZmcGJvb0JCRWF4S294aVRKV0ZoWENNMk5hTXA1d3VxWVhYQWZzZnlZ?oc=5",
+"outlet":"TradingView",
+"via":"google",
+"date":"2026-12-13T06:04+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"파업 노조"
+]
+}
+]
+},
+{
+"id":"4c98656b30",
+"title":"정지선 셰프도 당황…직원 결혼식에 ‘매장 휴업’까지?",
+"url":"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HdmhQYXI2OFBadmtzR3RZYkRSR2JsWDdBc0U3YWs5Q3hPbENONTFqcWJ1VlMyMjNubnRSREp6M1FRbUxrb25uNFZ1ZGt5MldEeXBOTHgzTGJhcTJZRjh3QnpCV1FtUlnSAWtBVV95cUxPeER6TmpiTTZfQVgwQUlCQVhFRi1PRnlHQjQtem02R3M5cFB2cUxDRWpCa1VBM0l1d1N2UDVVQVdKUFpvUmVCQVFRcFAtc1hGdmlBS3QwZ3pqM1BvX0xKRUU5d0szNzNNRkFkMA?oc=5",
+"outlet":"창원특례신문",
+"via":"google",
+"date":"2026-12-13T06:03+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":3,
+"kw":[
+"근로기준법"
+]
+}
+]
+},
+{
 "id":"5d2d3aaca2",
 "title":"[알쓸다정] '근로감독관'이 73년 만에 '노동감독관'으로 바뀐 까닭",
 "url":"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UcU9rOV9vSkE2V25mc3FSNml2d3gzU1VwZXpKRU1qRWFjTG1HWXgtc1pJdGZTWlJJdzhUWjhzYmRzdW5pVWhCY3ZjNGZLcElFOGxwUnF6dm5kMXZ1VmZzTXNXSXlVY1lh?oc=5",
@@ -25407,6 +30126,23 @@
 ]
 },
 {
+"id":"4b6eeeb55a",
+"title":"한화오션 원청노조 탈퇴안 부결…금속노조 잔류",
+"url":"https://news.google.com/rss/articles/CBMiVEFVX3lxTE1WQmlfMm5WakNQN3JNelpUSTJJLVpkeHcxMGFWNWRDeDJzaUJmd0RBZk1SQmpGMlV4WFR0YnBZanVuU0piMlUtOFprSlJSOEEyUnNwdg?oc=5",
+"outlet":"JTBC",
+"via":"google",
+"date":"2026-12-12T13:00+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":11,
+"kw":[
+"미국 노조"
+]
+}
+]
+},
+{
 "id":"92c6d193da",
 "title":"회사서 쓰러진 채 발견된 금호타이어 직원, 결국 숨져…평소 '직장 내 괴롭힘' 호소",
 "url":"https://news.google.com/rss/articles/CBMilwJBVV95cUxObGRGQU92SFNlNFZfM3dEdzVLXzZ6djlSc2FlZEVUa2xWdHdFNERzZmQ0TGtVQUE5MTI4SHdjaEpZRGN5YzB3Q2lpUHBWS21oTjRCd1FwUURmTnlJdDYxbXJFMm9RN2xBN3cxaTZoaFVBMVVYcFBQc2NJeFRoS0FyTklGbFZqQ0dSelhCUi1iOGpxMVlGa09KekY1NDRBcjVxTlNQbUVOVmphYUlsUUdnVmRpOVdDMGI3RnZLRnZtOVAtcVd2Q1hiWE82YWI3MXppNTlFeUQ3a0ozbzJ0dlY1ME5NX09aVGpnTVdHZ0VMZlpyQVlReERvSjBVclZTOXRtV1I2Y3ZkM0dVOUxRWHFSVHRBV2dETmc?oc=5",
@@ -26400,6 +31136,12 @@
 "kw":[
 "노동운동"
 ]
+},
+{
+"ch":9,
+"kw":[
+"파업 노조"
+]
 }
 ]
 },
@@ -27328,7 +32070,8 @@
 {
 "ch":9,
 "kw":[
-"단체교섭"
+"단체교섭",
+"파업 노조"
 ]
 },
 {
@@ -27693,6 +32436,23 @@
 "ch":10,
 "kw":[
 "공무원노조"
+]
+}
+]
+},
+{
+"id":"5ff3320300",
+"title":"두 번째 ‘헤어질 결심’도 불발 … 한화오션 노조, 금속노조 탈퇴 또 무산",
+"url":"https://news.google.com/rss/articles/CBMigAFBVV95cUxQWGcxUFdQTlppaWM2OThsSkFlcXE5VlUxRUpGaGJWUHNlWXVjMU56RUR2SVQ0TkxtSzlJSm0zRlFnOWtVVGYxUGhwaHowcnhsb2E0a2l3dlh6azBWR0lkZkVsR3JGNTJxS1NXT3lCR0NDTjJ4TF8xc25MVEdmT1Atd9IBgAFBVV95cUxQWGcxUFdQTlppaWM2OThsSkFlcXE5VlUxRUpGaGJWUHNlWXVjMU56RUR2SVQ0TkxtSzlJSm0zRlFnOWtVVGYxUGhwaHowcnhsb2E0a2l3dlh6azBWR0lkZkVsR3JGNTJxS1NXT3lCR0NDTjJ4TF8xc25MVEdmT1Atdw?oc=5",
+"outlet":"뉴데일리 경제",
+"via":"google",
+"date":"2026-12-11T16:50+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"파업 노조"
 ]
 }
 ]
@@ -28654,23 +33414,6 @@
 "ch":4,
 "kw":[
 "고용보험"
-]
-}
-]
-},
-{
-"id":"7c7a2a379c",
-"title":"직원 101명 임금 24억원 체불한 요양병원장 징역 1년6개월",
-"url":"https://news.google.com/rss/articles/CBMiZkFVX3lxTE53cWtBdFkzcTdlTFdiTUZHZTB6T0lnd0JQS1NwNnRuN0E3RXo3XzVOX0tZVUJESF8ydzNYS3VwdmtBYjF0aWNwb3B1X3VTM0doUkxPMG5wZk9TNTVqX2tYdmRKa2ZMUdIBaEFVX3lxTE1IR3BYdTBBbEZyQkF5NHBCNXhnQnR0QXlJMDJ6Zi0yWUZtZm5hdFZTdVN1Sy1uR1kyWnNBdjQtUDk1dS1CdmVoNjlBS1hYc3RmRWhtYkQ0VTFtTnBBSlRBNl9NZWJienBE?oc=5",
-"outlet":"법치뉴스",
-"via":"google",
-"date":"2026-12-11T14:50+09:00",
-"seen":"2026-12-11",
-"tags":[
-{
-"ch":3,
-"kw":[
-"체불"
 ]
 }
 ]
@@ -30001,6 +34744,23 @@
 ]
 },
 {
+"id":"7b8de8a621",
+"title":"'직원 101명 임금 24억원 체불' 요양병원장, 징역 1년 6개월",
+"url":"https://news.google.com/rss/articles/CBMib0FVX3lxTE5EazZxSFlxaHRMR1M1dWFKSS1teXM1V2lTLUdlek1sMkJMSDhhMEJtblRJamRfNVBzY1ota3VuMzYtWlVOTGk2NXRmZnBoclZpa0w4Y3RES1AwejZfSExJc0ZsaG01VGhCN0VOMFJPZw?oc=5",
+"outlet":"전남일보|진일보",
+"via":"google",
+"date":"2026-12-11T12:08+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":3,
+"kw":[
+"체불"
+]
+}
+]
+},
+{
 "id":"ed7a357d94",
 "title":"일용직 첫날, 이 5가지 안 물어보면 일당이 줄어든다",
 "url":"https://news.google.com/rss/articles/CBMiSkFVX3lxTE9ReC1zVHlQNkZBWHdKYU9VX3dYd20zeHJvcl9OeWhWS2hQRE9ma1EtSWZKSXZkdUtKT0EwNVhOM0NwZmZOV2FlOThR?oc=5",
@@ -30214,6 +34974,30 @@
 "ch":2,
 "kw":[
 "비정규직"
+]
+}
+]
+},
+{
+"id":"0867b49c3e",
+"title":"MLB 직장폐쇄에 美 의회도 \"성실하게 교섭 임하라\"…사무국 \"공정한 환경 조성\"",
+"url":"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWdF9qOENKT040bWNNbUpKcTBGTmF6Q0kwMjdEcHctY0N1bk5iYjk5aE5uU3NxWWJBRk1hTmQ4WDdOX0hqMXV1enZvdWxCWnZWbTFlUDhvTi12QQ?oc=5",
+"outlet":"파이낸셜뉴스",
+"via":"google",
+"date":"2026-12-11T11:27+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"직장폐쇄",
+"교섭"
+]
+},
+{
+"ch":11,
+"kw":[
+"美"
 ]
 }
 ]
@@ -30620,6 +35404,23 @@
 "ch":11,
 "kw":[
 "美"
+]
+}
+]
+},
+{
+"id":"77466b8292",
+"title":"파업 장기화 대구가톨릭대병원…\"입원·수술 평소 70% 수준\"",
+"url":"https://news.google.com/rss/articles/CBMiYEFVX3lxTFBFUXRXRFFFUVEwUmZnZm95LXBYZlZPdFF6Q2FJQUxjeWhnRV91SXBwMUhqaUlCTVFQTzB2Z2Y2dmJ4MXRKTUtodUFiMmZOQ3hPT20yWVBVa0hUTEVoeHdJaNIBeEFVX3lxTFBOOHFXTkU5WV9FZDdxWWwwMVZ0VTRNMzV3YU5lR1ViQ2F2cktIRktaSHVSaXlKRGQ5NG5jV1BtOXdOWE1uRGxwZFRNUmE2Wkhod21WX3h3MGQzZnhmX1NOdDhNVGRHdHdNNVVpbWZnYjFlcEprd0VmQQ?oc=5",
+"outlet":"뉴시스",
+"via":"google",
+"date":"2026-12-11T10:50+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"파업"
 ]
 }
 ]
@@ -32809,6 +37610,23 @@
 ]
 },
 {
+"id":"fa3b44c313",
+"title":"서울 일부 학교, 이틀간 ‘급식 중단’…되풀이되는 파업",
+"url":"https://news.google.com/rss/articles/CBMiVEFVX3lxTE1YWDhSREZicnRvWUNKNl9KLXpEVjJMV1ozQWVJMjZfTU1IRWVhdm1vaDlnN2JKbGZmNTF4dmtRcnN3T19TNDNPdkVkUHRER0h6SVhMMw?oc=5",
+"outlet":"JTBC",
+"via":"google",
+"date":"2026-12-10T23:24+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"파업"
+]
+}
+]
+},
+{
 "id":"91fa158495",
 "title":"[오늘과 내일/정임수]정년 연장은 축복일까, 재앙일까",
 "url":"https://news.google.com/rss/articles/CBMidkFVX3lxTE5HS1I4NWtPbFRNYmxFZ1R0ejRjUVotdjBlZ1o0T2JQUzFrQTVoOVliY0hJZXgtWnZ1MW5JcmFQdjNCcTRua1YyWjFwX2ZBVUYweWlqeTctM19uRml3TE56Z1lrbDVnUkZIN0d3a3N6MHFwRVhFdlHSAWZBVV95cUxQZzVId2hOTktvM01DT1lER0Iycll2QW1YcEtJbjdoZmlPSEppT2tzY28zNlh1bWtSN2doVURhU00wUGs4U1ZJakNBM3JPaWdtcTFWekpZVzNqcFdoeU5CaE9KaUZPYkE?oc=5",
@@ -33911,6 +38729,23 @@
 "orig":"https://www.eroun.net/news/articleView.html?idxno=98589",
 "chk":1,
 "img":"https://cdn.eroun.net/news/thumbnail/202612/98589_156843_5045_v150.jpg"
+},
+{
+"id":"91a2cbf326",
+"title":"철도 노사 극적 잠정 합의…이르면 내주 조합원 투표",
+"url":"https://news.google.com/rss/articles/CBMiUkFVX3lxTE9IQ1N4VTJnaUQ1LVlCQmlvZ0dtUE5LQ0NwM1FLd05CSE84TmMyM2RqNG5iVGw1ZXlGMkxUd0RTQkhrbmhtM0dhbUo5ZF9GemtsN0HSAVNBVV95cUxNWFM1LXkxTnNhdTRjOVdScnFsMlBQY0tpczBIbkIzcU9zU3hHcXRnR2JNTmI0bnNOWnM3bmlsVFZITU1LZWNiNjBrZ2xnd3BJUFNYQQ?oc=5",
+"outlet":"서울경제",
+"via":"google",
+"date":"2026-12-10T17:45+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"파업 노조"
+]
+}
+]
 },
 {
 "id":"b38ba8ff56",
@@ -36343,6 +41178,23 @@
 ]
 },
 {
+"id":"e10ba13ecd",
+"title":"KTX 파업하면 SRT 탔는데…통합하니 파업 여파도 '한몸'?",
+"url":"https://news.google.com/rss/articles/CBMigAFBVV95cUxPcXY0b3ZhMFZPU19falpSYlZaTVJOeDVUWWIyNWU2UXdtRmIxT3dqUkt2MWZGNlI3ZEVaRFlrdDBxcjZieWNobnJGR2ZqZTRCSGd1Njd5czg4eWx1YUY3UWo0MVdmaE9teGtNOXVfUlU5T0FIdFdVN1FFa1NCdWRPUg?oc=5",
+"outlet":"이데일리",
+"via":"google",
+"date":"2026-12-10T15:02+09:00",
+"seen":"2026-12-17",
+"tags":[
+{
+"ch":9,
+"kw":[
+"파업"
+]
+}
+]
+},
+{
 "id":"bf11718ae0",
 "title":"[Special] 2026 인사노무 분야 리그테이블",
 "url":"https://news.google.com/rss/articles/CBMib0FVX3lxTE1XRG1zUDlsbkktc1N1clp5dFlOSEd1eXBOeTVZa2hGSE52amx2TDBEeEhNcV9ObGo0Rjgwck9QTzJhdi1jSUhIdXdsekRWWndIdE42VUpMTHIzalFJMDZjRkc5VnViQ3dhbXlQUnFUcw?oc=5",
@@ -36911,7 +41763,8 @@
 {
 "ch":9,
 "kw":[
-"노란봉투법"
+"노란봉투법",
+"파업 노조"
 ]
 }
 ]
@@ -37876,6 +42729,12 @@
 "ch":5,
 "kw":[
 "갑질"
+]
+},
+{
+"ch":6,
+"kw":[
+"부당해고"
 ]
 }
 ]
@@ -43051,7 +47910,8 @@
 {
 "ch":12,
 "kw":[
-"근로자대표"
+"근로자대표",
+"노사 공동"
 ]
 }
 ]
@@ -307154,990 +312014,6 @@
 "정부가 운영협의체를 주도할 때 노사 자율성이 얼마나 보장될 수 있을까?"
 ]
 }
-},
-{
-"id":"39e9c4e322",
-"title":"노사정, 초광역특구법 사회적 대화서 ‘정주 지원·인력 양성’ 먼저 논의",
-"url":"https://news.google.com/rss/articles/CBMiWEFVX3lxTE5XcDkzVkE1WlU0OEtKcTJHS2ZLUTFzUmNNU0VJenZlV0tZZlJvUUpXMFBjb1BPVGNkaDltMVJDNmJBNW43aENIN1hXdDdvendvUjd3Q3A1U3Q?oc=5",
-"outlet":"세계일보",
-"via":"google",
-"date":"2026-11-02T10:48+09:00",
-"seen":"2026-11-07",
-"tags":[
-{
-"ch":7,
-"kw":[
-"사회적 대화",
-"노사정"
-]
-}
-],
-"ai":{
-"link":"7장 · 노사정 사회적 대화와 고용관계시스템",
-"qs":[
-"정주 지원과 인력 양성을 노동시간 논의보다 먼저 다루는 순서는 합리적일까?",
-"지역 인력 양성이 특구 내 노동자의 고용 안정과 어떻게 연결될 수 있을까?",
-"사회적 대화의 의제 순서는 어떤 이해관계자에게 유리하게 작용할 수 있을까?"
-]
-}
-},
-{
-"id":"9429d87703",
-"title":"청년들, 기획처 심층면접서 \"AI때문에 일자리 줄어 불안\"",
-"url":"https://news.google.com/rss/articles/CBMiYEFVX3lxTE9uTDVnLVJmN3NNNS1SU1ExSm00UExEdTB4MUpHakR1ajh4aWRhd2hrc1M4UC11OG04Ymx0bFpvelR6U2ZsLVNXVm81RWgzN0dBQmMxY0FXSXIyZjZ2UlE0ZdIBeEFVX3lxTE0yLUVxblY3am8ybTNkWlFSMHhrb3pzOWdpeDZ4dVJmLW1mZGk5NDN5RkVJVmMyWmtNakgwTk9UM25KS1VVQ2ZRckpZamdhaFB0UDV0RHo5NXREbVhBS2NoZHFhNWtSVlVPSFRIQnVJNTZpaE5rR0U0UQ?oc=5",
-"outlet":"뉴시스",
-"via":"google",
-"date":"2026-11-02T10:44+09:00",
-"seen":"2026-11-08",
-"tags":[
-{
-"ch":1,
-"kw":[
-"AI 일자리"
-]
-}
-],
-"ai":{
-"link":"1장 · 기술 변화와 고용 불안",
-"qs":[
-"AI 도입으로 일자리가 줄어든다는 불안에 노동조합은 어떻게 대응해야 하는가?",
-"청년 고용 불안을 줄이기 위해 정부와 기업이 우선해야 할 역할은 무엇인가?",
-"기술 변화에 따른 고용 변화를 노사가 함께 대비하려면 어떤 협의 구조가 필요한가?"
-]
-}
-},
-{
-"id":"6712d79879",
-"title":"“대학 안 나와도 연봉 1억 넘는다”…AI 시대 몸값 뛰는 직업의 정체 [이윤정 기자의 소소월드]",
-"url":"https://news.google.com/rss/articles/CBMiWkFVX3lxTE45NmNITTJ6aFNmVXYzRnZodi1hd19MSDNqM0dId3gtQkMxWC1kM0ttME5IYXBqckUzcHFzcklUR1dicGQzMy1fYVVhU0U1Zy1fUnpUOXhwc3RhZ9IBX0FVX3lxTE5Fa2pnNHM5bkV6OWVGM1NneGJxdENEZ0RUaFRGSG9uc3U2dlFSUWc4cklSalphZDI1c3JQRmFiaHlnUlROUzhLTDk3SFpIcUk1M0RwS2Y1azRDalFBX2Vz?oc=5",
-"outlet":"경향신문",
-"via":"google",
-"date":"2026-11-02T10:37+09:00",
-"seen":"2026-11-07",
-"tags":[
-{
-"ch":1,
-"kw":[
-"AI 일자리"
-]
-}
-],
-"ai":{
-"link":"1장 · 기술 변화와 직업 가치의 변화",
-"qs":[
-"학력보다 기술이 중요한 직업이 늘어나면 고용관계와 임금 결정 방식은 어떻게 달라질까?",
-"고소득 직업의 진입 장벽이 낮아지는 현상은 노동시장의 공정성에 어떤 영향을 줄까?",
-"AI 시대에 몸값이 오르는 직업과 그렇지 않은 직업의 격차를 줄이기 위해 무엇이 필요할까?"
-]
-}
-},
-{
-"id":"9616de6e39",
-"title":"노사정, 초광역특구법 사회적대화서 정주 지원·인력 양성도 논의",
-"url":"https://news.google.com/rss/articles/CBMiXEFVX3lxTFB1X19fbnQySEU2R1VxLXdVbm92SjdTMmFlV1NTYy1wR2k2Q2YyT2ktbGNNQksyUGkyR1A2UURCWHpSblU3b3BRTGtXM29vckljUE1UZUN2NzBWMWhs?oc=5",
-"outlet":"뉴스핌",
-"via":"google",
-"date":"2026-11-02T10:23+09:00",
-"seen":"2026-11-07",
-"tags":[
-{
-"ch":7,
-"kw":[
-"노사정"
-]
-}
-],
-"ai":{
-"link":"7장 · 노사정 사회적 대화와 고용관계시스템",
-"qs":[
-"사회적대화에서 정주 지원과 인력 양성을 논의하는 것은 노동조건 개선과 어떻게 이어질 수 있을까?",
-"노사정 중 어느 주체가 특구 노동 의제에서 가장 큰 영향력을 가질까?",
-"지역 특구의 인력 정책이 노동자 권리 보장과 함께 가려면 어떤 장치가 필요할까?"
-]
-}
-},
-{
-"id":"0085431bee",
-"title":"초광역특구 '주 52시간 예외' 노사정 논의 본격화…첫 차관급 회의",
-"url":"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1idjlFcGx6QTBHS0RwRXh1Q05PR3J3SG93YkVfalJDZUpGbmEweHktTEhaOGhlekU2RTd6VHdaQkZVUFNuZ3FrOEZUQjU4NHlDVmd6MUVRNzVMLUXSAWBBVV95cUxNYVdqeFRmOHBVZ1ZLdzlXSm9DTy1wU2w3bWwtUHVhWEQwTG9rel9yTUVoNHJBXzVhcnhRMHl5Q2F3eklxZ0VBRW5Rcjl2Y1pVTm51ZWd1Z3FjRTFwM2VBd0Y?oc=5",
-"outlet":"연합뉴스",
-"via":"google",
-"date":"2026-11-02T10:14+09:00",
-"seen":"2026-11-07",
-"tags":[
-{
-"ch":7,
-"kw":[
-"노사정"
-]
-},
-{
-"ch":3,
-"kw":[
-"주 52시간"
-]
-}
-],
-"ai":{
-"link":"5장 · 근로시간 특례와 근로계약",
-"qs":[
-"특구에서 주 52시간 예외를 허용하는 것은 근로자의 건강과 생활 여건에 어떤 영향을 줄까?",
-"근로시간 예외를 둘 때 근로자 동의와 보상은 어떤 방식으로 보장되어야 할까?",
-"주 52시간 예외에 대한 노사정 논의는 기존 근로시간 제도의 어떤 한계를 드러낼까?"
-]
-}
-},
-{
-"id":"3302a2621d",
-"title":"노동특례 사회적대화, 특구 정주여건·인력양성부터 논의…노동시간·고용형태도 순서대로",
-"url":"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxU2JBSTBlckFncUp0cWFGMDdiQ1NydjZnbk9BWnlXUzN5bjE0Vmxyb2dtUlNhcTFrTGQydGdBM3I3djYzU1pxX2NENkNEdHhvTDRzbkZUWmU2Zw?oc=5",
-"outlet":"파이낸셜뉴스",
-"via":"google",
-"date":"2026-11-02T10:12+09:00",
-"seen":"2026-11-07",
-"tags":[
-{
-"ch":2,
-"kw":[
-"고용형태"
-]
-},
-{
-"ch":3,
-"kw":[
-"노동시간"
-]
-},
-{
-"ch":7,
-"kw":[
-"사회적 대화 노동"
-]
-}
-],
-"ai":{
-"link":"7장 · 노사정 사회적 대화와 고용관계시스템",
-"qs":[
-"특구 정주여건과 인력양성을 노동시간, 고용형태보다 먼저 논의하는 것은 어떤 합의 전략일까?",
-"고용형태 논의가 뒤로 밀릴 경우 비정규직 등 취약 노동자의 이익은 어떻게 대표될 수 있을까?",
-"노동특례를 둘러싼 사회적 대화에서 노동계는 어떤 조건에서 참여하는 것이 합리적일까?"
-]
-}
-},
-{
-"id":"ba9e2e3499",
-"title":"초광역특구 사회적 대화 의제 확정…정주지원·노동시간·건강권",
-"url":"https://news.google.com/rss/articles/CBMiYEFVX3lxTE50bDVVZnB4UkN4T2JTQUM0Skgtd1FWcGdUMGFfWi1UdzJMb2dQbnpXLVIzZ3RMcTBYV3plTHBHZFdzU1ByTmRVLUkzRmFuOF9ldVdDN0NUcW8yZlpOeG55NdIBeEFVX3lxTE05U2RmZEJYVDR0a0dwYWtXRE1tbVhhLTI0T3lKS1VhekhUbTU4X2ZDQzFpY2lNRTF0Wi10ODFXSTVlOWxLTzRTR0tMYU9hNHlvem1yMzI0eDVCMkpoVHFjeXJ4MmtfSHpqeTdaZlNmeTlwQ1BFbnRzTQ?oc=5",
-"outlet":"뉴시스",
-"via":"google",
-"date":"2026-11-02T10:00+09:00",
-"seen":"2026-11-07",
-"tags":[
-{
-"ch":7,
-"kw":[
-"사회적 대화"
-]
-},
-{
-"ch":3,
-"kw":[
-"노동시간"
-]
-}
-],
-"ai":{
-"link":"7장 · 노사정 사회적 대화와 고용관계시스템",
-"qs":[
-"정주지원, 노동시간, 건강권을 의제로 정한 것은 노사정 이해관계를 어떻게 조정할 수 있을까?",
-"의제 확정 단계에서 노동자 대표가 참여하지 못한다면 합의의 정당성은 어떻게 확보될 수 있을까?",
-"사회적 대화가 실제 노동조건 개선으로 이어지려면 어떤 후속 절차가 필요할까?"
-]
-}
-},
-{
-"id":"52b6a68591",
-"title":"5인 미만 사업장으로 만들면 직원을 해고할 수 있나요?",
-"url":"https://news.google.com/rss/articles/CBMibkFVX3lxTE9LajBQdndQdUdYVjIwT25Fdmxwb2xtRTl5X0l0WVF2TmxNQUx4cUhoTXJJUWcwa216UHNQSmc4dWxkQnRHLWJiczA0Z1hlODN4d055UjhHNWJGdWR4S2Qwck5Qc3J5MnowV3B2Q1VB?oc=5",
-"outlet":"세무사신문",
-"via":"google",
-"date":"2026-11-02T09:43+09:00",
-"seen":"2026-11-07",
-"tags":[
-{
-"ch":3,
-"kw":[
-"5인 미만"
-]
-},
-{
-"ch":6,
-"kw":[
-"해고"
-]
-}
-],
-"ai":{
-"link":"6장 · 사업장 규모 기준과 해고 제한의 적용 범위",
-"qs":[
-"5인 미만 사업장으로 규모를 줄이는 것은 해고 제한의 적용을 피하려는 정당한 경영 판단인가, 아니면 법의 취지를 우회하는 것인가?",
-"사업장 규모 기준이 해고 보호의 범위를 정할 때 어떤 기준이 가장 공정한가?",
-"근로자 수가 적은 사업장에서도 해고 요건을 동일하게 적용해야 하는가, 아니면 차등을 두어야 하는가?"
-]
-}
-},
-{
-"id":"54227b9e78",
-"title":"전남광주 내년 생활임금 시급 1만3440원…최저임금 대비 125% 수준",
-"url":"https://news.google.com/rss/articles/CBMiX0FVX3lxTE9RRDdnMXpGWExCcnBIdmNXazFxZFZidm1mTnI3QjcwR1I4bzdQenZtVnk4YVBLejZsbUxMdldneWF2SHowMVVEUEI4ZzNqYm9ZdVc1VlZBYVRiSFlEN25n?oc=5",
-"outlet":"뉴스1",
-"via":"google",
-"date":"2026-11-02T09:36+09:00",
-"seen":"2026-11-07",
-"tags":[
-{
-"ch":3,
-"kw":[
-"최저임금"
-]
-}
-],
-"ai":{
-"link":"3장 · 최저임금과 생활임금의 기준 설정",
-"qs":[
-"생활임금을 최저임금보다 높게 정하는 것은 지역 노동시장과 임금 체계에 어떤 효과를 줄 것인가?",
-"지방자치단체가 생활임금을 정할 때 고려해야 할 가장 중요한 요소는 무엇인가?",
-"생활임금 적용 대상을 공공부문에 한정하는 것과 민간 확대 중 어느 방향이 더 바람직한가?"
-]
-}
-},
-{
-"id":"63b8e05cee",
-"title":"노동위원회는 적법, 법원은 부당해고… 우리은행 20년 계약직 판결 엇갈려",
-"url":"https://news.google.com/rss/articles/CBMiigFBVV95cUxQejRGTU9vb0J0X19vRHFrRks3Z0dNcm1NSzQ4X1I0cXMzNExod2NtMnpUdDdVRlB2XzVCSjNtWXR4emhXcjhaRnFDZlduWGNYeXYzUXBPdm9yNGhpRng4dk9pMkdoLXpOREl0eVZVSEhwSW5rdXhrdzNjVmVWR0E5ZlFWSm1LSklzLWfSAZ4BQVVfeXFMTmt4amFCYzV0UGlvQk1XS1g5MkhSMS1kWWc3WU9nUFlreHQ3S1dfQzB1MXhsaWFXNkJ3Y0tjemtZVGR0czdWRVp0MWhlTnNNbU5yZEE3YkZCd0JIZWZFQmQ0enZoQ2Q1ekxONTljVTQxT2dFZkE3YmhDdFU0QTlBdlJQbHQxWmhGakZUUDEzYnNUSWx2UEtjSUsxTDRvN2c?oc=5",
-"outlet":"Chosunbiz",
-"via":"google",
-"date":"2026-11-02T09:04+09:00",
-"seen":"2026-11-07",
-"tags":[
-{
-"ch":6,
-"kw":[
-"노동위원회",
-"부당해고",
-"해고"
-]
-}
-],
-"ai":{
-"link":"3장 · 기간제 계약의 반복 갱신과 부당해고 판단",
-"qs":[
-"같은 사안을 두고 노동위원회와 법원의 판단이 엇갈릴 때, 어느 쪽 판단을 더 존중해야 하는가?",
-"장기간 반복 갱신된 계약직 근로자의 고용 기대는 어떤 기준으로 보호받아야 하는가?",
-"계약 기간을 정해 둔 근로자의 해고를 판단할 때 계약 형식과 실제 근로 관계 중 무엇을 중심으로 봐야 하는가?"
-]
-}
-},
-{
-"id":"a50a5ddeec",
-"title":"65세 정년연장 연내 입법 속도…내년 퇴직 1967년생은?",
-"url":"https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3S2Vickx1V05RamItZW85eGZTY0ZDbGNsQmlLV3NYWXdoODlUbXp4Um81YXA2OWI2YkppNE4xOVUwckVZVlIyNDFZM1RYTkFWblNFNVF3?oc=5",
-"outlet":"헤럴드경제",
-"via":"google",
-"date":"2026-11-02T08:31+09:00",
-"seen":"2026-11-07",
-"tags":[
-{
-"ch":6,
-"kw":[
-"정년"
-]
-}
-],
-"ai":{
-"link":"5장 · 정년 연장과 세대별 고용 기회",
-"qs":[
-"정년을 연장할 때 청년 신규 채용과 기존 고령 근로자 고용의 균형은 어떻게 맞출 수 있는가?",
-"정년 연장의 적용 시점을 세대별로 나누는 방식은 공정한가?",
-"정년 연장에 따른 임금 조정은 노사 중 누가, 어떤 방식으로 결정해야 하는가?"
-]
-}
-},
-{
-"id":"f74c5dd811",
-"title":"산업인력공단, AI·디지털 전환 속도…청년 일자리·국가자격 신뢰 높인다",
-"url":"https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ZV2h2VV9oZllfNFBoVTduZWZYdHp3YklNVFFZXzlzclVDajhRVDBGdm8xTUNCbXNSYkVXMjRRWXZ0X1hLalJuckhGblZOOG5xMmRKYzYwNlpnLUJ1bkJnOQ?oc=5",
-"outlet":"아시아경제",
-"via":"google",
-"date":"2026-11-02T07:52+09:00",
-"seen":"2026-11-07",
-"tags":[
-{
-"ch":1,
-"kw":[
-"디지털 전환",
-"청년 일자리"
-]
-}
-],
-"ai":{
-"link":"1장 · 디지털 전환과 청년 고용 환경 변화",
-"qs":[
-"AI와 디지털 전환이 청년 일자리에 미치는 영향을 줄이기 위해 가장 먼저 필요한 정책은 무엇인가?",
-"국가자격 제도가 디지털 전환기의 고용 신뢰를 높이려면 어떻게 바뀌어야 하는가?",
-"직업교육기관과 기업 중 누가 디지털 역량 교육을 주도해야 하는가?"
-]
-}
-},
-{
-"id":"6241cb4948",
-"title":"[영상] 정규직 꿈꾸며 이 악물고 버텼는데…기간제 노동자 단 ‘15%만’ 전환됐다",
-"url":"https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Qcng3WjNSWXprQXZqZW9aczctMnVDQ29OYXpaeDByUlg5bnBqNU9WVFNDMlZfYlhZaF85LXE2MnM2LVhuaVdjc1AyN01Md05Sc2c?oc=5",
-"outlet":"서울경제",
-"via":"google",
-"date":"2026-11-02T07:24+09:00",
-"seen":"2026-11-07",
-"tags":[
-{
-"ch":2,
-"kw":[
-"기간제"
-]
-}
-],
-"ai":{
-"link":"3장 · 기간제 근로자의 정규직 전환 실태",
-"qs":[
-"기간제 근로자의 정규직 전환율이 낮은 원인은 제도 설계에 있는가, 사업장 운영에 있는가?",
-"정규직 전환을 의무화하는 방식과 자율에 맡기는 방식 중 어느 쪽이 근로자에게 더 유리한가?",
-"전환되지 못한 기간제 근로자에게 어떤 보호 장치가 필요한가?"
-]
-}
-},
-{
-"id":"71027de417",
-"title":"대형 로펌, 파트너 변호사 정년 연장 고심…베테랑 인재 확보와 세대교체 갈등",
-"url":"https://news.google.com/rss/articles/CBMicEFVX3lxTE1sOHFpaXFNdnNIaWtuSlJHRERaOTFoNUpFRGwwVlZ6dkhVQlVRUzRTXzM2WFZvQUVGUlEyNjJ0cnlrQ2Z4dTc3WjRKcTQxYktXQVJVeU9vRF9tUmN3RTcyX0hyMzRPeE5jLTdPY2N4T1U?oc=5",
-"outlet":"한국강사신문",
-"via":"google",
-"date":"2026-11-02T07:21+09:00",
-"seen":"2026-11-07",
-"tags":[
-{
-"ch":6,
-"kw":[
-"정년"
-]
-}
-],
-"ai":{
-"link":"5장 · 파트너 정년과 세대교체 갈등",
-"qs":[
-"전문직 조직에서 베테랑 인재 확보와 세대교체 중 어느 쪽에 우선순위를 두어야 하는가?",
-"파트너 정년을 연장할 때 성과 평가와 보수 체계는 어떻게 설계해야 하는가?",
-"고객 관계를 가진 고연차 구성원의 퇴직 문제는 조직이 어떻게 관리해야 하는가?"
-]
-}
-},
-{
-"id":"8090c167c8",
-"title":"방송가 파고든 AI, 일자리 감소·저작권 침해 우려도…공존 해법은",
-"url":"https://news.google.com/rss/articles/CBMiYEFVX3lxTFA2b3JzTm1iWmVuNXBicWd6R3hvVkhFLUIwc2VUbXZuUnIzVlU4dmRsT3M3OHR2TUxsb3NJYzVBNU5kTURTenA4NkJRX2txV1AtQzBjWVc0dHJzNktqemE4TQ?oc=5",
-"outlet":"뉴스1",
-"via":"google",
-"date":"2026-11-02T07:00+09:00",
-"seen":"2026-11-07",
-"tags":[
-{
-"ch":1,
-"kw":[
-"AI 일자리"
-]
-}
-],
-"ai":{
-"link":"1장 · 기술 변화가 고용과 권리에 주는 영향",
-"qs":[
-"AI 도입으로 줄어드는 일자리와 새로 생기는 일자리 사이에서 노사는 어떤 역할을 맡아야 하는가?",
-"창작 노동자의 저작권 보호와 기술 활용을 함께 얻으려면 어떤 제도 설계가 필요한가?",
-"방송사가 AI를 도입할 때 노동자와 어떤 방식으로 협의해야 하는가?"
-]
-}
-},
-{
-"id":"35c28e675c",
-"title":"‘입사 전 채용 취소’부터 ‘퇴사자 징계’까지…채용에서 퇴직까지 법률 실무[Q&A]",
-"url":"https://news.google.com/rss/articles/CBMib0FVX3lxTE5neUJQWV9BQnNnNGtIVTRXa2VVSlM0LVVFd3pSVDVPZnFzOGNHdzdleWFQUVFhV1Q1MERVaElmM2ZkOGFpTEdMdlNJRkxDak83TWtubkNvYVdMN3hfdlRtNTg5WERpT0F4M2QxamtqNA?oc=5",
-"outlet":"월간노동법률",
-"via":"google",
-"date":"2026-11-02T07:00+09:00",
-"seen":"2026-11-07",
-"tags":[
-{
-"ch":5,
-"kw":[
-"채용"
-]
-},
-{
-"ch":6,
-"kw":[
-"징계"
-]
-},
-{
-"ch":3,
-"kw":[
-"근로기준법"
-]
-}
-],
-"ai":{
-"link":"6장 · 채용 취소와 퇴사자 징계의 실무 쟁점",
-"qs":[
-"입사 전 채용을 취소하는 것과 입사 후 해고하는 것은 법적으로 어떻게 다르게 취급되어야 하는가?",
-"퇴사한 근로자에게 징계를 할 수 있는 범위는 어디까지인가?",
-"채용 단계부터 퇴직까지 일관된 인사 절차를 만드는 데 가장 큰 걸림돌은 무엇인가?"
-]
-}
-},
-{
-"id":"ff65853f2c",
-"title":"베테랑 변호사·고객 함께 떠날라…로펌들 '파트너 정년연장' 고심",
-"url":"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XdDFxUUhnODdvZ1ZSeE4wNEg0dDFKOWtJXzhYd2xubXhSUjBfS19Sc21HQXdUcEpXajJ5Rm1PR1ZpWTVGZVM3cElvWE9EXzRINlRZcVZRclc4TXfSAWBBVV95cUxPOWNoa0V4S0lSakdob3lsYks0ZXQzUjhKSlR1WklwT2paYWhkSi1uZUc4T1dsMFdwYU55QTlib3FnWkF6SXFEaHNDdWxPMUVjeXFNR1NONVdXeTgySnh0Yzg?oc=5",
-"outlet":"연합뉴스",
-"via":"google",
-"date":"2026-11-02T07:00+09:00",
-"seen":"2026-11-07",
-"tags":[
-{
-"ch":6,
-"kw":[
-"정년"
-]
-}
-],
-"ai":{
-"link":"5장 · 전문직 파트너의 정년 연장 논의",
-"qs":[
-"로펌이 파트너 정년을 연장하면 조직의 신진 구성원에게 어떤 영향이 생기는가?",
-"베테랑 변호사가 고객과 함께 이탈하는 위험을 줄이려면 어떤 보상 구조가 필요한가?",
-"정년 연장 여부를 결정할 때 파트너 간 이해관계는 어떻게 조정되어야 하는가?"
-]
-}
-},
-{
-"id":"c34663c9dc",
-"title":"정년 뒤 연금까지 3년…재취업 61% 임시·일용직",
-"url":"https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xc1Z6QXlRQlpIb3ppWk1TaGNEb2d0UlNhSjI5ZEZwai1rT1ZrWHBmWXY2eVlVTGN4S2VqaVpjd1dhUEk0UEhZTk5RNkNJRGJNUkc3cE5IU2tIdw?oc=5",
-"outlet":"경북매일",
-"via":"google",
-"date":"2026-11-02T06:32+09:00",
-"seen":"2026-11-07",
-"tags":[
-{
-"ch":6,
-"kw":[
-"정년"
-]
-}
-],
-"ai":{
-"link":"4장 · 정년 이후 연금 공백과 고용 형태",
-"qs":[
-"정년 이후 연금 수급 전까지의 소득 공백은 누가 책임져야 하는가?",
-"재취업 근로자가 임시·일용직에 많이 몰리는 원인은 무엇이라고 보는가?",
-"고령 근로자의 재취업 지원에서 사회보험과 고용서비스 중 무엇이 더 중요한가?"
-]
-}
-},
-{
-"id":"22500ca751",
-"title":"김준영 위원장 단식 중단, LS전선 노조탄압 논란은 지속",
-"url":"https://news.google.com/rss/articles/CBMicEFVX3lxTFBoZHpmTnVXWlpBZ2hRUXoxWVpaeFRlS3pyeVV0dzZzREhHWjQ4cXU0UkJkNTVGVWFIWC1kU3d0aXV6OHFMWk1hLWhTMTZkT09VR3dYNUZ5UzkxbURmUGdJbjZndjJ2bGxnYjZDbGR0cXc?oc=5",
-"outlet":"매일노동뉴스",
-"via":"google",
-"date":"2026-11-02T06:30+09:00",
-"seen":"2026-11-07",
-"tags":[
-{
-"ch":8,
-"kw":[
-"부당노동행위"
-]
-},
-{
-"ch":10,
-"kw":[
-"노조탄압"
-]
-}
-],
-"ai":{
-"link":"8장 · 노동조합 활동과 사용자의 대응",
-"qs":[
-"노조 간부의 단식과 같은 항의 행동은 노사 교섭을 촉진하는가, 갈등을 키우는가?",
-"노조 탄압 논란이 있을 때 노동위원회와 사법기관은 어떤 역할을 해야 하는가?",
-"노조 활동을 보호하기 위해 사용자에게 어떤 의무를 부과해야 하는가?"
-]
-}
-},
-{
-"id":"47235cc750",
-"title":"[K-양극화 막을 노동정책 ⑤] 노란봉투법 현장 안착을 위한 몇 가지 제언",
-"url":"https://news.google.com/rss/articles/CBMicEFVX3lxTE9zaXFFaTBTemxvLTNFbDFRcUo4T3poSzVQVjRNNUtTWVc5a09wbnFjRUVBbkUyUVF4VUUzTVFpa0tUN2NnbTd6OV9Jb3A4YTFrX3I0bGwza05aVVFBYXh6TGgwb2ZacEFsOTkyZzV5RnI?oc=5",
-"outlet":"매일노동뉴스",
-"via":"google",
-"date":"2026-11-02T06:30+09:00",
-"seen":"2026-11-07",
-"tags":[
-{
-"ch":9,
-"kw":[
-"노란봉투법"
-]
-}
-],
-"ai":{
-"link":"9장 · 원청의 사용자성과 하청 교섭",
-"qs":[
-"원청이 하청 노동자의 노동조건에 어느 범위까지 책임을 져야 하는가?",
-"하청 노동자가 원청과 교섭할 수 있게 하면 노사관계에 어떤 변화가 생기는가?",
-"노란봉투법이 현장에 안착하려면 어떤 준비가 가장 먼저 필요한가?"
-]
-}
-},
-{
-"id":"087535e8e4",
-"title":"취약계층 사회보험 지원 줄이는 노동부 예산안",
-"url":"https://news.google.com/rss/articles/CBMicEFVX3lxTE9UcFFjUm8yRXU4NWs4dmNfSGRCeGplOHRxbnRCZGdpZ2pGMlVWclBsdEsybEJ4ZldLaEUwX0VmNTJBWVNsdWRmTHpBSWV0RUY5cmFYZjVpVExVY05MMXp5MllRWE82UjZXWlVMbkV0aTE?oc=5",
-"outlet":"매일노동뉴스",
-"via":"google",
-"date":"2026-11-02T06:30+09:00",
-"seen":"2026-11-07",
-"tags":[
-{
-"ch":4,
-"kw":[
-"고용보험"
-]
-}
-],
-"ai":{
-"link":"4장 · 취약계층의 사회보험 지원과 정부 예산",
-"qs":[
-"취약계층 사회보험 지원을 줄이는 예산 편성은 어떤 노동자 집단에 가장 큰 영향을 주는가?",
-"사회보험 지원의 우선순위를 정할 때 어떤 기준을 적용해야 하는가?",
-"정부 예산 감축을 대신할 재원 마련 방식은 무엇이 있는가?"
-]
-},
-"orig":"https://www.labortoday.co.kr/news/articleView.html?idxno=237518",
-"chk":1,
-"img":"https://cdn.labortoday.co.kr/news/thumbnail/202611/237518_115750_5000_v150.jpg"
-},
-{
-"id":"780b66bfb0",
-"title":"정년 후 연금까지 3년 '소득 절벽'…재취업 60% 임시·일용직",
-"url":"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSdjhlM0JiaTY0UjJOaEs0QS1YY3pENWFwQUEwLVRqWXhKRzB5SGdqSFhCSUFLWWVtSGxTdGVIVlgxYk9PMDJTM3NqZHp1UFhEWGNkbTg3SnItMVHSAWBBVV95cUxORUlVVHFBVHBVRVRYNEtLbk85NnY5NnZtSHRfc0VTWmRSMVRCMEhlZVpkMUkxblZVbV9PWDljSHdvaXJ0M0UzWEtkQzVqNWVGUTd2ZXduTU00RGw0TllNZWw?oc=5",
-"outlet":"연합뉴스",
-"via":"google",
-"date":"2026-11-02T06:11+09:00",
-"seen":"2026-11-07",
-"tags":[
-{
-"ch":6,
-"kw":[
-"정년"
-]
-}
-],
-"ai":{
-"link":"5장 · 정년 이후 재취업과 소득 공백",
-"qs":[
-"정년 후 연금 수급까지의 공백기를 메우기 위해 기업과 정부가 나눠 져야 할 역할은 무엇인가?",
-"재취업 시 임시·일용직에 머무르는 근로자를 정규 고용으로 연결하려면 무엇이 필요한가?",
-"고령 근로자의 소득 절벽을 줄이는 방법으로 임금피크제와 재고용 중 어느 쪽이 나은가?"
-]
-}
-},
-{
-"id":"d2fddafe67",
-"title":"AI가 일자리 뺏는다더니…월 3000만원 버는 새 직업도 생겼다",
-"url":"https://news.google.com/rss/articles/CBMibEFVX3lxTE9Qc3FrQ2djeVR6dHVSd0JzQjdPb3dQZFEyd1Q1ajhSWWlhMVJDV3ZKQXJmWVktZFJaYmNYVmVjYWNWX0pKRzhBRUVSRXhXZnNmdEVxaW1YRWNMOXg2Q3pWalVHNE5jb2dVYmlUdtIBckFVX3lxTE40bVViS0RYMWt0S2ptdUJ4TndpbjFZOFY0QldxbXRwLUw5azhaS1JmOTFvYy1lX0RueGRTNlMzMWE4U05RRWVPRlY2dXJwNnhvYml5WjhVME81dmJkVzNCY1U1a0NFalNoOXZEVE1aeF91UQ?oc=5",
-"outlet":"머니투데이",
-"via":"google",
-"date":"2026-11-02T05:40+09:00",
-"seen":"2026-11-07",
-"tags":[
-{
-"ch":1,
-"kw":[
-"AI 일자리"
-]
-}
-],
-"ai":{
-"link":"1장 · AI 확산이 만드는 새로운 직업과 고용 구조",
-"qs":[
-"AI가 기존 일자리를 줄이는 동시에 높은 소득의 새 직업을 만든다면, 그 이익은 누구에게 돌아가야 하는가?",
-"새로 생긴 고소득 직업에 접근할 수 있는 기회는 어떻게 공평하게 열 수 있는가?",
-"기술 변화로 직업이 바뀔 때 노동자의 전환을 지원하는 책임은 누구에게 있는가?"
-]
-}
-},
-{
-"id":"18a9aad6c5",
-"title":"(29) 정년연장②",
-"url":"https://news.google.com/rss/articles/CBMibEFVX3lxTE5OMC16WVJmUHo4YzRNNk5Ldk4zaU5LSDdOX1J1TEpxTURVcVpRb3EwNlM0MTByaF9CX0RFNnd2cjBDZGJtZEJvX3JpOFdlU25LNUhmUHFsNVNUcnpZWG9zM3hPYW9acW5VdEhRRQ?oc=5",
-"outlet":"기계설비신문",
-"via":"google",
-"date":"2026-11-02T05:00+09:00",
-"seen":"2026-11-07",
-"tags":[
-{
-"ch":6,
-"kw":[
-"정년"
-]
-}
-],
-"ai":{
-"link":"5장 · 정년연장의 쟁점 정리",
-"qs":[
-"정년연장이 청년 고용과 기업 인건비에 미치는 영향을 어떻게 비교해 볼 수 있는가?",
-"정년연장을 도입할 때 노사가 가장 먼저 합의해야 할 사항은 무엇인가?",
-"정년연장 대신 다른 고령 고용 정책을 선택한다면 어떤 대안이 있는가?"
-]
-}
-},
-{
-"id":"6dbff9598d",
-"title":"(29) 도급 시 안전보건 확보의무",
-"url":"https://news.google.com/rss/articles/CBMibEFVX3lxTE92TzA2RFkzYnZwVW9CeTFvUFdqUjdKZkQzVTZpQmpBRTNzRWJhZkJqR3NnajRXSGwxY2dVa09sMUVSYkpkZkZmYXhCLTlZZFpqY201WDNYZ0owc1ZkZ0pHaTF6SllwcERyclZPQw?oc=5",
-"outlet":"기계설비신문",
-"via":"google",
-"date":"2026-11-02T05:00+09:00",
-"seen":"2026-11-07",
-"tags":[
-{
-"ch":5,
-"kw":[
-"전보"
-]
-},
-{
-"ch":9,
-"kw":[
-"노란봉투법"
-]
-}
-],
-"ai":{
-"link":"9장 · 도급 관계에서 원청의 안전보건 책임",
-"qs":[
-"도급 작업의 안전보건 책임을 원청과 수급인 중 누가 어느 범위까지 져야 하는가?",
-"원청이 안전보건을 확보하기 위해 현장에 개입하는 정도는 어디까지 허용되어야 하는가?",
-"도급 구조에서 발생하는 안전사고를 줄이기 위해 노사 협의는 어떤 역할을 할 수 있는가?"
-]
-}
-},
-{
-"id":"0cb44d6cfe",
-"title":"“늦게 왔네?” 출근 시간 물었다가…직장 상사 직장 내 괴롭힘 판단 나왔다",
-"url":"https://news.google.com/rss/articles/CBMiUkFVX3lxTE9JWGZ5UnpvS2lGdXkzRERVQlZsb0lBcFRIMjlQSkNSTXZGUzBxSENsRFlyeEREMFRweWFJRGlvS1Z6VXNvak92dGVEZFYyN0tOZFHSAVNBVV95cUxPeVU3VDdJZlpkQ3pwV2JhcG5tRlljallqYy1Nd0lvUy1JUXNrY29Ob2drbU02bkQzWVl0TWpHUUdPREZhS3h1U1JXbXk4dlVpNFNRMA?oc=5",
-"outlet":"서울경제",
-"via":"google",
-"date":"2026-11-02T01:00+09:00",
-"seen":"2026-11-07",
-"tags":[
-{
-"ch":5,
-"kw":[
-"직장 내 괴롭힘",
-"괴롭힘"
-]
-}
-],
-"ai":{
-"link":"6장 · 직장 내 괴롭힘의 판단 기준",
-"qs":[
-"출근 시간을 묻는 행위가 직장 내 괴롭힘이 되는지 판단할 때 무엇을 가장 중요하게 봐야 하는가?",
-"상사의 질문이 업무상 필요에서 나온 것인지 괴롭힘인지 구분하는 기준은 무엇인가?",
-"직장 내 괴롭힘 판단에서 행위자의 의도와 피해자의 체감 중 어느 쪽에 더 무게를 두어야 하는가?"
-]
-}
-},
-{
-"id":"638450f3fb",
-"title":"휴가의 마지막 날인 노동절, 그리고 미국의 현실",
-"url":"https://news.google.com/rss/articles/CBMiSEFVX3lxTFBDM0x6ajkwdlBCYjJpanVKcmNCUlZwNU80WGlMaFZVZDhHQ3h0enFOelB4VDdPVWszdk9jUFRnV05mVTBYZnJteQ?oc=5",
-"outlet":"국민뉴스",
-"via":"google",
-"date":"2026-11-01T23:42+09:00",
-"seen":"2026-11-07",
-"tags":[
-{
-"ch":7,
-"kw":[
-"노동절"
-]
-},
-{
-"ch":11,
-"kw":[
-"미국"
-]
-}
-],
-"ai":{
-"link":"7장 · 노동절의 역사와 노동운동의 가치",
-"qs":[
-"노동절을 휴가로 쉬는 것과 노동운동의 기념일로 기억하는 것 중 어느 쪽이 노동자의 권리 인식에 더 도움이 되는가?",
-"미국의 노동절 현실이 한국의 노동운동과 고용관계에 주는 시사점은 무엇인가?",
-"노동운동이 현재의 노동 현실을 바꾸는 데 가장 효과적인 방식은 무엇이라고 보는가?"
-]
-}
-},
-{
-"id":"8af40afd93",
-"title":"경남 노란봉투법 '교섭 범위' 장기 대치",
-"url":"https://news.google.com/rss/articles/CBMiakFVX3lxTE5YNV9XZHUyWXByaVFyNUMzLTM4aXNhUzdHdTBDRVI5blVyN3YzWVhJWF9KVndoaHBXQ0VYRjY1X0cyNlVkQWYwaU1pZW9KQXZURWE3ZF9ERGNFZmREMFg4bTZTUk1vck5GaWc?oc=5",
-"outlet":"경남매일",
-"via":"google",
-"date":"2026-11-01T21:07+09:00",
-"seen":"2026-11-07",
-"tags":[
-{
-"ch":9,
-"kw":[
-"노란봉투법",
-"교섭"
-]
-}
-],
-"ai":{
-"link":"9장 · 원청의 교섭 범위와 하청 노동자 교섭",
-"qs":[
-"노란봉투법에서 말하는 교섭 범위를 원청과 하청 중 어디까지 넓혀야 하는가?",
-"교섭 범위가 길게 대치될 때 노사 중 어느 쪽이 더 많은 비용을 감수해야 하는가?",
-"교섭 범위를 법으로 정하는 방식과 노사 자율에 맡기는 방식 중 무엇이 고용관계 안정에 도움이 되는가?"
-]
-},
-"orig":"https://www.gnmaeil.com/news/articleView.html?idxno=597694",
-"chk":1
-},
-{
-"id":"b02fef6cba",
-"title":"직업계고 현장실습생 산재 느는데…안전교육은 ‘형식적’",
-"url":"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkbjl3aUlQN3RDV2xQUWR4aFZzU0FtNzlReldDa282UXp6VUZnaEJwaEUyN3o0Q0c1cG5jRE5JUW8yZWhWWHBTSE84amhQOG1JdTFHUXRqSDR6d9IBX0FVX3lxTE5tZlBmcWhrWWFmRURwa0hYbm1xQ0pocFRON1NwWkRLWm5ZOUxvNVQ0Zk81U2RXTkRfYUdDOVRjcGxHS1p1YW4xeFlNNEtYSFV5T19WaUtlM3R5UGxlN09Z?oc=5",
-"outlet":"경향신문",
-"via":"google",
-"date":"2026-11-01T21:06+09:00",
-"seen":"2026-11-07",
-"tags":[
-{
-"ch":4,
-"kw":[
-"산재"
-]
-}
-],
-"ai":{
-"link":"4장 · 산재보험과 현장실습생의 안전 보호",
-"qs":[
-"현장실습생의 산재를 줄이려면 학교, 기업, 정부 중 누가 가장 큰 책임을 져야 하는가?",
-"안전교육이 형식적으로 흐르는 원인은 교육 내용에 있는가, 제도 운영에 있는가?",
-"현장실습생을 근로자로 볼지 학습자로 볼지에 따라 보호 수준은 어떻게 달라져야 하는가?"
-]
-}
-},
-{
-"id":"ec63a50070",
-"title":"\"애는 남편에게 보라 해\"…법원 \"직장 내 괴롭힘\"",
-"url":"https://news.google.com/rss/articles/CBMihwFBVV95cUxQVzRwY3lSRktYUlR5eklXVFVQOTdOVzIzbFJBYXlmd1p0WWIxZHhWdTZLdVR2U0pWNFkxZGhyUnNnTElhdkUyaTJLdTBTUEZaNlBiMWoxQWZOWnVhZHM1RFNhWkV1VnhFb2gxWEdmcDdadnhTRm5jclpzX1ZQdjUxb0pxNW1QOUU?oc=5",
-"outlet":"조선일보",
-"via":"google",
-"date":"2026-11-01T21:06+09:00",
-"seen":"2026-11-07",
-"tags":[
-{
-"ch":5,
-"kw":[
-"직장 내 괴롭힘",
-"괴롭힘"
-]
-}
-],
-"ai":{
-"link":"6장 · 직장 내 괴롭힘의 판단 기준",
-"qs":[
-"업무 지시나 개인사 관련 발언이 직장 내 괴롭힘으로 인정되려면 무엇을 기준으로 봐야 하는가?",
-"가해자의 의도와 피해자의 느낌 중 어느 쪽에 무게를 두어야 하는가?",
-"회사가 가족 문제를 언급한 상황에서 사용자 책임은 어디까지 인정되어야 하는가?"
-]
-}
-},
-{
-"id":"11894c9fad",
-"title":"민주당 지도부, 예산·입법 과제 논의‥\"초광역특구 노동특례 '사회적 대화'\"",
-"url":"https://news.google.com/rss/articles/CBMieEFVX3lxTE5pQXk2a1kySi1NOUJVVTl4dU9Zck5NanpEelU2SVJOVElWUDlZSmg4ZXpvcFBsdGlzZjNXeU5XclY3eXFIRjdNY3VLUW9NNFpBOXk0b3RzUmJlT19MbGRtaWxWcGpCTHZKZElWUWRZSXdhZXdzREVTT9IBeEFVX3lxTE9SUnlzQi00dUx0OHVCMDg2LU9WRzN3ZGxXMmdKb245NGROUDA3LWV2RUNuLWNocTA4VUFkNG1aWjNwSFJWMl9zV2VLWE8ycGFYWUpCVUJ4VmR2SXMxRFpUeEUwTVAzMmZ0Y2tvWW1SeTdvc1ZXWmZadw?oc=5",
-"outlet":"MBC 뉴스",
-"via":"google",
-"date":"2026-11-01T20:59+09:00",
-"seen":"2026-11-07",
-"tags":[
-{
-"ch":7,
-"kw":[
-"사회적 대화"
-]
-}
-],
-"ai":{
-"link":"7장 · 사회적 대화와 고용관계시스템",
-"qs":[
-"초광역특구에서 노동 특례를 도입할 때 사회적 대화는 어떤 역할을 해야 하는가?",
-"법령을 바꾸지 않고 운영으로 해결하는 방식은 노동자 보호에 충분한가?",
-"노동 특례 논의에 노동조합과 사용자 단체는 어느 단계부터 참여해야 하는가?"
-]
-}
-},
-{
-"id":"551dc498ab",
-"title":"김태형 경기도의원, 피지컬 AI 대전환 선포식 참석해 일자리 보호 및 산업 경쟁력 강조",
-"url":"https://news.google.com/rss/articles/CBMickFVX3lxTE1SRUE2NTZfdU1EMkNNajRCOE52RUJLUEp3VXBBa1RQSDVsR1hCaEg1MDc5N0kzeXZLSkRCN1FtWXRNSk5GRkZSQTNfTTdGS3MyaWEwZmFUVzFWWFhaQ01TMG9ERzQ5UnRra3JUTm1CeFppQQ?oc=5",
-"outlet":"더코리아",
-"via":"google",
-"date":"2026-11-01T20:10+09:00",
-"seen":"2026-11-07",
-"tags":[
-{
-"ch":1,
-"kw":[
-"AI 일자리"
-]
-}
-],
-"ai":{
-"link":"1장 · 기술 변화와 고용관계의 변화",
-"qs":[
-"피지컬 AI 도입으로 사라지는 일자리를 보호하기 위해 노사는 무엇을 함께 준비해야 하는가?",
-"산업 경쟁력 강화와 일자리 보호가 충돌할 때 어느 쪽을 우선해야 하는가?",
-"기술 전환기에 재교육과 고용 유지 중 어떤 정책 수단이 더 효과적인가?"
-]
-}
-},
-{
-"id":"ebd8b9168c",
-"title":"룰라의 결선 역전승, 한국 노동정치에 무엇을 묻는가",
-"url":"https://news.google.com/rss/articles/CBMibkFVX3lxTE1DclBQVUxxNDBHbGt3OHhQb01IZ09hdGg5VC1YVkptbWtwRExxeExKVTZUUHNrTTNJd3pWT1ZJZEc0b29mN05RRG1XUW5GZHZ1Vzh0TTN5alh1RUI1eE5FYnQtNUFoSmN0NlAzUkh3?oc=5",
-"outlet":"미디어피아",
-"via":"google",
-"date":"2026-11-01T20:08+09:00",
-"seen":"2026-11-07",
-"tags":[
-{
-"ch":7,
-"kw":[
-"노동운동"
-]
-}
-],
-"ai":{
-"link":"7장 · 노동운동과 노동정치",
-"qs":[
-"노동정치에서 노동조합이 선거와 정당을 통해 영향력을 행사하는 것은 바람직한가?",
-"노동계의 정치적 성과는 조합원의 실질적 근로조건 개선으로 이어지는가?",
-"한국의 노동정치가 다른 나라에서 배울 점과 경계할 점은 무엇인가?"
-]
-}
-},
-{
-"id":"3255398cff",
-"title":"영혼이라도 팔아 취직하고 싶다 [강준만 칼럼]",
-"url":"https://news.google.com/rss/articles/CBMiZkFVX3lxTFB6eldQaC14ZV96RDVNVno5TXdzQ21hMjAwaGlIaWNUWlFqaHExRHgwT2x6cUVBWEpjNmFoX24wOEdqanY3U2JFdVFuLUF0eHRJblgzYkV6NUlQcTU3NDg0Y1lKY0tYZw?oc=5",
-"outlet":"한겨레",
-"via":"google",
-"date":"2026-11-01T19:21+09:00",
-"seen":"2026-11-07",
-"tags":[
-{
-"ch":2,
-"kw":[
-"비정규직"
-]
-}
-],
-"ai":{
-"link":"2장 · 고용형태 다양화와 청년 노동시장",
-"qs":[
-"청년이 취업을 위해 불안정한 일자리를 감수하는 현상은 개인의 선택인가 구조의 문제인가?",
-"청년 고용을 늘리기 위해 정규직 전환과 비정규직 보호 중 무엇을 우선해야 하는가?",
-"취업 압박이 근로계약의 공정성을 약화시키는 경우 국가는 어떻게 개입해야 하는가?"
-]
-}
-},
-{
-"id":"262092204b",
-"title":"[단독] 석화 구조조정 한파에...근로자 55%만 재취업",
-"url":"https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMY1VHZ0JDbXd1ZUlkZ2lPNEhmaFJXaHdHU3FSaFFNVldYend4aHdhcFo1VWx2TUdqT0ctZkM5S1h4TUxDNHFhclJ5TzVvZWV5Nmc?oc=5",
-"outlet":"매일경제 마켓",
-"via":"google",
-"date":"2026-11-01T18:45+09:00",
-"seen":"2026-11-07",
-"tags":[
-{
-"ch":6,
-"kw":[
-"구조조정"
-]
-},
-{
-"ch":4,
-"kw":[
-"고용보험"
-]
-},
-{
-"ch":10,
-"kw":[
-"구조조정"
-]
-}
-],
-"ai":{
-"link":"1장 · 산업 구조조정과 고용관계의 변화",
-"qs":[
-"구조조정으로 실직한 노동자의 재취업을 돕기 위해 기업과 정부의 책임은 각각 무엇인가?",
-"재취업률이 낮을 때 고용보험과 직업훈련 중 어디에 재정을 더 써야 하는가?",
-"구조조정 과정에서 노사 교섭은 고용 유지와 보상 중 무엇을 우선 다뤄야 하는가?"
-]
-}
-},
-{
-"id":"4fb7726d64",
-"title":"“몇 시에 출근했어?”…‘직장 내 갑질’일까?",
-"url":"https://news.google.com/rss/articles/CBMiXkFVX3lxTE8zWUNxdHdXOXFfVzhOeE5NLTRoWlE5a3prcjAxNmQxUHV4NUpPMTBVVzlGZmNLUlYwZ3N2M2Jvb1NDOGlsY2FqekY5M1ZBaUVmN3N2V1dHa0l4Q1dSOFHSAWNBVV95cUxOYXI2YUxIa0htR3pqclJ2MW9NcmotY0FwTmR4OFFMNVVncDZnc0pvMnE5WTZTSTF4eG5Sb05PZTVQSDF3MHdpY3pyOWprRTY4NjZMSVhXdmNyNmV2ekp6dHBYSlk?oc=5",
-"outlet":"채널A",
-"via":"google",
-"date":"2026-11-01T18:43+09:00",
-"seen":"2026-11-07",
-"tags":[
-{
-"ch":5,
-"kw":[
-"갑질"
-]
-}
-],
-"ai":{
-"link":"6장 · 직장 내 괴롭힘과 갑질의 판단",
-"qs":[
-"출근 시간을 묻는 행위는 업무상 필요인가 괴롭힘인가?",
-"같은 질문이라도 누가 어떤 맥락에서 하느냐에 따라 판단이 달라져야 하는가?",
-"직장 내 갑질을 예방하기 위해 관리자 교육과 신고 제도 중 무엇이 더 중요한가?"
-]
-}
 }
 ],
 "weekly":{
@@ -308664,7 +312540,7 @@
 }
 },
 "events":{
-"generated":"2026-12-16T18:41+09:00",
+"generated":"2026-12-17T11:01+09:00",
 "items":[
 {
 "id":"e81dd5bbf9",
@@ -312295,471 +316171,6 @@
 "chs":[
 2
 ]
-},
-{
-"id":"e1025f2dc6",
-"name":"안전보건공단, 디자인 접목 산업재해 예방 나서",
-"ids":[
-"19ff2847fd",
-"f0449efb8c"
-],
-"summary":"",
-"sumN":0,
-"first":"2026-12-03T10:33+09:00",
-"last":"2026-12-03T10:35+09:00",
-"chs":[
-4,
-5
-]
-},
-{
-"id":"e19d57faae",
-"name":"김천시공무원노조, 살해 협박 수사 촉구",
-"ids":[
-"771131fcec",
-"ba49119494"
-],
-"summary":"",
-"sumN":0,
-"first":"2026-12-03T10:23+09:00",
-"last":"2026-12-03T10:31+09:00",
-"chs":[
-10,
-9
-]
-},
-{
-"id":"e2748e3cae",
-"name":"삼성, 28년째 연말 이웃사랑 성금 500억 기탁",
-"ids":[
-"3ecc466635",
-"f67a6ca2b1",
-"5ad90470ea",
-"a6b82a4e27",
-"40f335a301",
-"24d6f53e61",
-"828d64a210",
-"406ce57866",
-"b5b5bde426",
-"901d621ae2",
-"dd7bee7ecb",
-"4b46e296c1",
-"f41a006b72",
-"f9536a19ee",
-"7ccc9d673f",
-"8ac6c36894",
-"cc66fc3fda",
-"6de734291a",
-"3b1b8800a1",
-"ef2ae68433",
-"04554123fd",
-"61256a7b1b",
-"48ca13943a",
-"8c8aa8089a",
-"c758c2bac1",
-"4d5a377f09",
-"7bddc4bdd4",
-"d147bc1f40",
-"f30f190365",
-"b9b8a8e754",
-"b987179548",
-"e62268b4f8",
-"07555e0f31",
-"73f3cc306a",
-"a2981d3afa"
-],
-"summary":"삼성이 28년째 연말 이웃사랑 성금 500억원을 사회복지공동모금회에 전달했다. 23개 관계사와 임직원 자발적 기부금이 더해졌으며, 성금은 청소년 교육과 사회적 약자 지원에 쓰인다.",
-"sumN":35,
-"first":"2026-12-01T12:00+09:00",
-"last":"2026-12-03T10:25+09:00",
-"chs":[
-12
-],
-"src":2,
-"sv":2,
-"concepts":[]
-},
-{
-"id":"e7d9917912",
-"name":"기업 347곳 노동시간 단축 참여, 야간노동 지원",
-"ids":[
-"9b98aff80c",
-"9d9431a0d4"
-],
-"summary":"",
-"sumN":0,
-"first":"2026-12-03T10:00+09:00",
-"last":"2026-12-03T10:00+09:00",
-"chs":[
-3
-]
-},
-{
-"id":"e7e3a1c496",
-"name":"경남도청공무원노조, 베스트·워스트 간부 선정",
-"ids":[
-"8609112494",
-"205cc96c64",
-"3da73980a3",
-"48a2cb24e3",
-"83b65ec990"
-],
-"summary":"",
-"sumN":0,
-"first":"2026-12-02T17:41+09:00",
-"last":"2026-12-03T09:54+09:00",
-"chs":[
-10,
-9
-]
-},
-{
-"id":"e53a2f8415",
-"name":"정부, 정년연장 법안 발의 존중·추진단 출범",
-"ids":[
-"f4c882b9da",
-"11ec45de69",
-"6bb0afd313",
-"e8fa8e70b6",
-"714d33c1ab",
-"0de47be680",
-"50e65511c6",
-"6bc73b31b2",
-"dbfb4eb21a",
-"414d33e4dc"
-],
-"summary":"",
-"sumN":0,
-"first":"2026-12-02T16:00+09:00",
-"last":"2026-12-03T09:38+09:00",
-"chs":[
-6,
-1
-]
-},
-{
-"id":"e0f2b9c136",
-"name":"부산교육청공무원노조, 학교 행정실 안전망 개편 촉구",
-"ids":[
-"dd99e4a7db",
-"508d67538b",
-"3569490d81"
-],
-"summary":"",
-"sumN":0,
-"first":"2026-12-02T12:13+09:00",
-"last":"2026-12-03T08:41+09:00",
-"chs":[
-10,
-9
-]
-},
-{
-"id":"e945bc809f",
-"name":"삼성전자 양대노조, 2027년 임단협 교섭 요구",
-"ids":[
-"946c3a08f1",
-"c73e02e602",
-"3064c665d9",
-"4b442fa0bc",
-"afd4cb46b5",
-"a7e62d5943",
-"c614d3b544",
-"d3dd506e76",
-"247841536b",
-"aaa202cfec",
-"742570b9ab",
-"06fa1992d9",
-"019a9f9652",
-"c51efeb49d",
-"c07891a0b3",
-"70d5f67f3e",
-"d6e3841c29",
-"4ae29b06d9",
-"d9ef5b68ed",
-"87c9415e93",
-"70fcfd2900"
-],
-"summary":"",
-"sumN":0,
-"first":"2026-12-01T08:01+09:00",
-"last":"2026-12-03T07:00+09:00",
-"chs":[
-9,
-8,
-12
-]
-},
-{
-"id":"e60d649e89",
-"name":"동군산병원, 방사선사 사망 잠정합의 무산",
-"ids":[
-"04d73e24d1",
-"32631bacaa",
-"ef08f8b7a4",
-"3ff242ff62"
-],
-"summary":"",
-"sumN":0,
-"first":"2026-12-01T15:03+09:00",
-"last":"2026-12-03T06:30+09:00",
-"chs":[
-5,
-9
-]
-},
-{
-"id":"e872861c11",
-"name":"고용노동부, 연속 야간근무 3일 이하 권고",
-"ids":[
-"2e4e9adc6c",
-"e2f10d3c14",
-"ab4be86b94",
-"fcdd44bc8f",
-"c815a74ca3",
-"4f84765d6c",
-"d23f676986",
-"6ef5f8cb53"
-],
-"summary":"",
-"sumN":0,
-"first":"2026-11-28T08:26+09:00",
-"last":"2026-12-03T06:30+09:00",
-"chs":[
-3,
-7,
-8
-]
-},
-{
-"id":"eab9db13f6",
-"name":"양대노총, ILO 190호 협약 비준 촉구",
-"ids":[
-"5ccedf3f84",
-"c045fc95a4"
-],
-"summary":"",
-"sumN":0,
-"first":"2026-12-02T19:13+09:00",
-"last":"2026-12-03T06:30+09:00",
-"chs":[
-11,
-5,
-2
-]
-},
-{
-"id":"e779454284",
-"name":"충북도의회·공무원노조, 상호존중 협약 체결",
-"ids":[
-"7a48a12782",
-"9402e0d4ec",
-"992d6428cb",
-"c41802961b",
-"00475d9af3",
-"f39d22ea29"
-],
-"summary":"",
-"sumN":0,
-"first":"2026-12-02T12:54+09:00",
-"last":"2026-12-03T05:06+09:00",
-"chs":[
-10,
-9
-]
-},
-{
-"id":"e72a2a12b2",
-"name":"여수시, 노사민정협의회 하반기 개최",
-"ids":[
-"5595a37f12",
-"26225cbfc5"
-],
-"summary":"",
-"sumN":0,
-"first":"2026-12-02T21:44+09:00",
-"last":"2026-12-03T01:54+09:00",
-"chs":[
-12
-]
-},
-{
-"id":"e19d51d1b3",
-"name":"강원교육청·전공노, 노사협의회 개최",
-"ids":[
-"30375ac237",
-"e436330cd8"
-],
-"summary":"",
-"sumN":0,
-"first":"2026-12-02T16:29+09:00",
-"last":"2026-12-03T00:02+09:00",
-"chs":[
-12,
-10
-]
-},
-{
-"id":"e9e07bd2b5",
-"name":"평택시·고용노동부, 건설현장 합동 안전점검",
-"ids":[
-"2853cd3c0a",
-"49b072933a",
-"1b115c1024",
-"0eb2cbff77",
-"b1e074376f",
-"df7a2a17e2",
-"339767741f",
-"065e880bf2",
-"3c5152ad3d"
-],
-"summary":"",
-"sumN":0,
-"first":"2026-12-02T11:28+09:00",
-"last":"2026-12-02T23:19+09:00",
-"chs":[
-4
-]
-},
-{
-"id":"e2d6ef5de0",
-"name":"헌재, 노조 제3자 개입 금지 조항 위헌 결정",
-"ids":[
-"8ff3d44faf",
-"361243a213",
-"4fe3a5f91a",
-"5150a5488d",
-"0324af5718",
-"4e59e6da61"
-],
-"summary":"",
-"sumN":0,
-"first":"2026-11-26T17:30+09:00",
-"last":"2026-12-02T21:41+09:00",
-"chs":[
-9,
-11,
-8
-]
-},
-{
-"id":"e160ab648b",
-"name":"산업안전보건공단, 안전혁신 어워즈 개최",
-"ids":[
-"14549f7e77",
-"ad45cac734",
-"f8bb5c3395",
-"be84eee666",
-"6a64032601",
-"baa4c130b9",
-"df782a3e31",
-"3dc18fca92",
-"8174815752",
-"ffe113f9d0",
-"6c63a2fe82",
-"fd7f8c0a9c"
-],
-"summary":"",
-"sumN":0,
-"first":"2026-12-01T18:44+09:00",
-"last":"2026-12-02T21:06+09:00",
-"chs":[
-4,
-5
-]
-},
-{
-"id":"eaefa0b400",
-"name":"언론·방송 프리랜서 노동자, 노동청에 근로자성 진정",
-"ids":[
-"80664c9ecb",
-"8f9c9eb6be"
-],
-"summary":"",
-"sumN":0,
-"first":"2026-12-02T14:54+09:00",
-"last":"2026-12-02T19:50+09:00",
-"chs":[
-3,
-2
-]
-},
-{
-"id":"e2e845de17",
-"name":"조이웍스 노조, 호카 판권 공정위 조사 촉구",
-"ids":[
-"b44f6e81a0",
-"3deb9f9b80",
-"fcb73cafc8"
-],
-"summary":"",
-"sumN":0,
-"first":"2026-12-02T17:28+09:00",
-"last":"2026-12-02T19:43+09:00",
-"chs":[
-11
-]
-},
-{
-"id":"e3a4ded3fe",
-"name":"강원랜드, 채용형 인턴 부당해고 판결",
-"ids":[
-"956c07ab9d",
-"7aae5f2abb",
-"1772d89a41",
-"59e4ab9164",
-"a839bc3b86",
-"49549bda74"
-],
-"summary":"",
-"sumN":0,
-"first":"2026-11-29T09:00+09:00",
-"last":"2026-12-02T19:27+09:00",
-"chs":[
-6,
-5,
-3
-]
-},
-{
-"id":"e9c70e968d",
-"name":"포드, 독일 자동차 생산 중단 발표",
-"ids":[
-"532331e0fd",
-"2fb97c6c4e",
-"984a9546cb",
-"256e2a3281",
-"81325cdaa1"
-],
-"summary":"",
-"sumN":0,
-"first":"2026-12-02T01:57+09:00",
-"last":"2026-12-02T19:03+09:00",
-"chs":[
-11,
-12
-]
-},
-{
-"id":"e2e573225b",
-"name":"양산시·공무원노조, 단체협약 체결",
-"ids":[
-"d4fba3e999",
-"24e52f46ef",
-"9e25491f78",
-"54faa0fd26",
-"5df57fa53a",
-"7ffaab5ff9",
-"c12f480e49"
-],
-"summary":"",
-"sumN":0,
-"first":"2026-12-01T10:38+09:00",
-"last":"2026-12-02T18:43+09:00",
-"chs":[
-9,
-10
-]
 }
 ],
 "noimg":[
@@ -312774,8 +316185,8 @@
 ]
 },
 "keywords":{
-"generated":"2026-12-16T18:41+09:00",
-"range":"12/09~12/16",
+"generated":"2026-12-17T11:01+09:00",
+"range":"12/10~12/17",
 "alias":{
 "산업재해":"산재",
 "노동조합 설립":"노조 설립",
@@ -312784,52 +316195,52 @@
 "items":[
 {
 "kw":"정년",
-"n":208,
+"n":205,
 "summary":"더불어민주당 정년연장특별위원회는 법정 정년을 2029년 61세부터 2년마다 1세씩 올려 2037년 65세로 하는 고령자고용법 개정안을 발의했다. 노사 합의가 불발된 뒤 여당 주도로 입법이 추진되자 노동계는 연장 일정이 늦고 근로조건이 나빠질 수 있다고 반발했고, 경영계는 인건비와 청년 채용 위축을 우려했다. 공노총 공무원들은 정년 65세 연장과 소득공백 해소를 요구하며 집회와 삭발·단식에 나섰다."
 },
 {
-"kw":"교섭",
-"n":139,
-"summary":"포스코 노사는 5개월여 교섭 끝에 2026년 임금교섭을 타결했고, 2차 잠정합의안이 조합원 찬성률 65%로 가결됐다. 금감원 노조는 금융위원회에 직접교섭을 요구하며 금융위를 실질적 사용자로 주장했으나, 금융위는 이를 부인하고 있다. 삼성전자 양대노조는 2027년 임단협 교섭을 요구했고, 철도노조도 총파업을 앞두고 본교섭이 열렸다."
-},
-{
 "kw":"산재",
-"n":138,
+"n":137,
 "summary":"LG유플러스 평촌2센터에서 작년 11월 근로자가 숨진 사고가 올해 9월 업무상 질병에 따른 산업재해로 인정되자 회사가 중대재해 발생을 공시했다. 노동부는 내년 예산을 39조 1401억 원으로 편성했다. 근로복지공단 노조는 12월 8일부터 무기한 총파업에 들어가 산재 업무 차질이 우려된다."
 },
 {
-"kw":"공공기관 노조",
-"n":122,
-"summary":""
-},
-{
 "kw":"공무원노조",
-"n":121,
+"n":130,
 "summary":"공노총 시군구연맹 소속 공무원들은 국회에서 청와대까지 약 10km를 3보1배로 행진하며 정년 65세 연장과 소득공백 해소를 촉구했다. 공노총 위원장은 삭발하고 국회 앞에서 단식농성에 들어갔다. 지방에서는 영동군과 공무원노조가 7년 만에 단체협약을 맺는 등 단체협약과 노사 간담회 소식이 이어졌다."
 },
 {
-"kw":"파업",
-"n":119,
-"summary":"대구가톨릭대의료원 노조가 11월 25일 파업에 들어갔고, 하청 노동자 민들레분회도 27일 합류해 원·하청 공동파업이 됐다. 철도노조는 준법투쟁을 이어가며 10일 총파업을 예고했고, 근로복지공단 노조는 12월 8일 전면파업을 예고했다. 효성중공업 노조는 3주 전면파업을 마쳤다."
-},
-{
-"kw":"고용보험",
-"n":103,
+"kw":"공공기관 노조",
+"n":118,
 "summary":""
 },
 {
+"kw":"교섭",
+"n":114,
+"summary":"포스코 노사는 5개월여 교섭 끝에 2026년 임금교섭을 타결했고, 2차 잠정합의안이 조합원 찬성률 65%로 가결됐다. 금감원 노조는 금융위원회에 직접교섭을 요구하며 금융위를 실질적 사용자로 주장했으나, 금융위는 이를 부인하고 있다. 삼성전자 양대노조는 2027년 임단협 교섭을 요구했고, 철도노조도 총파업을 앞두고 본교섭이 열렸다."
+},
+{
 "kw":"AI 일자리",
-"n":102,
+"n":112,
 "summary":"세계경제포럼은 AI발 일자리 순증을 전망했지만, AI 수출이 4배 늘어도 일자리는 20%만 늘었다는 분석이 나왔다. 대기업 절반이 청년·신입 채용을 줄일 것이라는 전망도 제기되면서 청년 취업문 우려가 커졌다. 국가AI전략위원회는 AI 사업과 연계한 청년 도약 TF를 출범했다."
 },
 {
+"kw":"고용보험",
+"n":104,
+"summary":""
+},
+{
 "kw":"최저임금",
-"n":97,
+"n":103,
 "summary":"최저임금위원회는 2027년 최저임금을 시간당 1만700원으로 확정했다. 배움터지킴이 활동비가 최저임금에 미달하는 학교가 278곳으로 조사됐다. 경남과 울산 등에서는 교육공무직 노조가 임금 교섭을 촉구하며 천막농성을 벌였다."
 },
 {
+"kw":"파업",
+"n":95,
+"summary":"대구가톨릭대의료원 노조가 11월 25일 파업에 들어갔고, 하청 노동자 민들레분회도 27일 합류해 원·하청 공동파업이 됐다. 철도노조는 준법투쟁을 이어가며 10일 총파업을 예고했고, 근로복지공단 노조는 12월 8일 전면파업을 예고했다. 효성중공업 노조는 3주 전면파업을 마쳤다."
+},
+{
 "kw":"미국 노조",
-"n":92,
+"n":94,
 "summary":""
 }
 ]
